@@ -2,18 +2,22 @@ STADA  2 ATRIDI (2 ALVARLEG):
   !! sky @24klst VERSNAR 3 daga i rod (16.49 -> 17.09 -> 40.89)
   !! sky @48klst VERSNAR 3 daga i rod (14.99 -> 20.11 -> 45.80)
 ================================================================
-JOLLY v9.6  2026-11-29 20:18 UTC
+JOLLY v9.6  2026-11-29 21:05 UTC
 Eiginleg spastadfesting eftir spalengd | 9 gjafar | stod 571 + BIEG
 ================================================================
 METAR BIEG:
-  OK 24 faerslur | nyjust 2026-11-29T20:00 sky=19% botn=3100ft | aldur 0.3 klst
+  OK 24 faerslur | nyjust 2026-11-29T21:00 sky=44% botn=4600ft | aldur 0.1 klst
 MAELING stod 4271 (Egilsstadaflugvollur):
-  OK 2026-11-29T21:00 | hiti=-0.1 vindur=1.3 att=323.0
-  URKOMA stod 571: 2026-11-29T20:00 | 0.0 mm/klst
+  OK 2026-11-29T21:00 | hiti=-0.6 vindur=0.8 att=309.0
+  URKOMA stod 571: 2026-11-29T21:00 | 0.0 mm/klst
   METAR skyjagogn a 24 timapunkta
-  720 maelingar geymdar (711 med skyjahulu)
+  720 maelingar geymdar (712 med skyjahulu)
 OPEN-METEO:
-  OK 168 timapunktar
+  (tilraun 1 mistokst: Expecting value: line 1 column 1 (char 0) - reyni aftur eftir 30 sek)
+  (tilraun 2 mistokst: HTTP Error 503: Service Unavailable - reyni aftur eftir 60 sek)
+  (tilraun 3 mistokst: HTTP Error 503: Service Unavailable - reyni aftur eftir 120 sek)
+  (tilraun 4 mistokst: Expecting value: line 1 column 1 (char 0) - reyni aftur eftir 240 sek)
+  OK 168 timapunktar (tilraun 5)
     dmi     168 gildi
     knmi    168 gildi
     ecmwf   168 gildi
@@ -24,35 +28,26 @@ OPEN-METEO:
 HARMONIE (Vedurstofa):
   OK 110 timapunktar (110 med skyjahulu ur vedurtexta - grof)
 MET NORWAY (api.met.no):
-  304 obreytt - skyndiminni (91 timapunktar)
+  OK 90 timapunktar (90 med skyjahulu)
 LIKAN:
-  Hladid v2.x - 2709 keyrslur, 535278 stadfest por
-HNJUKATHEYSVISAR: 120 klst | nuna 850hPa 11.53 m/s fra 199 gr, thrystimunur Klaustur-Egs -3.2 hPa
+  Hladid v2.x - 2710 keyrslur, 535396 stadfest por
+HNJUKATHEYSVISAR: 120 klst | nuna 850hPa 12.02 m/s fra 200 gr, thrystimunur Klaustur-Egs -3.9 hPa
 SPASAFN:
-  Geymdi 6 spalengdir fyrir utgafu 2026-11-29T20:00
-  Safnid: 121 gildistimar (hreinsadi 0)
+  Geymdi 6 spalengdir fyrir utgafu 2026-11-29T21:00
+  Safnid: 121 gildistimar (hreinsadi 1)
 STADFESTING:
-  118 NY stadfest por a 1 gildistimum
-  [GREINING @6klst hiti] Jolly 1.67 vs besti metno 0.00 vs medaltal-medlima 0.49  (n=1)
-           Jolly-spa bil: -1.8 - -1.8, medaltal -1.8 | maeling medaltal -0.1
-           Jolly bias: -1.67  (0 = engin kerfisbundin skekkja)
-           dmi hra-bias: -0.10
-           knmi hra-bias: -0.10
-  [GREINING @24klst hiti] Jolly 1.08 vs besti knmi 0.00 vs medaltal-medlima 0.71  (n=1)
-           Jolly-spa bil: -1.2 - -1.2, medaltal -1.2 | maeling medaltal -0.1
-           Jolly bias: -1.08  (0 = engin kerfisbundin skekkja)
-           dmi hra-bias: +0.30
-           knmi hra-bias: +0.00
-  Langtimasafn: +59 radir | 113744 samtals | 4 man (2026-08 - 2026-11)
+  4 NY stadfest por a 1 gildistimum
+  KRUFNING @1klst sky (maeling 44.0):
+  Langtimasafn: +1 radir | 113745 samtals | 4 man (2026-08 - 2026-11)
   [hiti]
-     1 klst  Jolly   0.57C  besti knmi       0.60  ->  +5.0% BETRI  (n=1718)
+     1 klst  Jolly   0.52C  besti knmi       0.60  -> +13.9% BETRI  (n=1719)
      3 klst  Jolly   0.77C  besti harmonie   0.55  -> -39.9% lakari  (n=1720)
      6 klst  Jolly   0.82C  besti icon       0.63  -> -29.8% lakari  (n=1721)
     12 klst  Jolly   0.62C  besti harmonie   0.59  ->  -5.3% lakari  (n=1718)
     24 klst  Jolly   0.69C  besti knmi       0.52  -> -33.7% lakari  (n=1717)
     48 klst  Jolly   0.97C  besti ukmo       0.44  -> -100.0% lakari  (n=1714)
   [vindur]
-     1 klst  Jolly   0.84m/s  besti ukmo       0.56  -> -49.0% lakari  (n=1718)
+     1 klst  Jolly   0.80m/s  besti ukmo       0.56  -> -42.2% lakari  (n=1719)
      3 klst  Jolly   0.68m/s  besti knmi       0.55  -> -23.4% lakari  (n=1720)
      6 klst  Jolly   0.59m/s  besti ukmo       0.56  ->  -5.4% lakari  (n=1721)
     12 klst  Jolly   0.57m/s  besti mfr        0.59  ->  +3.4% BETRI  (n=1718)
@@ -66,14 +61,14 @@ STADFESTING:
     24 klst  Jolly  22.74gr  besti mfr       11.70  -> -94.4% lakari  (n=1254)
     48 klst  Jolly  24.48gr  besti ukmo      15.88  -> -54.2% lakari  (n=1260)
   [urkoma]
-     1 klst  Jolly   0.03mm  besti ukmo       0.01  ->      - (MAE undir maelinakvaemni)  (n=1299)
+     1 klst  Jolly   0.02mm  besti ukmo       0.01  ->      - (MAE undir maelinakvaemni)  (n=1300)
      3 klst  Jolly   0.03mm  besti ukmo       0.02  ->      - (MAE undir maelinakvaemni)  (n=1280)
      6 klst  Jolly   0.08mm  besti ecmwf      0.02  ->      - (MAE undir maelinakvaemni)  (n=1275)
     12 klst  Jolly   0.07mm  besti ukmo       0.02  ->      - (MAE undir maelinakvaemni)  (n=1277)
     24 klst  Jolly   0.10mm  besti knmi       0.03  ->      - (MAE undir maelinakvaemni)  (n=1263)
     48 klst  Jolly   0.04mm  besti mfr        0.02  ->      - (MAE undir maelinakvaemni)  (n=1239)
   [sky]
-     1 klst  Jolly  13.16%  besti mfr       12.91  ->  -1.9% lakari  (n=1620)
+     1 klst  Jolly  16.86%  besti mfr       12.91  -> -30.6% lakari  (n=1621)
      3 klst  Jolly  23.87%  besti mfr       13.20  -> -80.9% lakari  (n=1599)
      6 klst  Jolly  41.27%  besti harmonie  12.67  -> -100.0% lakari  (n=1596)
     12 klst  Jolly  61.93%  besti icon      15.24  -> -100.0% lakari  (n=1600)
@@ -83,31 +78,31 @@ STADFESTING:
 SPA:
   HITALEIDRETTING: laerd fyrir 6 spalengdir (1, 3, 6, 12, 24, 48 klst)
   VINDVAEGI (RMSE 30 d) @6klst: metno 0.23 ukmo 0.22 mfr 0.17 icon 0.13 knmi 0.06 harmonie 0.05 ecmwf 0.05 gfs 0.04 dmi 0.04
-  SA-REGNSKUGGI: studull 0.53 | SA sidustu 120 d: spad 1045.4 mm, maelt 555.6 mm, 485 blautar klst (n=1388)
+  SA-REGNSKUGGI: studull 0.53 | SA sidustu 120 d: spad 1045.4 mm, maelt 555.6 mm, 485 blautar klst (n=1389)
   URKOMUSTUDLAR EFTIR ATT (lifandi): N 0.58 (361 bl.) | NA 0.60 (56 bl.) | A 0.82 (71 bl.) | SA 0.53 (485 bl.) | S 0.84 (328 bl.) | SV 1.20 (90 bl.) | V 0.54 (39 bl.) | NV 0.51 (57 bl.)
-  KVIDULIKAN: 6 spalengdir | @6klst maelt = 0.71 + 0.95 x blanda (n=655) | vaegi: ukmo 0.39 ecmwf 0.24 mfr 0.22 icon 0.10
-  NOWCAST: mæling -0.1° kl 21:00 á móti blöndu -1.2° (leidrett) -> frávik +1.11° (aldur -0.7 klst)
-  THRYSTINGUR: maeldur 985.8 hPa kl 21:00 | likon 985.8 | fravik +0.0
-  NOWCAST VINDUR: maeling 1.3 m/s kl 21:00 a moti likonum 1.4 -> fravik -0.1 (aldur -0.7 klst)
-  NOWCAST SKY: METAR 19% kl 20:00 á móti blöndu 30% -> frávik -11 (aldur 0.3 klst)
+  KVIDULIKAN: 6 spalengdir | @6klst maelt = 0.71 + 0.95 x blanda (n=654) | vaegi: ukmo 0.39 ecmwf 0.24 mfr 0.22 icon 0.10
+  NOWCAST: mæling -0.6° kl 21:00 á móti blöndu -1.1° (leidrett) -> frávik +0.49° (aldur 0.2 klst)
+  THRYSTINGUR: maeldur 986.0 hPa kl 21:00 | likon 985.7 | fravik +0.3
+  NOWCAST VINDUR: maeling 0.8 m/s kl 21:00 a moti likonum 1.4 -> fravik -0.6 (aldur 0.2 klst)
+  NOWCAST SKY: METAR 44% kl 21:00 á móti blöndu 22% -> frávik +22 (aldur 0.2 klst)
   URKOMUGERD: snjor Tw<=0.25 | rigning Tw>=0.90 (laert; maelt snjor 38, slydda 8, regn 170)
-  NOWCAST (v9.4): ovegid medaltal -0.5° en vegin blanda -0.4° -> fravik faert um -0.09° i +1.02°
+  NOWCAST (v9.4): ovegid medaltal -1.1° en vegin blanda -1.8° -> fravik faert um +0.68° i +1.17°
   [SPA-GREINING @0klst - berid saman vid maelingu ofar]
-    hiti  : blanda 0.5 +0.03 -> -0.43
-    vindur: blanda 1.64 +0.02 -> 1.64
-    att   : blanda 201.5 +4.2 -> 201.5
-    sky   : blanda 24.42 -5.1 -> 14
+    hiti  : blanda -0.46 +0.01 -> -0.6
+    vindur: blanda 1.43 -0.08 -> 0.83
+    att   : blanda 143.1 +4.2 -> 143.1
+    sky   : blanda 18.36 -3.3 -> 40
     medlimir i blondu: hiti=9 vindur=9 sky=9 att=9 (af 9)
-    leidrettir medlimir hiti: [0.5, 0.9, 1.6, 0.8, 0.1, -0.5, -0.5, 0.0, 1.0]
-    leidrettir medlimir vind: [2.0, 1.2, 0.5, 2.1, 1.5, 1.9, 3.5, 2.0, 1.2]
+    leidrettir medlimir hiti: [0.1, 0.1, 1.4, 0.7, 0.5, -0.4, -0.9, -1.0, 1.4]
+    leidrettir medlimir vind: [1.3, 1.3, 0.7, 2.9, 1.3, 0.7, 3.2, 2.0, 1.4]
   [SPA-GREINING @1klst - berid saman vid maelingu ofar]
-    hiti  : blanda -0.07 +0.03 -> -0.48
-    vindur: blanda 1.44 +0.02 -> 1.32
-    att   : blanda 152.6 +4.2 -> 152.6
-    sky   : blanda 5.03 -5.1 -> 0
+    hiti  : blanda -0.11 +0.01 -> -0.61
+    vindur: blanda 1.46 -0.08 -> 1.03
+    att   : blanda 159.0 +4.2 -> 159.0
+    sky   : blanda 9.56 -3.3 -> 28
     medlimir i blondu: hiti=9 vindur=9 sky=9 att=9 (af 9)
-    leidrettir medlimir hiti: [0.0, 0.2, 1.4, 0.7, 0.5, -0.4, -0.9, -1.0, 1.4]
-    leidrettir medlimir vind: [1.4, 1.5, 0.7, 2.9, 1.3, 0.7, 3.2, 2.0, 1.4]
+    leidrettir medlimir hiti: [-0.2, -0.2, 0.5, 0.4, 0.6, -0.6, -1.1, 0.0, 0.4]
+    leidrettir medlimir vind: [0.1, 0.1, 0.7, 3.0, 1.4, 0.8, 3.2, 3.0, 1.6]
   OK 120 klst | 6 dagar | 20 timaraufir fylltar
   Jolly skrad i safnid: 6 spalengdir
 YFIRLIT (@6 klst):
@@ -123,7 +118,7 @@ YFIRLIT (@6 klst):
   metno       1.1   7%   0.6  12%  13.3  16%   0.0  15%  17.5  11% 
   --------------------------------------------------------------
   JOLLY       0.8   -    0.6   -   22.0   -    0.1   -   41.3   -  
-  restbias@1klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.03  vind +0.02  att +4.2  urk x0.60  sky -5.1
+  restbias@1klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.01  vind -0.08  att +4.2  urk x0.60  sky -3.3
   restbias@3klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.15  vind -0.17  att +5.4  urk x0.60  sky -8.2
   restbias@6klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.17  vind -0.03  att +6.2  urk x0.60  sky -9.7
   restbias@12klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.17  vind -0.07  att +6.5  urk x0.60  sky -9.6
@@ -142,7 +137,7 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
   harmonie   0.65(14%)  0.55(16%)  0.66(14%)  0.59(16%)  0.69(13%)  0.82(11%)
   metno      0.95( 8%)  0.89( 8%)  1.15( 7%)  0.94( 8%)  1.06( 7%)  0.74(10%)
   ---------------------------------------------------------------------------
-  jolly     0.57(n1718) 0.77(n1720) 0.82(n1721) 0.62(n1718) 0.69(n1717) 0.97(n1714)
+  jolly     0.52(n1719) 0.77(n1720) 0.82(n1721) 0.62(n1718) 0.69(n1717) 0.97(n1714)
   SKILYRT HITABIAS (@1 klst, reitir med >= 3 por):
     dmi       N-dagur -0.25(n2227)  A-dagur -0.38(n961)  S-dagur -0.38(n6849)  V-dagur +0.27(n1053)  N-nott +0.09(n193)  A-nott -0.07(n63)  S-nott -0.24(n271)  V-nott -0.19(n36)
     knmi      N-dagur -0.25(n2227)  A-dagur -0.37(n961)  S-dagur -0.32(n6849)  V-dagur +0.31(n1053)  N-nott -0.06(n193)  A-nott -0.01(n63)  S-nott -0.21(n271)  V-nott -0.19(n36)
@@ -513,26 +508,26 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
     sky     V-dagur    ecmwf 14% | metno 14% | ukmo 13%
 SANNLEIKSMAELIR (hraar tolur, sidustu 24 klst, @1klst)
   gjafi             hiti   vindur      att      sky   (leidrett eins og spain gerir)
-  dmi              0.88     1.14    33.00    51.68   (0.88 1.14 33.00 37.18)
-  knmi             0.81     1.64    33.13    53.45   (0.81 1.64 33.13 42.55)
-  ecmwf            1.43     1.53    22.73    44.36   (1.43 1.53 22.73 28.23)
-  icon             1.12     1.02    23.87    65.50   (1.12 1.02 23.87 42.23)
-  ukmo             0.84     0.89    23.67    52.95   (0.84 0.89 23.67 36.14)
-  mfr              0.84     1.16    19.73    60.68   (0.84 1.16 19.73 44.82)
-  gfs              1.58     1.82    27.73    61.50   (1.58 1.82 27.73 42.68)
-  harmonie         0.85     1.65    43.82    50.52   (0.85 1.65 43.82 35.62)
-  metno            1.36     1.00    24.59    44.04   (1.36 1.00 24.59 30.55)
+  dmi              0.91     1.16    35.21    52.95   (0.91 1.16 35.21 38.43)
+  knmi             0.83     1.63    35.43    54.52   (0.83 1.63 35.43 42.43)
+  ecmwf            1.45     1.40    23.93    45.29   (1.45 1.40 23.93 28.38)
+  icon             1.15     1.03    24.79    67.10   (1.15 1.03 24.79 42.29)
+  ukmo             0.86     0.88    25.07    55.38   (0.86 0.88 25.07 37.19)
+  mfr              0.85     1.09    20.43    61.19   (0.85 1.09 20.43 43.67)
+  gfs              1.60     1.82    28.93    63.71   (1.60 1.82 28.93 44.43)
+  harmonie         0.83     1.64    47.08    52.80   (0.83 1.64 47.08 36.75)
+  metno            1.40     0.84    26.29    45.32   (1.40 0.84 26.29 31.67)
   ----------------------------------------------
-  JOLLY            0.72     0.98    17.68    15.04   (0.72 0.98 17.68 15.04)
-  n = 25 por
-    hiti    Jolly   0.72 | hrair   1.08 (+33%) | leidrettir   1.08 (+33%) | besti   0.81 (+11%)
-    vindur  Jolly   0.98 | hrair   1.32 (+26%) | leidrettir   1.32 (+26%) | besti   0.89 (-10%)
-    att     Jolly  17.68 | hrair  28.03 (+37%) | leidrettir  28.03 (+37%) | besti  19.73 (+10%)
-    sky     Jolly  15.04 | hrair  53.86 (+72%) | leidrettir  37.78 (+60%) | besti  28.23 (+47%)
+  JOLLY            0.69     0.95    18.89    16.30   (0.69 0.95 18.89 16.30)
+  n = 24 por
+    hiti    Jolly   0.69 | hrair   1.10 (+37%) | leidrettir   1.10 (+37%) | besti   0.83 (+16%)
+    vindur  Jolly   0.95 | hrair   1.28 (+25%) | leidrettir   1.28 (+25%) | besti   0.84 (-14%)
+    att     Jolly  18.89 | hrair  29.68 (+36%) | leidrettir  29.68 (+36%) | besti  20.43 (+8%)
+    sky     Jolly  16.30 | hrair  55.36 (+71%) | leidrettir  38.36 (+57%) | besti  28.38 (+43%)
   EFTIR REIT (leidrett MAE, vindatt x dagur/nott):
     reitur           hiti   vindur      att      sky     n
     A-dagur          0.44     0.34        -    10.75     5
-    S-dagur          0.80     1.15    17.68    15.95    19
+    S-dagur          0.76     1.12    18.89    17.47    19
   FALLIN LIKON @1klst (0 vaegi, enn maeld, geta komid aftur):
     att: knmi
     urkoma: gfs, icon, metno, mfr
@@ -556,8 +551,8 @@ SANNLEIKSMAELIR (hraar tolur, sidustu 24 klst, @1klst)
     urkoma: ecmwf, gfs, icon, knmi, metno
     sky: dmi, gfs, knmi
 VISTAD
-  HRAGAGNASAFN: 2026-11/29T20.json.gz 20.2 KB (4 gjafar nyir, 6 obreyttir)
-  SAMANTEKT: hiti naestu klst Jolly 1.12 | vedur.is 1.85 | yr.no 1.98 | hnattlikon 1.84
+  HRAGAGNASAFN: 2026-11/29T21.json.gz 18.4 KB (3 gjafar nyir, 7 obreyttir)
+  SAMANTEKT: hiti naestu klst Jolly 1.11 | vedur.is 1.85 | yr.no 1.99 | hnattlikon 1.84
   METDAGAR: hot 21.0 (2026-08-23) | cold -14.0 (2026-11-16) | wind 27.1 (2026-10-01) | wet 46.2 (2026-11-26) | 4 manudir med gogn
 
 ════════════════════════════════════════════════════════════
@@ -582,36 +577,36 @@ VISTAD
   SIDUSTU 7 DAGAR - raunverulegt MAE ur langtimasafni
   (att adeins vid vind >= 2 m/s)
   breyta                 1kl     3kl     6kl    12kl    24kl    48kl
-  hiti    Jolly         0.58    0.83    0.92    1.05    1.04    1.74
+  hiti    Jolly         0.57    0.83    0.92    1.05    1.04    1.74
           medaltal      1.43    1.42    1.43    1.46    1.45    2.03
           yr.no         1.59    1.58    1.65    1.71    1.69    2.42
           vedur.is      1.36    1.40    1.38    1.46    1.66    2.43
           besta         0.96    0.94    0.93    0.96    0.95    1.46
-          n              168     169     169     169     169     169
-  vindur  Jolly         1.83    2.02    2.06    1.98    1.86    2.14
-          medaltal      2.10    2.06    2.04    2.03    1.90    2.06
-          yr.no         2.30    2.25    2.27    2.24    2.25    2.26
-          vedur.is      3.08    3.00    3.03    3.03    3.05    2.89
-          besta         2.12    2.09    2.09    2.00    2.14    2.11
-          n              168     169     169     169     169     169
+          n              169     169     169     169     169     169
+  vindur  Jolly         1.82    2.02    2.06    1.98    1.86    2.14
+          medaltal      2.09    2.06    2.04    2.03    1.90    2.06
+          yr.no         2.29    2.25    2.27    2.24    2.25    2.26
+          vedur.is      3.07    3.00    3.03    3.03    3.05    2.89
+          besta         2.11    2.09    2.09    2.00    2.14    2.11
+          n              169     169     169     169     169     169
   att     Jolly        21.02   20.25   20.56   21.03   21.99   24.16
           medaltal     21.48   20.48   21.04   21.20   21.66   23.24
           yr.no        26.30   25.08   26.38   29.05   26.67   27.12
           vedur.is     30.31   28.51   29.48   31.04   30.07   32.48
           besta        22.53   21.43   21.75   21.75   24.38   26.35
           n              146     146     146     146     146     146
-  sky     Jolly        13.06   18.80   23.68   25.27   22.04   27.87
-          medaltal     24.80   24.62   24.25   23.29   24.06   24.17
-          yr.no        24.80   24.31   25.20   24.78   23.39   22.38
-          vedur.is     27.72   26.89   25.26   25.42   24.37   30.28
-          besta        23.41   24.16   24.26   23.43   22.74   22.38
-          n              163     159     159     159     159     159
+  sky     Jolly        13.24   18.80   23.68   25.27   22.04   27.87
+          medaltal     24.75   24.62   24.25   23.29   24.06   24.17
+          yr.no        24.68   24.31   25.20   24.78   23.39   22.38
+          vedur.is     27.79   26.89   25.26   25.42   24.37   30.28
+          besta        23.28   24.16   24.26   23.43   22.74   22.38
+          n              164     159     159     159     159     159
   urkoma  Jolly         0.23    0.25    0.28    0.27    0.29    0.33
           medaltal      0.45    0.46    0.48    0.47    0.50    0.46
           yr.no         0.52    0.57    0.61    0.50    0.68    0.55
           vedur.is         -       -       -       -       -       -
           besta         0.38    0.42    0.48    0.47    0.45    0.36
-          n              154     150     150     150     150     150
+          n              155     150     150     150     150     150
 ================================================================
 Thyngdir hiti    @6klst: harmonie 14% | dmi 14% | knmi 13% | icon 12%
 Thyngdir vindur  @6klst: dmi 13% | ukmo 12% | metno 12% | ecmwf 12%
@@ -623,10 +618,10 @@ STADA  2 ATRIDI (2 ALVARLEG):
   !! sky @24klst VERSNAR 3 daga i rod (16.49 -> 17.09 -> 40.89)
   !! sky @48klst VERSNAR 3 daga i rod (14.99 -> 20.11 -> 45.80)
 
-Keyrslur 2710 | stadfest por 535396
-Jolly hiti    a moti besta likani: 1kl +5% | 3kl -40% | 6kl -30% | 12kl -5% | 24kl -34% | 48kl -100%
-Jolly vindur  a moti besta likani: 1kl -49% | 3kl -23% | 6kl -5% | 12kl +3% | 24kl +7% | 48kl -43%
+Keyrslur 2711 | stadfest por 535400
+Jolly hiti    a moti besta likani: 1kl +14% | 3kl -40% | 6kl -30% | 12kl -5% | 24kl -34% | 48kl -100%
+Jolly vindur  a moti besta likani: 1kl -42% | 3kl -23% | 6kl -5% | 12kl +3% | 24kl +7% | 48kl -43%
 Jolly att     a moti besta likani: 1kl -44% | 3kl -50% | 6kl -66% | 12kl -53% | 24kl -94% | 48kl -54%
 Jolly urkoma  a moti besta likani: 1kl +0% | 3kl +0% | 6kl +0% | 12kl +0% | 24kl +0% | 48kl +0%
-Jolly sky     a moti besta likani: 1kl -2% | 3kl -81% | 6kl -100% | 12kl -100% | 24kl -100% | 48kl -100%
+Jolly sky     a moti besta likani: 1kl -31% | 3kl -81% | 6kl -100% | 12kl -100% | 24kl -100% | 48kl -100%
 ================================================================
