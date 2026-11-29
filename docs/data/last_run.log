@@ -1,56 +1,82 @@
-STADA  3 ATRIDI (3 ALVARLEG):
-  !! sky @24klst VERSNAR 3 daga i rod (16.49 -> 17.09 -> 38.83)
-  !! hiti @48klst VERSNAR 3 daga i rod (0.63 -> 0.97 -> 0.97)
-  !! sky @48klst VERSNAR 3 daga i rod (14.99 -> 20.11 -> 43.86)
+STADA  2 ATRIDI (2 ALVARLEG):
+  !! sky @24klst VERSNAR 3 daga i rod (16.49 -> 17.09 -> 40.89)
+  !! sky @48klst VERSNAR 3 daga i rod (14.99 -> 20.11 -> 45.80)
 ================================================================
-JOLLY v9.6  2026-11-29 19:05 UTC
+JOLLY v9.6  2026-11-29 20:05 UTC
 Eiginleg spastadfesting eftir spalengd | 9 gjafar | stod 571 + BIEG
 ================================================================
 METAR BIEG:
-  OK 24 faerslur | nyjust 2026-11-29T19:00 sky=19% botn=4100ft | aldur 0.1 klst
+  OK 24 faerslur | nyjust 2026-11-29T20:00 sky=19% botn=3100ft | aldur 0.1 klst
 MAELING stod 4271 (Egilsstadaflugvollur):
-  OK 2026-11-29T19:00 | hiti=-0.8 vindur=1.9 att=145.0
-  URKOMA stod 571: 2026-11-29T19:00 | 0.0 mm/klst
+  OK 2026-11-29T20:00 | hiti=-0.5 vindur=1.5 att=307.0
+  URKOMA stod 571: 2026-11-29T20:00 | 0.0 mm/klst
   METAR skyjagogn a 24 timapunkta
   720 maelingar geymdar (712 med skyjahulu)
 OPEN-METEO:
-  OK 168 timapunktar
-    dmi     168 gildi
-    knmi    168 gildi
-    ecmwf   168 gildi
-    icon    168 gildi
-    ukmo    168 gildi
-    mfr     139 gildi
-    gfs     168 gildi
+  (tilraun 1 mistokst: HTTP Error 429: Too Many Requests - reyni aftur eftir 30 sek)
+  (tilraun 2 mistokst: HTTP Error 429: Too Many Requests - reyni aftur eftir 60 sek)
+  (tilraun 3 mistokst: HTTP Error 429: Too Many Requests - reyni aftur eftir 120 sek)
+  (tilraun 4 mistokst: HTTP Error 429: Too Many Requests - reyni aftur eftir 240 sek)
+  (tilraun 5 mistokst: HTTP Error 429: Too Many Requests - reyni aftur eftir 270 sek)
+  VILLA: HTTP Error 429: Too Many Requests
+  VARALEID: nota Open-Meteo gogn fra 2026-11-29T19:05:58Z (1.2 klst gomul)
+    dmi     168 gildi (eldri gogn)
+    knmi    168 gildi (eldri gogn)
+    ecmwf   168 gildi (eldri gogn)
+    icon    168 gildi (eldri gogn)
+    ukmo    168 gildi (eldri gogn)
+    mfr     139 gildi (eldri gogn)
+    gfs     168 gildi (eldri gogn)
 HARMONIE (Vedurstofa):
-  OK 107 timapunktar (107 med skyjahulu ur vedurtexta - grof)
+  OK 110 timapunktar (110 med skyjahulu ur vedurtexta - grof)
 MET NORWAY (api.met.no):
-  OK 87 timapunktar (87 med skyjahulu)
+  OK 91 timapunktar (91 med skyjahulu)
 LIKAN:
-  Hladid v2.x - 2707 keyrslur, 535040 stadfest por
-HNJUKATHEYSVISAR: 120 klst | nuna 850hPa 11.42 m/s fra 184 gr, thrystimunur Klaustur-Egs -3.4 hPa
+  Hladid v2.x - 2708 keyrslur, 535044 stadfest por
+  (hnjukatheysvisar sleppt: HTTP Error 429: Too Many Requests)
 SPASAFN:
-  Geymdi 6 spalengdir fyrir utgafu 2026-11-29T19:00
+  Geymdi 6 spalengdir fyrir utgafu 2026-11-29T20:00
   Safnid: 121 gildistimar (hreinsadi 1)
 STADFESTING:
-  4 NY stadfest por a 1 gildistimum
+  234 NY stadfest por a 1 gildistimum
+  [GREINING @6klst hiti] Jolly 0.07 vs besti dmi 0.20 vs medaltal-medlima 0.82  (n=1)
+           Jolly-spa bil: -0.4 - -0.4, medaltal -0.4 | maeling medaltal -0.5
+           Jolly bias: +0.07  (0 = engin kerfisbundin skekkja)
+           dmi hra-bias: +0.20
+           knmi hra-bias: +0.60
+  [GREINING @24klst hiti] Jolly 0.67 vs besti metno 0.00 vs medaltal-medlima 0.68  (n=1)
+           Jolly-spa bil: -1.2 - -1.2, medaltal -1.2 | maeling medaltal -0.5
+           Jolly bias: -0.67  (0 = engin kerfisbundin skekkja)
+           dmi hra-bias: +0.10
+           knmi hra-bias: +1.10
   KRUFNING @1klst sky (maeling 19.0):
-  Langtimasafn: +1 radir | 113625 samtals | 4 man (2026-08 - 2026-11)
-    ecmwf kemur AFTUR INN i urkoma @24klst (3 godar spar i rod)
+    dmi       hratt    4.0 -> leidrett    0.0  x thyngd  8.3%
+    knmi      hratt    7.0 -> leidrett    0.0  x thyngd  6.7%
+    ecmwf     hratt   71.0 -> leidrett   36.0  x thyngd 11.5%
+    icon      hratt  100.0 -> leidrett   65.0  x thyngd 10.8%
+    ukmo      hratt  100.0 -> leidrett   65.0  x thyngd 11.7%
+    mfr       hratt  100.0 -> leidrett   65.0  x thyngd 12.2%
+    gfs       hratt    5.0 -> leidrett    0.0  x thyngd 10.2%
+    harmonie  hratt   30.0 -> leidrett    0.0  x thyngd 16.6%
+    metno     hratt   68.0 -> leidrett   33.0  x thyngd 12.0%
+    NOWCAST vid utgafu     -28.7  (METAR-leidretting)
+    REIKNUD BLANDA          30.7
+    GEYMD JOLLY-SPA         28.7   mismunur -2.0
+  Langtimasafn: +60 radir | 113685 samtals | 4 man (2026-08 - 2026-11)
   [hiti]
-     1 klst  Jolly   0.65C  besti harmonie   0.59  -> -11.1% lakari  (n=1717)
-     3 klst  Jolly   0.67C  besti harmonie   0.47  -> -42.3% lakari  (n=1718)
-     6 klst  Jolly   0.79C  besti harmonie   0.53  -> -49.9% lakari  (n=1719)
-    12 klst  Jolly   0.75C  besti harmonie   0.57  -> -32.8% lakari  (n=1716)
-    24 klst  Jolly   0.64C  besti harmonie   0.46  -> -37.7% lakari  (n=1715)
-    48 klst  Jolly   0.97C  besti mfr        0.48  -> -100.0% lakari  (n=1712)
+     1 klst  Jolly   0.57C  besti harmonie   0.55  ->  -4.9% lakari  (n=1718)
+     3 klst  Jolly   0.65C  besti harmonie   0.44  -> -46.3% lakari  (n=1719)
+     6 klst  Jolly   0.70C  besti harmonie   0.51  -> -38.9% lakari  (n=1720)
+    12 klst  Jolly   0.69C  besti icon       0.62  -> -10.7% lakari  (n=1717)
+    24 klst  Jolly   0.64C  besti knmi       0.47  -> -35.4% lakari  (n=1716)
+    48 klst  Jolly   0.93C  besti ukmo       0.45  -> -100.0% lakari  (n=1713)
   [vindur]
-     1 klst  Jolly   0.85m/s  besti mfr        0.63  -> -33.8% lakari  (n=1717)
-     3 klst  Jolly   0.76m/s  besti ecmwf      0.60  -> -25.9% lakari  (n=1718)
-     6 klst  Jolly   0.72m/s  besti ukmo       0.56  -> -28.3% lakari  (n=1719)
-    12 klst  Jolly   0.70m/s  besti mfr        0.65  ->  -6.9% lakari  (n=1716)
-    24 klst  Jolly   0.64m/s  besti ukmo       0.67  ->  +4.2% BETRI  (n=1715)
-    48 klst  Jolly   1.17m/s  besti ukmo       0.62  -> -89.3% lakari  (n=1712)
+     1 klst  Jolly   0.84m/s  besti ukmo       0.61  -> -37.5% lakari  (n=1718)
+     3 klst  Jolly   0.72m/s  besti knmi       0.58  -> -24.7% lakari  (n=1719)
+     6 klst  Jolly   0.67m/s  besti ukmo       0.58  -> -15.4% lakari  (n=1720)
+    12 klst  Jolly   0.64m/s  besti ukmo       0.65  ->  +1.8% BETRI  (n=1717)
+    24 klst  Jolly   0.58m/s  besti metno      0.63  ->  +6.7% BETRI  (n=1716)
+    48 klst  Jolly   1.03m/s  besti ukmo       0.65  -> -58.7% lakari  (n=1713)
   [att]
      1 klst  Jolly  21.01gr  besti metno     14.56  -> -44.2% lakari  (n=1241)
      3 klst  Jolly  22.25gr  besti metno     14.88  -> -49.6% lakari  (n=1245)
@@ -59,281 +85,281 @@ STADFESTING:
     24 klst  Jolly  22.74gr  besti mfr       11.70  -> -94.4% lakari  (n=1254)
     48 klst  Jolly  24.48gr  besti ukmo      15.88  -> -54.2% lakari  (n=1260)
   [urkoma]
-     1 klst  Jolly   0.03mm  besti ukmo       0.02  ->      - (MAE undir maelinakvaemni)  (n=1298)
-     3 klst  Jolly   0.04mm  besti ukmo       0.02  ->      - (MAE undir maelinakvaemni)  (n=1279)
-     6 klst  Jolly   0.10mm  besti ecmwf      0.03  ->      - (MAE undir maelinakvaemni)  (n=1274)
-    12 klst  Jolly   0.08mm  besti ukmo       0.03  ->      - (MAE undir maelinakvaemni)  (n=1276)
-    24 klst  Jolly   0.11mm  besti mfr        0.04  ->      - (MAE undir maelinakvaemni)  (n=1262)
-    48 klst  Jolly   0.04mm  besti mfr        0.02  ->      - (MAE undir maelinakvaemni)  (n=1238)
+     1 klst  Jolly   0.03mm  besti ukmo       0.01  ->      - (MAE undir maelinakvaemni)  (n=1299)
+     3 klst  Jolly   0.03mm  besti ukmo       0.02  ->      - (MAE undir maelinakvaemni)  (n=1280)
+     6 klst  Jolly   0.08mm  besti ecmwf      0.02  ->      - (MAE undir maelinakvaemni)  (n=1275)
+    12 klst  Jolly   0.07mm  besti ukmo       0.02  ->      - (MAE undir maelinakvaemni)  (n=1277)
+    24 klst  Jolly   0.10mm  besti knmi       0.03  ->      - (MAE undir maelinakvaemni)  (n=1263)
+    48 klst  Jolly   0.04mm  besti mfr        0.02  ->      - (MAE undir maelinakvaemni)  (n=1239)
   [sky]
-     1 klst  Jolly  12.36%  besti harmonie  10.20  -> -21.2% lakari  (n=1619)
-     3 klst  Jolly  26.58%  besti harmonie   9.52  -> -100.0% lakari  (n=1598)
-     6 klst  Jolly  46.63%  besti harmonie   7.38  -> -100.0% lakari  (n=1595)
-    12 klst  Jolly  62.06%  besti ecmwf     13.13  -> -100.0% lakari  (n=1599)
-    24 klst  Jolly  38.83%  besti ecmwf     11.43  -> -100.0% lakari  (n=1594)
-    48 klst  Jolly  43.86%  besti mfr       12.89  -> -100.0% lakari  (n=1587)
-  Haest thyngd @6klst -> hiti: harmonie 18% | vindur: ukmo 14% | att: metno 16% | urkoma: ecmwf 19% | sky: harmonie 20%
+     1 klst  Jolly  13.16%  besti mfr       12.91  ->  -1.9% lakari  (n=1620)
+     3 klst  Jolly  23.87%  besti mfr       13.20  -> -80.9% lakari  (n=1599)
+     6 klst  Jolly  41.27%  besti harmonie  12.67  -> -100.0% lakari  (n=1596)
+    12 klst  Jolly  61.93%  besti icon      15.24  -> -100.0% lakari  (n=1600)
+    24 klst  Jolly  40.89%  besti metno     10.43  -> -100.0% lakari  (n=1595)
+    48 klst  Jolly  45.80%  besti mfr       14.41  -> -100.0% lakari  (n=1588)
+  Haest thyngd @6klst -> hiti: harmonie 18% | vindur: ukmo 13% | att: metno 16% | urkoma: ecmwf 19% | sky: harmonie 14%
 SPA:
   HITALEIDRETTING: laerd fyrir 6 spalengdir (1, 3, 6, 12, 24, 48 klst)
-  VINDVAEGI (RMSE 30 d) @6klst: metno 0.23 ukmo 0.22 mfr 0.18 icon 0.13 knmi 0.06 harmonie 0.05 ecmwf 0.05 gfs 0.04 dmi 0.04
+  VINDVAEGI (RMSE 30 d) @6klst: metno 0.23 ukmo 0.22 mfr 0.17 icon 0.13 knmi 0.06 harmonie 0.05 ecmwf 0.05 gfs 0.04 dmi 0.04
   SA-REGNSKUGGI: studull 0.53 | SA sidustu 120 d: spad 1045.4 mm, maelt 555.6 mm, 485 blautar klst (n=1388)
   URKOMUSTUDLAR EFTIR ATT (lifandi): N 0.58 (361 bl.) | NA 0.60 (56 bl.) | A 0.82 (71 bl.) | SA 0.53 (485 bl.) | S 0.84 (328 bl.) | SV 1.20 (90 bl.) | V 0.54 (39 bl.) | NV 0.51 (57 bl.)
-  KVIDULIKAN: 6 spalengdir | @6klst maelt = 0.70 + 0.95 x blanda (n=654) | vaegi: ukmo 0.39 ecmwf 0.24 mfr 0.22 icon 0.10
-  NOWCAST: mæling -0.8° kl 19:00 á móti blöndu -0.6° (leidrett) -> frávik -0.23° (aldur 0.1 klst)
-  THRYSTINGUR: maeldur 986.0 hPa kl 19:00 | likon 986.2 | fravik -0.2
-  NOWCAST VINDUR: maeling 1.9 m/s kl 19:00 a moti likonum 1.2 -> fravik +0.7 (aldur 0.1 klst)
-  NOWCAST SKY: METAR 19% kl 19:00 á móti blöndu 59% -> frávik -40 (aldur 0.1 klst)
+  KVIDULIKAN: 6 spalengdir | @6klst maelt = 0.71 + 0.95 x blanda (n=654) | vaegi: ukmo 0.39 ecmwf 0.24 mfr 0.22 icon 0.10
+  NOWCAST: mæling -0.5° kl 20:00 á móti blöndu -0.7° (leidrett) -> frávik +0.17° (aldur 0.3 klst)
+  THRYSTINGUR: maeldur 985.8 hPa kl 20:00 | likon 986.2 | fravik -0.4
+  NOWCAST VINDUR: maeling 1.5 m/s kl 20:00 a moti likonum 1.8 -> fravik -0.3 (aldur 0.3 klst)
+  NOWCAST SKY: METAR 19% kl 20:00 á móti blöndu 33% -> frávik -14 (aldur 0.3 klst)
   URKOMUGERD: snjor Tw<=0.25 | rigning Tw>=0.90 (laert; maelt snjor 38, slydda 8, regn 170)
-  NOWCAST (v9.4): ovegid medaltal -0.6° en vegin blanda -0.8° -> fravik faert um +0.26° i +0.03°
+  NOWCAST (v9.4): ovegid medaltal -0.7° en vegin blanda -0.6° -> fravik faert um -0.10° i +0.07°
   [SPA-GREINING @0klst - berid saman vid maelingu ofar]
-    hiti  : blanda -0.04 +0.04 -> -0.8
-    vindur: blanda 1.41 +0.13 -> 2.07
-    att   : blanda 186.8 +4.2 -> 186.8
-    sky   : blanda 55.01 -6.9 -> 15
+    hiti  : blanda 0.2 +0.03 -> -0.5
+    vindur: blanda 1.7 +0.02 -> 1.36
+    att   : blanda 208.2 +4.2 -> 208.2
+    sky   : blanda 27.53 -5.1 -> 14
     medlimir i blondu: hiti=9 vindur=9 sky=9 att=9 (af 9)
-    leidrettir medlimir hiti: [0.0, -0.3, 0.0, 0.9, 1.0, -0.3, 0.2, 0.0, -0.8]
-    leidrettir medlimir vind: [1.9, 1.4, 1.0, 1.6, 1.3, 0.6, 2.6, 3.0, 1.7]
+    leidrettir medlimir hiti: [0.5, 0.2, 0.1, 0.8, 0.1, -0.5, -0.5, 0.0, 1.0]
+    leidrettir medlimir vind: [2.0, 2.1, 0.8, 2.1, 1.5, 1.9, 3.5, 2.0, 1.2]
   [SPA-GREINING @1klst - berid saman vid maelingu ofar]
-    hiti  : blanda 0.23 +0.04 -> -0.51
-    vindur: blanda 1.77 +0.13 -> 2.25
-    att   : blanda 201.0 +4.2 -> 201.0
-    sky   : blanda 28.67 -6.9 -> 0
+    hiti  : blanda -0.23 +0.03 -> -1.62
+    vindur: blanda 1.39 +0.02 -> 1.14
+    att   : blanda 151.1 +4.2 -> 151.1
+    sky   : blanda 7.87 -5.1 -> 0
     medlimir i blondu: hiti=9 vindur=9 sky=9 att=9 (af 9)
-    leidrettir medlimir hiti: [0.5, 0.2, 0.1, 0.8, 0.1, -0.5, -0.5, 0.0, 0.0]
-    leidrettir medlimir vind: [2.0, 2.1, 0.8, 2.1, 1.5, 1.9, 3.5, 2.0, 1.5]
+    leidrettir medlimir hiti: [0.0, -0.1, 0.1, 0.7, 0.5, -0.4, -0.9, -1.0, 1.4]
+    leidrettir medlimir vind: [1.4, 0.6, 0.6, 2.9, 1.3, 0.7, 3.2, 2.0, 1.4]
   OK 120 klst | 6 dagar | 20 timaraufir fylltar
   Jolly skrad i safnid: 6 spalengdir
 YFIRLIT (@6 klst):
   gjafi      hiti        vindur      att         urkoma      sky
-  dmi         0.6  14%   0.7  13%  33.8   8%   0.1  11%  21.0   9% 
-  knmi        0.7  13%   0.8  11%  42.3   6%   0.1  12%  23.9   8% 
-  ecmwf       1.2   7%   0.7  11%  19.5  12%   0.0  19%  15.7  11% 
-  icon        0.7  11%   0.8  10%  17.3  13%   0.0  13%  14.8  11% 
-  ukmo        0.9   9%   0.6  14%  18.8  12%   0.0  16%  15.1  11% 
-  mfr         0.8  11%   0.8  10%  16.8  13%   0.1  11%  17.0  10% 
-  gfs         0.8  11%   1.1   8%  18.0  13%   0.3   3%  18.3   9% 
-  harmonie    0.5  18%   0.9  10%  35.4   7%   --gogn     7.4  20% 
-  metno       1.3   6%   0.7  11%  13.3  16%   0.0  15%  16.4  10% 
+  dmi         0.6  14%   0.7  13%  33.8   8%   0.1  11%  19.3  11% 
+  knmi        0.6  13%   0.8  11%  42.3   6%   0.1  12%  26.9   8% 
+  ecmwf       1.1   7%   0.6  12%  19.5  12%   0.0  19%  16.6  11% 
+  icon        0.6  12%   0.7  11%  17.3  13%   0.0  13%  13.9  13% 
+  ukmo        0.8   9%   0.6  13%  18.8  12%   0.0  16%  13.9  13% 
+  mfr         0.7  11%   0.8  10%  16.8  13%   0.1  11%  15.2  12% 
+  gfs         0.8  10%   0.9   8%  18.0  13%   0.2   3%  26.5   7% 
+  harmonie    0.5  18%   0.8  11%  35.4   7%   --gogn    12.7  14% 
+  metno       1.2   6%   0.6  12%  13.3  16%   0.0  15%  17.5  11% 
   --------------------------------------------------------------
-  JOLLY       0.8   -    0.7   -   22.0   -    0.1   -   46.6   -  
-  restbias@1klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.04  vind +0.13  att +4.2  urk x0.60  sky -6.9
-  restbias@3klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.00  vind -0.19  att +5.4  urk x0.60  sky -9.9
-  restbias@6klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.35  vind -0.07  att +6.2  urk x0.60  sky -10.7
-  restbias@12klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.25  vind -0.11  att +6.5  urk x0.60  sky -7.8
-  restbias@24klst ⚡  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.45  vind -0.29  att +8.9  urk x0.60  sky -11.1
-  restbias@48klst ⚡  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -1.30  vind -0.93  att +8.9  urk x0.60  sky -12.0
+  JOLLY       0.7   -    0.7   -   22.0   -    0.1   -   41.3   -  
+  restbias@1klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti +0.03  vind +0.02  att +4.2  urk x0.60  sky -5.1
+  restbias@3klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.06  vind -0.24  att +5.4  urk x0.60  sky -8.2
+  restbias@6klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.30  vind -0.03  att +6.2  urk x0.60  sky -9.7
+  restbias@12klst  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.24  vind -0.07  att +6.5  urk x0.60  sky -9.6
+  restbias@24klst ⚡  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -0.18  vind -0.24  att +8.9  urk x0.60  sky -11.5
+  restbias@48klst ⚡  (VIRK: - | OVIRK: hiti,vindur,att,sky)   hiti -1.21  vind -0.81  att +8.9  urk x0.60  sky -12.0
 
 YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
   gjafi            1kl        3kl        6kl       12kl       24kl       48kl
-  dmi        0.70(13%)  0.61(14%)  0.65(14%)  0.65(15%)  0.52(16%)  0.85(10%)
-  knmi       0.63(14%)  0.65(13%)  0.68(13%)  0.72(13%)  0.54(15%)  0.93( 9%)
-  ecmwf      1.00( 8%)  1.04( 8%)  1.25( 7%)  1.22( 7%)  1.08( 7%)  0.84( 9%)
-  icon       0.70(11%)  0.72(11%)  0.73(11%)  0.69(12%)  0.66(11%)  0.56(13%)
-  ukmo       0.69(12%)  0.82( 9%)  0.91( 9%)  0.88(10%)  0.76(10%)  0.51(14%)
-  mfr        0.81(10%)  0.76(10%)  0.78(11%)  0.85(10%)  0.74(10%)  0.48(15%)
-  gfs        0.92( 9%)  0.92( 9%)  0.76(11%)  0.83(10%)  1.03( 7%)  0.95( 8%)
-  harmonie   0.59(16%)  0.47(19%)  0.53(18%)  0.57(17%)  0.46(18%)  0.74(12%)
-  metno      1.09( 7%)  1.08( 7%)  1.35( 6%)  1.17( 7%)  1.19( 6%)  0.83( 9%)
+  dmi        0.62(14%)  0.58(14%)  0.64(14%)  0.68(14%)  0.58(14%)  0.75(11%)
+  knmi       0.60(14%)  0.62(13%)  0.64(13%)  0.69(13%)  0.47(16%)  0.87( 9%)
+  ecmwf      0.88( 9%)  0.92( 8%)  1.11( 7%)  1.12( 7%)  0.98( 8%)  0.79( 9%)
+  icon       0.63(12%)  0.65(11%)  0.65(12%)  0.62(13%)  0.63(11%)  0.59(12%)
+  ukmo       0.70(11%)  0.81( 9%)  0.84( 9%)  0.81(10%)  0.67(11%)  0.45(15%)
+  mfr        0.78(10%)  0.74(10%)  0.71(11%)  0.80(10%)  0.65(11%)  0.50(14%)
+  gfs        0.92( 8%)  0.93( 8%)  0.77(10%)  0.75(11%)  1.06( 7%)  0.88( 8%)
+  harmonie   0.55(16%)  0.44(19%)  0.51(18%)  0.62(15%)  0.58(15%)  0.67(13%)
+  metno      0.99( 8%)  0.98( 8%)  1.22( 6%)  1.06( 8%)  1.08( 7%)  0.76( 9%)
   ---------------------------------------------------------------------------
-  jolly     0.65(n1717) 0.67(n1718) 0.79(n1719) 0.75(n1716) 0.64(n1715) 0.97(n1712)
+  jolly     0.57(n1718) 0.65(n1719) 0.70(n1720) 0.69(n1717) 0.64(n1716) 0.93(n1713)
   SKILYRT HITABIAS (@1 klst, reitir med >= 3 por):
-    dmi       N-dagur -0.25(n2227)  A-dagur -0.38(n957)  S-dagur -0.38(n6841)  V-dagur +0.27(n1053)  N-nott +0.09(n193)  A-nott -0.07(n63)  S-nott -0.24(n271)  V-nott -0.19(n36)
-    knmi      N-dagur -0.25(n2227)  A-dagur -0.37(n957)  S-dagur -0.32(n6841)  V-dagur +0.31(n1053)  N-nott -0.06(n193)  A-nott -0.01(n63)  S-nott -0.21(n271)  V-nott -0.19(n36)
-    ecmwf     N-dagur -0.49(n2227)  A-dagur +0.11(n957)  S-dagur +0.34(n6841)  V-dagur +0.37(n1053)  N-nott -1.32(n193)  A-nott -2.38(n63)  S-nott -1.16(n271)  V-nott -1.29(n36)
-    icon      N-dagur -0.03(n2227)  A-dagur +0.07(n957)  S-dagur +0.38(n6841)  V-dagur +0.97(n1053)  N-nott -0.58(n193)  A-nott -1.41(n63)  S-nott -0.46(n271)  V-nott -0.63(n36)
-    ukmo      N-dagur -0.46(n2227)  A-dagur +0.37(n957)  S-dagur +0.33(n6841)  V-dagur +0.73(n1053)  N-nott -0.79(n193)  A-nott -1.23(n63)  S-nott -0.81(n271)  V-nott -0.51(n36)
-    mfr       N-dagur -0.05(n2227)  A-dagur +0.07(n957)  S-dagur +0.01(n6841)  V-dagur +0.31(n1053)  N-nott -0.94(n193)  A-nott -2.00(n63)  S-nott -1.49(n271)  V-nott -1.20(n36)
-    gfs       N-dagur -0.04(n2227)  A-dagur +0.45(n957)  S-dagur +0.98(n6841)  V-dagur +1.69(n1053)  N-nott -0.67(n193)  A-nott -1.47(n63)  S-nott -0.95(n271)  V-nott -0.72(n36)
-    harmonie  N-dagur -0.28(n2186)  A-dagur -0.22(n939)  S-dagur -0.03(n6565)  V-dagur +0.18(n1007)  N-nott +0.28(n160)  A-nott +0.73(n45)  S-nott +0.27(n236)  V-nott -0.42(n30)
-    metno     N-dagur -0.47(n2279)  A-dagur +0.06(n970)  S-dagur +0.18(n6899)  V-dagur +0.35(n1060)  N-nott -1.27(n193)  A-nott -2.35(n63)  S-nott -1.26(n271)  V-nott -1.21(n36)
+    dmi       N-dagur -0.25(n2227)  A-dagur -0.38(n958)  S-dagur -0.38(n6846)  V-dagur +0.27(n1053)  N-nott +0.09(n193)  A-nott -0.07(n63)  S-nott -0.24(n271)  V-nott -0.19(n36)
+    knmi      N-dagur -0.25(n2227)  A-dagur -0.37(n958)  S-dagur -0.32(n6846)  V-dagur +0.31(n1053)  N-nott -0.06(n193)  A-nott -0.01(n63)  S-nott -0.21(n271)  V-nott -0.19(n36)
+    ecmwf     N-dagur -0.49(n2227)  A-dagur +0.11(n958)  S-dagur +0.33(n6846)  V-dagur +0.37(n1053)  N-nott -1.32(n193)  A-nott -2.38(n63)  S-nott -1.16(n271)  V-nott -1.29(n36)
+    icon      N-dagur -0.03(n2227)  A-dagur +0.07(n958)  S-dagur +0.38(n6846)  V-dagur +0.97(n1053)  N-nott -0.58(n193)  A-nott -1.41(n63)  S-nott -0.46(n271)  V-nott -0.63(n36)
+    ukmo      N-dagur -0.46(n2227)  A-dagur +0.37(n958)  S-dagur +0.33(n6846)  V-dagur +0.73(n1053)  N-nott -0.79(n193)  A-nott -1.23(n63)  S-nott -0.81(n271)  V-nott -0.51(n36)
+    mfr       N-dagur -0.05(n2227)  A-dagur +0.07(n958)  S-dagur +0.01(n6846)  V-dagur +0.31(n1053)  N-nott -0.94(n193)  A-nott -2.00(n63)  S-nott -1.49(n271)  V-nott -1.20(n36)
+    gfs       N-dagur -0.04(n2227)  A-dagur +0.45(n958)  S-dagur +0.98(n6846)  V-dagur +1.69(n1053)  N-nott -0.67(n193)  A-nott -1.47(n63)  S-nott -0.95(n271)  V-nott -0.72(n36)
+    harmonie  N-dagur -0.28(n2186)  A-dagur -0.22(n940)  S-dagur -0.03(n6570)  V-dagur +0.18(n1007)  N-nott +0.28(n160)  A-nott +0.73(n45)  S-nott +0.27(n236)  V-nott -0.42(n30)
+    metno     N-dagur -0.47(n2279)  A-dagur +0.06(n971)  S-dagur +0.18(n6904)  V-dagur +0.35(n1060)  N-nott -1.27(n193)  A-nott -2.35(n63)  S-nott -1.26(n271)  V-nott -1.21(n36)
   SKILYRT HITABIAS (@3 klst, reitir med >= 3 por):
-    dmi       N-dagur -0.25(n2154)  A-dagur -0.37(n957)  S-dagur -0.39(n6879)  V-dagur +0.29(n1072)  N-nott +0.11(n165)  A-nott -0.10(n60)  S-nott -0.30(n231)  V-nott +0.01(n31)
-    knmi      N-dagur -0.23(n2154)  A-dagur -0.36(n957)  S-dagur -0.33(n6879)  V-dagur +0.34(n1072)  N-nott -0.07(n165)  A-nott -0.05(n60)  S-nott -0.25(n231)  V-nott -0.05(n31)
-    ecmwf     N-dagur -0.46(n2154)  A-dagur +0.12(n957)  S-dagur +0.34(n6879)  V-dagur +0.40(n1072)  N-nott -1.45(n165)  A-nott -2.40(n60)  S-nott -1.22(n231)  V-nott -1.25(n31)
-    icon      N-dagur -0.00(n2154)  A-dagur +0.07(n957)  S-dagur +0.37(n6879)  V-dagur +1.01(n1072)  N-nott -0.66(n165)  A-nott -1.41(n60)  S-nott -0.48(n231)  V-nott -0.51(n31)
-    ukmo      N-dagur -0.42(n2154)  A-dagur +0.36(n957)  S-dagur +0.32(n6879)  V-dagur +0.78(n1072)  N-nott -0.83(n165)  A-nott -1.19(n60)  S-nott -0.82(n231)  V-nott -0.63(n31)
-    mfr       N-dagur -0.04(n2154)  A-dagur +0.07(n957)  S-dagur +0.00(n6879)  V-dagur +0.34(n1072)  N-nott -1.04(n165)  A-nott -1.98(n60)  S-nott -1.53(n231)  V-nott -1.10(n31)
-    gfs       N-dagur +0.01(n2154)  A-dagur +0.43(n957)  S-dagur +0.99(n6879)  V-dagur +1.74(n1072)  N-nott -0.62(n165)  A-nott -1.41(n60)  S-nott -0.98(n231)  V-nott -0.60(n31)
-    harmonie  N-dagur -0.25(n2144)  A-dagur -0.21(n955)  S-dagur -0.03(n6832)  V-dagur +0.22(n1063)  N-nott +0.21(n164)  A-nott -0.00(n57)  S-nott +0.24(n230)  V-nott -0.05(n30)
-    metno     N-dagur -0.44(n2191)  A-dagur +0.08(n965)  S-dagur +0.18(n6921)  V-dagur +0.38(n1079)  N-nott -1.38(n169)  A-nott -2.37(n60)  S-nott -1.34(n236)  V-nott -1.14(n31)
+    dmi       N-dagur -0.25(n2154)  A-dagur -0.37(n958)  S-dagur -0.39(n6884)  V-dagur +0.29(n1072)  N-nott +0.11(n165)  A-nott -0.10(n60)  S-nott -0.30(n231)  V-nott +0.01(n31)
+    knmi      N-dagur -0.23(n2154)  A-dagur -0.36(n958)  S-dagur -0.33(n6884)  V-dagur +0.34(n1072)  N-nott -0.07(n165)  A-nott -0.05(n60)  S-nott -0.25(n231)  V-nott -0.05(n31)
+    ecmwf     N-dagur -0.46(n2154)  A-dagur +0.11(n958)  S-dagur +0.34(n6884)  V-dagur +0.40(n1072)  N-nott -1.45(n165)  A-nott -2.40(n60)  S-nott -1.22(n231)  V-nott -1.25(n31)
+    icon      N-dagur -0.00(n2154)  A-dagur +0.07(n958)  S-dagur +0.37(n6884)  V-dagur +1.01(n1072)  N-nott -0.66(n165)  A-nott -1.41(n60)  S-nott -0.48(n231)  V-nott -0.51(n31)
+    ukmo      N-dagur -0.42(n2154)  A-dagur +0.35(n958)  S-dagur +0.32(n6884)  V-dagur +0.78(n1072)  N-nott -0.83(n165)  A-nott -1.19(n60)  S-nott -0.82(n231)  V-nott -0.63(n31)
+    mfr       N-dagur -0.04(n2154)  A-dagur +0.07(n958)  S-dagur +0.00(n6884)  V-dagur +0.34(n1072)  N-nott -1.04(n165)  A-nott -1.98(n60)  S-nott -1.53(n231)  V-nott -1.10(n31)
+    gfs       N-dagur +0.01(n2154)  A-dagur +0.43(n958)  S-dagur +0.99(n6884)  V-dagur +1.74(n1072)  N-nott -0.62(n165)  A-nott -1.41(n60)  S-nott -0.98(n231)  V-nott -0.60(n31)
+    harmonie  N-dagur -0.25(n2144)  A-dagur -0.20(n956)  S-dagur -0.03(n6837)  V-dagur +0.22(n1063)  N-nott +0.21(n164)  A-nott -0.00(n57)  S-nott +0.24(n230)  V-nott -0.05(n30)
+    metno     N-dagur -0.44(n2191)  A-dagur +0.08(n966)  S-dagur +0.18(n6926)  V-dagur +0.38(n1079)  N-nott -1.38(n169)  A-nott -2.37(n60)  S-nott -1.34(n236)  V-nott -1.14(n31)
   SKILYRT HITABIAS (@6 klst, reitir med >= 3 por):
-    dmi       N-dagur -0.27(n2096)  A-dagur -0.41(n912)  S-dagur -0.39(n6740)  V-dagur +0.31(n1033)  N-nott +0.15(n181)  A-nott -0.10(n53)  S-nott -0.33(n264)  V-nott -0.19(n36)
-    knmi      N-dagur -0.25(n2096)  A-dagur -0.40(n912)  S-dagur -0.33(n6740)  V-dagur +0.36(n1033)  N-nott -0.01(n181)  A-nott -0.01(n53)  S-nott -0.30(n264)  V-nott -0.19(n36)
-    ecmwf     N-dagur -0.48(n2096)  A-dagur +0.13(n912)  S-dagur +0.34(n6740)  V-dagur +0.41(n1033)  N-nott -1.25(n181)  A-nott -2.44(n53)  S-nott -1.23(n264)  V-nott -1.29(n36)
-    icon      N-dagur -0.01(n2096)  A-dagur +0.06(n912)  S-dagur +0.38(n6740)  V-dagur +1.00(n1033)  N-nott -0.51(n181)  A-nott -1.45(n53)  S-nott -0.53(n264)  V-nott -0.63(n36)
-    ukmo      N-dagur -0.45(n2096)  A-dagur +0.38(n912)  S-dagur +0.33(n6740)  V-dagur +0.80(n1033)  N-nott -0.71(n181)  A-nott -1.25(n53)  S-nott -0.90(n264)  V-nott -0.51(n36)
-    mfr       N-dagur -0.05(n2096)  A-dagur +0.07(n912)  S-dagur +0.01(n6740)  V-dagur +0.36(n1033)  N-nott -0.92(n181)  A-nott -2.09(n53)  S-nott -1.58(n264)  V-nott -1.20(n36)
-    gfs       N-dagur +0.00(n2096)  A-dagur +0.47(n912)  S-dagur +1.00(n6740)  V-dagur +1.72(n1033)  N-nott -0.55(n181)  A-nott -1.46(n53)  S-nott -1.05(n264)  V-nott -0.72(n36)
-    harmonie  N-dagur -0.28(n2094)  A-dagur -0.26(n921)  S-dagur -0.03(n6675)  V-dagur +0.23(n1014)  N-nott +0.29(n175)  A-nott -0.17(n50)  S-nott +0.15(n258)  V-nott -0.41(n35)
-    metno     N-dagur -0.45(n2143)  A-dagur +0.08(n928)  S-dagur +0.19(n6775)  V-dagur +0.38(n1039)  N-nott -1.19(n181)  A-nott -2.49(n53)  S-nott -1.36(n264)  V-nott -1.21(n36)
+    dmi       N-dagur -0.27(n2096)  A-dagur -0.41(n913)  S-dagur -0.39(n6745)  V-dagur +0.31(n1033)  N-nott +0.15(n181)  A-nott -0.10(n53)  S-nott -0.33(n264)  V-nott -0.19(n36)
+    knmi      N-dagur -0.25(n2096)  A-dagur -0.40(n913)  S-dagur -0.33(n6745)  V-dagur +0.36(n1033)  N-nott -0.01(n181)  A-nott -0.01(n53)  S-nott -0.30(n264)  V-nott -0.19(n36)
+    ecmwf     N-dagur -0.48(n2096)  A-dagur +0.13(n913)  S-dagur +0.34(n6745)  V-dagur +0.41(n1033)  N-nott -1.25(n181)  A-nott -2.44(n53)  S-nott -1.23(n264)  V-nott -1.29(n36)
+    icon      N-dagur -0.01(n2096)  A-dagur +0.06(n913)  S-dagur +0.38(n6745)  V-dagur +1.00(n1033)  N-nott -0.51(n181)  A-nott -1.45(n53)  S-nott -0.53(n264)  V-nott -0.63(n36)
+    ukmo      N-dagur -0.45(n2096)  A-dagur +0.38(n913)  S-dagur +0.33(n6745)  V-dagur +0.80(n1033)  N-nott -0.71(n181)  A-nott -1.25(n53)  S-nott -0.90(n264)  V-nott -0.51(n36)
+    mfr       N-dagur -0.05(n2096)  A-dagur +0.07(n913)  S-dagur +0.01(n6745)  V-dagur +0.36(n1033)  N-nott -0.92(n181)  A-nott -2.09(n53)  S-nott -1.58(n264)  V-nott -1.20(n36)
+    gfs       N-dagur +0.00(n2096)  A-dagur +0.47(n913)  S-dagur +1.00(n6745)  V-dagur +1.72(n1033)  N-nott -0.55(n181)  A-nott -1.46(n53)  S-nott -1.05(n264)  V-nott -0.72(n36)
+    harmonie  N-dagur -0.28(n2094)  A-dagur -0.26(n922)  S-dagur -0.03(n6680)  V-dagur +0.23(n1014)  N-nott +0.29(n175)  A-nott -0.17(n50)  S-nott +0.15(n258)  V-nott -0.41(n35)
+    metno     N-dagur -0.45(n2143)  A-dagur +0.08(n929)  S-dagur +0.19(n6780)  V-dagur +0.38(n1039)  N-nott -1.19(n181)  A-nott -2.49(n53)  S-nott -1.36(n264)  V-nott -1.21(n36)
   SKILYRT HITABIAS (@12 klst, reitir med >= 3 por):
-    dmi       N-dagur -0.25(n2021)  A-dagur -0.40(n916)  S-dagur -0.39(n6711)  V-dagur +0.30(n1070)  N-nott +0.13(n182)  A-nott -0.07(n63)  S-nott -0.21(n268)  V-nott -0.19(n36)
-    knmi      N-dagur -0.23(n2021)  A-dagur -0.38(n916)  S-dagur -0.32(n6711)  V-dagur +0.34(n1070)  N-nott -0.02(n182)  A-nott -0.01(n63)  S-nott -0.17(n268)  V-nott -0.19(n36)
-    ecmwf     N-dagur -0.46(n2021)  A-dagur +0.13(n916)  S-dagur +0.34(n6711)  V-dagur +0.38(n1070)  N-nott -1.26(n182)  A-nott -2.38(n63)  S-nott -1.13(n268)  V-nott -1.29(n36)
-    icon      N-dagur +0.01(n2021)  A-dagur +0.06(n916)  S-dagur +0.37(n6711)  V-dagur +0.99(n1070)  N-nott -0.54(n182)  A-nott -1.41(n63)  S-nott -0.40(n268)  V-nott -0.63(n36)
-    ukmo      N-dagur -0.43(n2021)  A-dagur +0.35(n916)  S-dagur +0.32(n6711)  V-dagur +0.77(n1070)  N-nott -0.73(n182)  A-nott -1.23(n63)  S-nott -0.78(n268)  V-nott -0.51(n36)
-    mfr       N-dagur -0.05(n2021)  A-dagur +0.07(n916)  S-dagur -0.00(n6711)  V-dagur +0.33(n1070)  N-nott -0.87(n182)  A-nott -2.00(n63)  S-nott -1.47(n268)  V-nott -1.20(n36)
-    gfs       N-dagur +0.03(n2021)  A-dagur +0.46(n916)  S-dagur +0.99(n6711)  V-dagur +1.69(n1070)  N-nott -0.64(n182)  A-nott -1.47(n63)  S-nott -0.95(n268)  V-nott -0.72(n36)
-    harmonie  N-dagur -0.27(n2031)  A-dagur -0.21(n918)  S-dagur -0.03(n6661)  V-dagur +0.21(n1054)  N-nott +0.28(n176)  A-nott -0.00(n60)  S-nott +0.29(n261)  V-nott -0.41(n35)
-    metno     N-dagur -0.44(n2071)  A-dagur +0.09(n932)  S-dagur +0.18(n6749)  V-dagur +0.36(n1074)  N-nott -1.21(n182)  A-nott -2.35(n63)  S-nott -1.24(n268)  V-nott -1.21(n36)
+    dmi       N-dagur -0.25(n2021)  A-dagur -0.39(n917)  S-dagur -0.39(n6716)  V-dagur +0.30(n1070)  N-nott +0.13(n182)  A-nott -0.07(n63)  S-nott -0.21(n268)  V-nott -0.19(n36)
+    knmi      N-dagur -0.23(n2021)  A-dagur -0.38(n917)  S-dagur -0.33(n6716)  V-dagur +0.34(n1070)  N-nott -0.02(n182)  A-nott -0.01(n63)  S-nott -0.17(n268)  V-nott -0.19(n36)
+    ecmwf     N-dagur -0.46(n2021)  A-dagur +0.13(n917)  S-dagur +0.34(n6716)  V-dagur +0.38(n1070)  N-nott -1.26(n182)  A-nott -2.38(n63)  S-nott -1.13(n268)  V-nott -1.29(n36)
+    icon      N-dagur +0.01(n2021)  A-dagur +0.06(n917)  S-dagur +0.37(n6716)  V-dagur +0.99(n1070)  N-nott -0.54(n182)  A-nott -1.41(n63)  S-nott -0.40(n268)  V-nott -0.63(n36)
+    ukmo      N-dagur -0.43(n2021)  A-dagur +0.35(n917)  S-dagur +0.32(n6716)  V-dagur +0.77(n1070)  N-nott -0.73(n182)  A-nott -1.23(n63)  S-nott -0.78(n268)  V-nott -0.51(n36)
+    mfr       N-dagur -0.05(n2021)  A-dagur +0.07(n917)  S-dagur -0.00(n6716)  V-dagur +0.33(n1070)  N-nott -0.87(n182)  A-nott -2.00(n63)  S-nott -1.47(n268)  V-nott -1.20(n36)
+    gfs       N-dagur +0.03(n2021)  A-dagur +0.46(n917)  S-dagur +0.99(n6716)  V-dagur +1.69(n1070)  N-nott -0.64(n182)  A-nott -1.47(n63)  S-nott -0.95(n268)  V-nott -0.72(n36)
+    harmonie  N-dagur -0.27(n2031)  A-dagur -0.21(n919)  S-dagur -0.03(n6666)  V-dagur +0.21(n1054)  N-nott +0.28(n176)  A-nott -0.00(n60)  S-nott +0.29(n261)  V-nott -0.41(n35)
+    metno     N-dagur -0.44(n2071)  A-dagur +0.09(n933)  S-dagur +0.18(n6754)  V-dagur +0.36(n1074)  N-nott -1.21(n182)  A-nott -2.35(n63)  S-nott -1.24(n268)  V-nott -1.21(n36)
   SKILYRT HITABIAS (@24 klst, reitir med >= 3 por):
-    dmi       N-dagur -0.25(n2079)  A-dagur -0.39(n924)  S-dagur -0.37(n6771)  V-dagur +0.27(n1053)  N-nott +0.12(n185)  A-nott -0.07(n63)  S-nott -0.12(n265)  V-nott -0.19(n36)
-    knmi      N-dagur -0.25(n2079)  A-dagur -0.38(n924)  S-dagur -0.31(n6771)  V-dagur +0.32(n1053)  N-nott -0.03(n185)  A-nott -0.01(n63)  S-nott -0.10(n265)  V-nott -0.19(n36)
-    ecmwf     N-dagur -0.48(n2079)  A-dagur +0.13(n924)  S-dagur +0.36(n6771)  V-dagur +0.39(n1053)  N-nott -1.34(n185)  A-nott -2.38(n63)  S-nott -1.08(n265)  V-nott -1.29(n36)
-    icon      N-dagur +0.00(n2079)  A-dagur +0.09(n924)  S-dagur +0.40(n6771)  V-dagur +1.00(n1053)  N-nott -0.59(n185)  A-nott -1.41(n63)  S-nott -0.34(n265)  V-nott -0.63(n36)
-    ukmo      N-dagur -0.43(n2079)  A-dagur +0.37(n924)  S-dagur +0.32(n6771)  V-dagur +0.77(n1053)  N-nott -0.74(n185)  A-nott -1.23(n63)  S-nott -0.72(n265)  V-nott -0.51(n36)
-    mfr       N-dagur -0.04(n2079)  A-dagur +0.10(n924)  S-dagur +0.03(n6771)  V-dagur +0.33(n1053)  N-nott -0.97(n185)  A-nott -2.00(n63)  S-nott -1.39(n265)  V-nott -1.20(n36)
-    gfs       N-dagur -0.01(n2079)  A-dagur +0.46(n924)  S-dagur +0.99(n6771)  V-dagur +1.72(n1053)  N-nott -0.64(n185)  A-nott -1.47(n63)  S-nott -0.88(n265)  V-nott -0.72(n36)
-    harmonie  N-dagur -0.29(n2069)  A-dagur -0.19(n932)  S-dagur -0.01(n6714)  V-dagur +0.19(n1039)  N-nott +0.27(n179)  A-nott -0.00(n60)  S-nott +0.35(n259)  V-nott -0.41(n35)
-    metno     N-dagur -0.46(n2123)  A-dagur +0.09(n941)  S-dagur +0.20(n6811)  V-dagur +0.37(n1059)  N-nott -1.29(n185)  A-nott -2.35(n63)  S-nott -1.18(n265)  V-nott -1.21(n36)
+    dmi       N-dagur -0.25(n2079)  A-dagur -0.39(n925)  S-dagur -0.37(n6776)  V-dagur +0.27(n1053)  N-nott +0.12(n185)  A-nott -0.07(n63)  S-nott -0.12(n265)  V-nott -0.19(n36)
+    knmi      N-dagur -0.25(n2079)  A-dagur -0.38(n925)  S-dagur -0.31(n6776)  V-dagur +0.32(n1053)  N-nott -0.03(n185)  A-nott -0.01(n63)  S-nott -0.10(n265)  V-nott -0.19(n36)
+    ecmwf     N-dagur -0.48(n2079)  A-dagur +0.13(n925)  S-dagur +0.36(n6776)  V-dagur +0.39(n1053)  N-nott -1.34(n185)  A-nott -2.38(n63)  S-nott -1.08(n265)  V-nott -1.29(n36)
+    icon      N-dagur +0.00(n2079)  A-dagur +0.09(n925)  S-dagur +0.40(n6776)  V-dagur +1.00(n1053)  N-nott -0.59(n185)  A-nott -1.41(n63)  S-nott -0.34(n265)  V-nott -0.63(n36)
+    ukmo      N-dagur -0.43(n2079)  A-dagur +0.37(n925)  S-dagur +0.32(n6776)  V-dagur +0.77(n1053)  N-nott -0.74(n185)  A-nott -1.23(n63)  S-nott -0.72(n265)  V-nott -0.51(n36)
+    mfr       N-dagur -0.04(n2079)  A-dagur +0.10(n925)  S-dagur +0.03(n6776)  V-dagur +0.33(n1053)  N-nott -0.97(n185)  A-nott -2.00(n63)  S-nott -1.39(n265)  V-nott -1.20(n36)
+    gfs       N-dagur -0.01(n2079)  A-dagur +0.46(n925)  S-dagur +0.99(n6776)  V-dagur +1.72(n1053)  N-nott -0.64(n185)  A-nott -1.47(n63)  S-nott -0.88(n265)  V-nott -0.72(n36)
+    harmonie  N-dagur -0.29(n2069)  A-dagur -0.19(n933)  S-dagur -0.01(n6719)  V-dagur +0.19(n1039)  N-nott +0.27(n179)  A-nott -0.00(n60)  S-nott +0.35(n259)  V-nott -0.41(n35)
+    metno     N-dagur -0.46(n2123)  A-dagur +0.09(n942)  S-dagur +0.20(n6816)  V-dagur +0.37(n1059)  N-nott -1.29(n185)  A-nott -2.35(n63)  S-nott -1.18(n265)  V-nott -1.21(n36)
   SKILYRT HITABIAS (@48 klst, reitir med >= 3 por):
-    dmi       N-dagur -0.21(n2002)  A-dagur -0.23(n888)  S-dagur -0.38(n6735)  V-dagur +0.26(n1015)  N-nott +0.20(n159)  A-nott -0.07(n63)  S-nott -0.12(n265)  V-nott -0.19(n36)
-    knmi      N-dagur -0.20(n2002)  A-dagur -0.23(n888)  S-dagur -0.32(n6735)  V-dagur +0.31(n1015)  N-nott +0.11(n159)  A-nott -0.01(n63)  S-nott -0.10(n265)  V-nott -0.19(n36)
-    ecmwf     N-dagur -0.41(n2002)  A-dagur +0.32(n888)  S-dagur +0.34(n6735)  V-dagur +0.36(n1015)  N-nott -1.38(n159)  A-nott -2.38(n63)  S-nott -1.08(n265)  V-nott -1.29(n36)
-    icon      N-dagur +0.06(n2002)  A-dagur +0.23(n888)  S-dagur +0.39(n6735)  V-dagur +0.99(n1015)  N-nott -0.60(n159)  A-nott -1.41(n63)  S-nott -0.34(n265)  V-nott -0.63(n36)
-    ukmo      N-dagur -0.43(n2002)  A-dagur +0.37(n888)  S-dagur +0.30(n6735)  V-dagur +0.70(n1015)  N-nott -0.74(n159)  A-nott -1.23(n63)  S-nott -0.72(n265)  V-nott -0.51(n36)
-    mfr       N-dagur -0.01(n2002)  A-dagur +0.23(n888)  S-dagur +0.01(n6735)  V-dagur +0.27(n1015)  N-nott -0.97(n159)  A-nott -2.00(n63)  S-nott -1.39(n265)  V-nott -1.20(n36)
-    gfs       N-dagur +0.02(n2002)  A-dagur +0.57(n888)  S-dagur +0.99(n6735)  V-dagur +1.70(n1015)  N-nott -0.69(n159)  A-nott -1.47(n63)  S-nott -0.88(n265)  V-nott -0.72(n36)
-    harmonie  N-dagur -0.26(n2009)  A-dagur -0.14(n894)  S-dagur -0.02(n6678)  V-dagur +0.18(n998)  N-nott +0.39(n153)  A-nott -0.00(n60)  S-nott +0.35(n259)  V-nott -0.41(n35)
-    metno     N-dagur -0.40(n2052)  A-dagur +0.25(n905)  S-dagur +0.19(n6777)  V-dagur +0.35(n1018)  N-nott -1.32(n159)  A-nott -2.35(n63)  S-nott -1.18(n265)  V-nott -1.21(n36)
+    dmi       N-dagur -0.21(n2002)  A-dagur -0.23(n889)  S-dagur -0.38(n6740)  V-dagur +0.26(n1015)  N-nott +0.20(n159)  A-nott -0.07(n63)  S-nott -0.12(n265)  V-nott -0.19(n36)
+    knmi      N-dagur -0.20(n2002)  A-dagur -0.23(n889)  S-dagur -0.32(n6740)  V-dagur +0.31(n1015)  N-nott +0.11(n159)  A-nott -0.01(n63)  S-nott -0.10(n265)  V-nott -0.19(n36)
+    ecmwf     N-dagur -0.41(n2002)  A-dagur +0.31(n889)  S-dagur +0.34(n6740)  V-dagur +0.36(n1015)  N-nott -1.38(n159)  A-nott -2.38(n63)  S-nott -1.08(n265)  V-nott -1.29(n36)
+    icon      N-dagur +0.06(n2002)  A-dagur +0.23(n889)  S-dagur +0.39(n6740)  V-dagur +0.99(n1015)  N-nott -0.60(n159)  A-nott -1.41(n63)  S-nott -0.34(n265)  V-nott -0.63(n36)
+    ukmo      N-dagur -0.43(n2002)  A-dagur +0.37(n889)  S-dagur +0.30(n6740)  V-dagur +0.70(n1015)  N-nott -0.74(n159)  A-nott -1.23(n63)  S-nott -0.72(n265)  V-nott -0.51(n36)
+    mfr       N-dagur -0.01(n2002)  A-dagur +0.23(n889)  S-dagur +0.01(n6740)  V-dagur +0.27(n1015)  N-nott -0.97(n159)  A-nott -2.00(n63)  S-nott -1.39(n265)  V-nott -1.20(n36)
+    gfs       N-dagur +0.02(n2002)  A-dagur +0.58(n889)  S-dagur +0.99(n6740)  V-dagur +1.70(n1015)  N-nott -0.69(n159)  A-nott -1.47(n63)  S-nott -0.88(n265)  V-nott -0.72(n36)
+    harmonie  N-dagur -0.26(n2009)  A-dagur -0.14(n895)  S-dagur -0.02(n6683)  V-dagur +0.18(n998)  N-nott +0.39(n153)  A-nott -0.00(n60)  S-nott +0.35(n259)  V-nott -0.41(n35)
+    metno     N-dagur -0.40(n2052)  A-dagur +0.25(n906)  S-dagur +0.19(n6782)  V-dagur +0.35(n1018)  N-nott -1.32(n159)  A-nott -2.35(n63)  S-nott -1.18(n265)  V-nott -1.21(n36)
   SKILYRT VINDBIAS (@1 klst, reitir med >= 3 por):
-    dmi       N-dagur +1.08(n2227)  A-dagur -2.11(n957)  S-dagur -0.01(n6841)  V-dagur +0.65(n1053)  N-nott +0.60(n193)  A-nott +0.50(n63)  S-nott +0.50(n271)  V-nott -0.63(n36)
-    knmi      N-dagur +1.20(n2227)  A-dagur -2.08(n957)  S-dagur +0.04(n6841)  V-dagur +0.74(n1053)  N-nott +0.60(n193)  A-nott +0.54(n63)  S-nott +0.59(n271)  V-nott -0.56(n36)
-    ecmwf     N-dagur +1.98(n2227)  A-dagur +1.11(n957)  S-dagur +1.35(n6841)  V-dagur +0.85(n1053)  N-nott +1.10(n193)  A-nott +0.77(n63)  S-nott +1.40(n271)  V-nott -0.04(n36)
-    icon      N-dagur +1.36(n2227)  A-dagur -0.86(n957)  S-dagur -0.12(n6841)  V-dagur +0.58(n1053)  N-nott +0.37(n193)  A-nott +0.29(n63)  S-nott +0.50(n271)  V-nott -0.44(n36)
-    ukmo      N-dagur +1.88(n2227)  A-dagur -0.50(n957)  S-dagur +0.68(n6841)  V-dagur +0.26(n1053)  N-nott +1.25(n193)  A-nott +0.67(n63)  S-nott +0.91(n271)  V-nott -0.43(n36)
-    mfr       N-dagur +1.12(n2227)  A-dagur -0.13(n957)  S-dagur +0.19(n6841)  V-dagur +0.54(n1053)  N-nott +0.29(n193)  A-nott -0.04(n63)  S-nott +0.52(n271)  V-nott -1.14(n36)
-    gfs       N-dagur +0.62(n2227)  A-dagur -1.02(n957)  S-dagur -0.40(n6841)  V-dagur -1.06(n1053)  N-nott -0.24(n193)  A-nott -0.37(n63)  S-nott -0.20(n271)  V-nott -0.75(n36)
-    harmonie  N-dagur +1.05(n2186)  A-dagur -1.93(n939)  S-dagur +0.03(n6565)  V-dagur +0.77(n1007)  N-nott +0.33(n160)  A-nott +0.76(n45)  S-nott +0.59(n236)  V-nott -0.33(n30)
-    metno     N-dagur +0.97(n2279)  A-dagur -0.28(n970)  S-dagur +0.27(n6899)  V-dagur -0.11(n1060)  N-nott +0.68(n193)  A-nott +0.46(n63)  S-nott +0.87(n271)  V-nott -0.82(n36)
+    dmi       N-dagur +1.08(n2227)  A-dagur -2.11(n958)  S-dagur -0.01(n6846)  V-dagur +0.65(n1053)  N-nott +0.60(n193)  A-nott +0.50(n63)  S-nott +0.50(n271)  V-nott -0.63(n36)
+    knmi      N-dagur +1.20(n2227)  A-dagur -2.07(n958)  S-dagur +0.04(n6846)  V-dagur +0.74(n1053)  N-nott +0.60(n193)  A-nott +0.54(n63)  S-nott +0.59(n271)  V-nott -0.56(n36)
+    ecmwf     N-dagur +1.98(n2227)  A-dagur +1.11(n958)  S-dagur +1.35(n6846)  V-dagur +0.85(n1053)  N-nott +1.10(n193)  A-nott +0.77(n63)  S-nott +1.40(n271)  V-nott -0.04(n36)
+    icon      N-dagur +1.36(n2227)  A-dagur -0.86(n958)  S-dagur -0.12(n6846)  V-dagur +0.58(n1053)  N-nott +0.37(n193)  A-nott +0.29(n63)  S-nott +0.50(n271)  V-nott -0.44(n36)
+    ukmo      N-dagur +1.88(n2227)  A-dagur -0.50(n958)  S-dagur +0.68(n6846)  V-dagur +0.26(n1053)  N-nott +1.25(n193)  A-nott +0.67(n63)  S-nott +0.91(n271)  V-nott -0.43(n36)
+    mfr       N-dagur +1.12(n2227)  A-dagur -0.13(n958)  S-dagur +0.19(n6846)  V-dagur +0.54(n1053)  N-nott +0.29(n193)  A-nott -0.04(n63)  S-nott +0.52(n271)  V-nott -1.14(n36)
+    gfs       N-dagur +0.62(n2227)  A-dagur -1.02(n958)  S-dagur -0.40(n6846)  V-dagur -1.06(n1053)  N-nott -0.24(n193)  A-nott -0.37(n63)  S-nott -0.20(n271)  V-nott -0.75(n36)
+    harmonie  N-dagur +1.05(n2186)  A-dagur -1.93(n940)  S-dagur +0.03(n6570)  V-dagur +0.77(n1007)  N-nott +0.33(n160)  A-nott +0.76(n45)  S-nott +0.59(n236)  V-nott -0.33(n30)
+    metno     N-dagur +0.97(n2279)  A-dagur -0.28(n971)  S-dagur +0.27(n6904)  V-dagur -0.11(n1060)  N-nott +0.68(n193)  A-nott +0.46(n63)  S-nott +0.87(n271)  V-nott -0.82(n36)
   SKILYRT VINDBIAS (@3 klst, reitir med >= 3 por):
-    dmi       N-dagur +1.07(n2154)  A-dagur -2.10(n957)  S-dagur -0.01(n6879)  V-dagur +0.68(n1072)  N-nott +0.51(n165)  A-nott +0.57(n60)  S-nott +0.51(n231)  V-nott -0.63(n31)
-    knmi      N-dagur +1.18(n2154)  A-dagur -2.07(n957)  S-dagur +0.04(n6879)  V-dagur +0.77(n1072)  N-nott +0.51(n165)  A-nott +0.61(n60)  S-nott +0.60(n231)  V-nott -0.58(n31)
-    ecmwf     N-dagur +1.97(n2154)  A-dagur +1.13(n957)  S-dagur +1.36(n6879)  V-dagur +0.86(n1072)  N-nott +0.98(n165)  A-nott +0.80(n60)  S-nott +1.43(n231)  V-nott -0.06(n31)
-    icon      N-dagur +1.36(n2154)  A-dagur -0.85(n957)  S-dagur -0.12(n6879)  V-dagur +0.59(n1072)  N-nott +0.32(n165)  A-nott +0.34(n60)  S-nott +0.52(n231)  V-nott -0.44(n31)
-    ukmo      N-dagur +1.88(n2154)  A-dagur -0.49(n957)  S-dagur +0.68(n6879)  V-dagur +0.27(n1072)  N-nott +1.12(n165)  A-nott +0.73(n60)  S-nott +0.94(n231)  V-nott -0.50(n31)
-    mfr       N-dagur +1.11(n2154)  A-dagur -0.12(n957)  S-dagur +0.19(n6879)  V-dagur +0.55(n1072)  N-nott +0.21(n165)  A-nott +0.00(n60)  S-nott +0.57(n231)  V-nott -1.08(n31)
-    gfs       N-dagur +0.61(n2154)  A-dagur -1.02(n957)  S-dagur -0.40(n6879)  V-dagur -1.08(n1072)  N-nott -0.37(n165)  A-nott -0.35(n60)  S-nott -0.21(n231)  V-nott -0.70(n31)
-    harmonie  N-dagur +1.02(n2144)  A-dagur -1.91(n955)  S-dagur +0.04(n6832)  V-dagur +0.81(n1063)  N-nott +0.31(n164)  A-nott +0.49(n57)  S-nott +0.59(n230)  V-nott -0.30(n30)
-    metno     N-dagur +0.96(n2191)  A-dagur -0.25(n965)  S-dagur +0.27(n6921)  V-dagur -0.10(n1079)  N-nott +0.65(n169)  A-nott +0.49(n60)  S-nott +0.87(n236)  V-nott -0.73(n31)
+    dmi       N-dagur +1.07(n2154)  A-dagur -2.10(n958)  S-dagur -0.01(n6884)  V-dagur +0.68(n1072)  N-nott +0.51(n165)  A-nott +0.57(n60)  S-nott +0.51(n231)  V-nott -0.63(n31)
+    knmi      N-dagur +1.18(n2154)  A-dagur -2.07(n958)  S-dagur +0.04(n6884)  V-dagur +0.77(n1072)  N-nott +0.51(n165)  A-nott +0.61(n60)  S-nott +0.60(n231)  V-nott -0.58(n31)
+    ecmwf     N-dagur +1.97(n2154)  A-dagur +1.13(n958)  S-dagur +1.36(n6884)  V-dagur +0.86(n1072)  N-nott +0.98(n165)  A-nott +0.80(n60)  S-nott +1.43(n231)  V-nott -0.06(n31)
+    icon      N-dagur +1.36(n2154)  A-dagur -0.85(n958)  S-dagur -0.12(n6884)  V-dagur +0.59(n1072)  N-nott +0.32(n165)  A-nott +0.34(n60)  S-nott +0.52(n231)  V-nott -0.44(n31)
+    ukmo      N-dagur +1.88(n2154)  A-dagur -0.49(n958)  S-dagur +0.68(n6884)  V-dagur +0.27(n1072)  N-nott +1.12(n165)  A-nott +0.73(n60)  S-nott +0.94(n231)  V-nott -0.50(n31)
+    mfr       N-dagur +1.11(n2154)  A-dagur -0.12(n958)  S-dagur +0.19(n6884)  V-dagur +0.55(n1072)  N-nott +0.21(n165)  A-nott +0.00(n60)  S-nott +0.57(n231)  V-nott -1.08(n31)
+    gfs       N-dagur +0.61(n2154)  A-dagur -1.02(n958)  S-dagur -0.40(n6884)  V-dagur -1.08(n1072)  N-nott -0.37(n165)  A-nott -0.35(n60)  S-nott -0.21(n231)  V-nott -0.70(n31)
+    harmonie  N-dagur +1.02(n2144)  A-dagur -1.91(n956)  S-dagur +0.04(n6837)  V-dagur +0.81(n1063)  N-nott +0.31(n164)  A-nott +0.49(n57)  S-nott +0.59(n230)  V-nott -0.30(n30)
+    metno     N-dagur +0.96(n2191)  A-dagur -0.25(n966)  S-dagur +0.27(n6926)  V-dagur -0.10(n1079)  N-nott +0.65(n169)  A-nott +0.49(n60)  S-nott +0.87(n236)  V-nott -0.73(n31)
   SKILYRT VINDBIAS (@6 klst, reitir med >= 3 por):
-    dmi       N-dagur +1.09(n2096)  A-dagur -2.16(n912)  S-dagur -0.03(n6740)  V-dagur +0.71(n1033)  N-nott +0.57(n181)  A-nott +0.49(n53)  S-nott +0.47(n264)  V-nott -0.63(n36)
-    knmi      N-dagur +1.20(n2096)  A-dagur -2.12(n912)  S-dagur +0.03(n6740)  V-dagur +0.80(n1033)  N-nott +0.58(n181)  A-nott +0.54(n53)  S-nott +0.56(n264)  V-nott -0.56(n36)
-    ecmwf     N-dagur +2.00(n2096)  A-dagur +1.13(n912)  S-dagur +1.36(n6740)  V-dagur +0.90(n1033)  N-nott +1.05(n181)  A-nott +0.73(n53)  S-nott +1.36(n264)  V-nott -0.04(n36)
-    icon      N-dagur +1.38(n2096)  A-dagur -0.90(n912)  S-dagur -0.13(n6740)  V-dagur +0.60(n1033)  N-nott +0.28(n181)  A-nott +0.40(n53)  S-nott +0.45(n264)  V-nott -0.44(n36)
-    ukmo      N-dagur +1.90(n2096)  A-dagur -0.54(n912)  S-dagur +0.67(n6740)  V-dagur +0.31(n1033)  N-nott +1.17(n181)  A-nott +0.78(n53)  S-nott +0.86(n264)  V-nott -0.43(n36)
-    mfr       N-dagur +1.13(n2096)  A-dagur -0.14(n912)  S-dagur +0.18(n6740)  V-dagur +0.58(n1033)  N-nott +0.25(n181)  A-nott +0.07(n53)  S-nott +0.46(n264)  V-nott -1.14(n36)
-    gfs       N-dagur +0.62(n2096)  A-dagur -1.07(n912)  S-dagur -0.40(n6740)  V-dagur -1.04(n1033)  N-nott -0.26(n181)  A-nott -0.33(n53)  S-nott -0.28(n264)  V-nott -0.75(n36)
-    harmonie  N-dagur +1.02(n2094)  A-dagur -1.95(n921)  S-dagur +0.02(n6675)  V-dagur +0.82(n1014)  N-nott +0.35(n175)  A-nott +0.40(n50)  S-nott +0.59(n258)  V-nott -0.36(n35)
-    metno     N-dagur +0.97(n2143)  A-dagur -0.28(n928)  S-dagur +0.26(n6775)  V-dagur -0.07(n1039)  N-nott +0.66(n181)  A-nott +0.43(n53)  S-nott +0.81(n264)  V-nott -0.82(n36)
+    dmi       N-dagur +1.09(n2096)  A-dagur -2.16(n913)  S-dagur -0.03(n6745)  V-dagur +0.71(n1033)  N-nott +0.57(n181)  A-nott +0.49(n53)  S-nott +0.47(n264)  V-nott -0.63(n36)
+    knmi      N-dagur +1.20(n2096)  A-dagur -2.12(n913)  S-dagur +0.03(n6745)  V-dagur +0.80(n1033)  N-nott +0.58(n181)  A-nott +0.54(n53)  S-nott +0.56(n264)  V-nott -0.56(n36)
+    ecmwf     N-dagur +2.00(n2096)  A-dagur +1.13(n913)  S-dagur +1.36(n6745)  V-dagur +0.90(n1033)  N-nott +1.05(n181)  A-nott +0.73(n53)  S-nott +1.36(n264)  V-nott -0.04(n36)
+    icon      N-dagur +1.38(n2096)  A-dagur -0.90(n913)  S-dagur -0.13(n6745)  V-dagur +0.60(n1033)  N-nott +0.28(n181)  A-nott +0.40(n53)  S-nott +0.45(n264)  V-nott -0.44(n36)
+    ukmo      N-dagur +1.90(n2096)  A-dagur -0.54(n913)  S-dagur +0.67(n6745)  V-dagur +0.31(n1033)  N-nott +1.17(n181)  A-nott +0.78(n53)  S-nott +0.86(n264)  V-nott -0.43(n36)
+    mfr       N-dagur +1.13(n2096)  A-dagur -0.14(n913)  S-dagur +0.18(n6745)  V-dagur +0.58(n1033)  N-nott +0.25(n181)  A-nott +0.07(n53)  S-nott +0.46(n264)  V-nott -1.14(n36)
+    gfs       N-dagur +0.62(n2096)  A-dagur -1.07(n913)  S-dagur -0.40(n6745)  V-dagur -1.04(n1033)  N-nott -0.26(n181)  A-nott -0.33(n53)  S-nott -0.28(n264)  V-nott -0.75(n36)
+    harmonie  N-dagur +1.02(n2094)  A-dagur -1.95(n922)  S-dagur +0.02(n6680)  V-dagur +0.82(n1014)  N-nott +0.35(n175)  A-nott +0.40(n50)  S-nott +0.59(n258)  V-nott -0.36(n35)
+    metno     N-dagur +0.97(n2143)  A-dagur -0.28(n929)  S-dagur +0.26(n6780)  V-dagur -0.07(n1039)  N-nott +0.66(n181)  A-nott +0.43(n53)  S-nott +0.81(n264)  V-nott -0.82(n36)
   SKILYRT VINDBIAS (@12 klst, reitir med >= 3 por):
-    dmi       N-dagur +1.03(n2021)  A-dagur -2.14(n916)  S-dagur -0.02(n6711)  V-dagur +0.66(n1070)  N-nott +0.49(n182)  A-nott +0.50(n63)  S-nott +0.50(n268)  V-nott -0.63(n36)
-    knmi      N-dagur +1.15(n2021)  A-dagur -2.09(n916)  S-dagur +0.03(n6711)  V-dagur +0.75(n1070)  N-nott +0.50(n182)  A-nott +0.54(n63)  S-nott +0.58(n268)  V-nott -0.56(n36)
-    ecmwf     N-dagur +1.93(n2021)  A-dagur +1.14(n916)  S-dagur +1.37(n6711)  V-dagur +0.86(n1070)  N-nott +0.99(n182)  A-nott +0.77(n63)  S-nott +1.42(n268)  V-nott -0.04(n36)
-    icon      N-dagur +1.34(n2021)  A-dagur -0.86(n916)  S-dagur -0.11(n6711)  V-dagur +0.57(n1070)  N-nott +0.26(n182)  A-nott +0.29(n63)  S-nott +0.50(n268)  V-nott -0.44(n36)
-    ukmo      N-dagur +1.83(n2021)  A-dagur -0.52(n916)  S-dagur +0.68(n6711)  V-dagur +0.26(n1070)  N-nott +1.11(n182)  A-nott +0.67(n63)  S-nott +0.93(n268)  V-nott -0.43(n36)
-    mfr       N-dagur +1.06(n2021)  A-dagur -0.13(n916)  S-dagur +0.18(n6711)  V-dagur +0.54(n1070)  N-nott +0.17(n182)  A-nott -0.04(n63)  S-nott +0.50(n268)  V-nott -1.14(n36)
-    gfs       N-dagur +0.57(n2021)  A-dagur -1.04(n916)  S-dagur -0.40(n6711)  V-dagur -1.10(n1070)  N-nott -0.34(n182)  A-nott -0.37(n63)  S-nott -0.23(n268)  V-nott -0.75(n36)
-    harmonie  N-dagur +1.01(n2031)  A-dagur -2.00(n918)  S-dagur +0.03(n6661)  V-dagur +0.81(n1054)  N-nott +0.28(n176)  A-nott +0.42(n60)  S-nott +0.64(n261)  V-nott -0.36(n35)
-    metno     N-dagur +0.92(n2071)  A-dagur -0.28(n932)  S-dagur +0.27(n6749)  V-dagur -0.11(n1074)  N-nott +0.58(n182)  A-nott +0.46(n63)  S-nott +0.87(n268)  V-nott -0.82(n36)
+    dmi       N-dagur +1.03(n2021)  A-dagur -2.13(n917)  S-dagur -0.02(n6716)  V-dagur +0.66(n1070)  N-nott +0.49(n182)  A-nott +0.50(n63)  S-nott +0.50(n268)  V-nott -0.63(n36)
+    knmi      N-dagur +1.15(n2021)  A-dagur -2.09(n917)  S-dagur +0.03(n6716)  V-dagur +0.75(n1070)  N-nott +0.50(n182)  A-nott +0.54(n63)  S-nott +0.58(n268)  V-nott -0.56(n36)
+    ecmwf     N-dagur +1.93(n2021)  A-dagur +1.14(n917)  S-dagur +1.36(n6716)  V-dagur +0.86(n1070)  N-nott +0.99(n182)  A-nott +0.77(n63)  S-nott +1.42(n268)  V-nott -0.04(n36)
+    icon      N-dagur +1.34(n2021)  A-dagur -0.86(n917)  S-dagur -0.11(n6716)  V-dagur +0.57(n1070)  N-nott +0.26(n182)  A-nott +0.29(n63)  S-nott +0.50(n268)  V-nott -0.44(n36)
+    ukmo      N-dagur +1.83(n2021)  A-dagur -0.52(n917)  S-dagur +0.68(n6716)  V-dagur +0.26(n1070)  N-nott +1.11(n182)  A-nott +0.67(n63)  S-nott +0.93(n268)  V-nott -0.43(n36)
+    mfr       N-dagur +1.06(n2021)  A-dagur -0.13(n917)  S-dagur +0.18(n6716)  V-dagur +0.54(n1070)  N-nott +0.17(n182)  A-nott -0.04(n63)  S-nott +0.50(n268)  V-nott -1.14(n36)
+    gfs       N-dagur +0.57(n2021)  A-dagur -1.05(n917)  S-dagur -0.40(n6716)  V-dagur -1.10(n1070)  N-nott -0.34(n182)  A-nott -0.37(n63)  S-nott -0.23(n268)  V-nott -0.75(n36)
+    harmonie  N-dagur +1.01(n2031)  A-dagur -2.00(n919)  S-dagur +0.03(n6666)  V-dagur +0.81(n1054)  N-nott +0.28(n176)  A-nott +0.42(n60)  S-nott +0.64(n261)  V-nott -0.36(n35)
+    metno     N-dagur +0.92(n2071)  A-dagur -0.28(n933)  S-dagur +0.27(n6754)  V-dagur -0.11(n1074)  N-nott +0.58(n182)  A-nott +0.46(n63)  S-nott +0.87(n268)  V-nott -0.82(n36)
   SKILYRT VINDBIAS (@24 klst, reitir med >= 3 por):
-    dmi       N-dagur +1.05(n2079)  A-dagur -2.15(n924)  S-dagur -0.01(n6771)  V-dagur +0.68(n1053)  N-nott +0.50(n185)  A-nott +0.50(n63)  S-nott +0.55(n265)  V-nott -0.63(n36)
-    knmi      N-dagur +1.16(n2079)  A-dagur -2.12(n924)  S-dagur +0.05(n6771)  V-dagur +0.76(n1053)  N-nott +0.50(n185)  A-nott +0.54(n63)  S-nott +0.64(n265)  V-nott -0.56(n36)
-    ecmwf     N-dagur +1.97(n2079)  A-dagur +1.13(n924)  S-dagur +1.37(n6771)  V-dagur +0.87(n1053)  N-nott +0.99(n185)  A-nott +0.77(n63)  S-nott +1.46(n265)  V-nott -0.04(n36)
-    icon      N-dagur +1.35(n2079)  A-dagur -0.89(n924)  S-dagur -0.10(n6771)  V-dagur +0.58(n1053)  N-nott +0.29(n185)  A-nott +0.29(n63)  S-nott +0.55(n265)  V-nott -0.44(n36)
-    ukmo      N-dagur +1.83(n2079)  A-dagur -0.53(n924)  S-dagur +0.70(n6771)  V-dagur +0.27(n1053)  N-nott +1.08(n185)  A-nott +0.67(n63)  S-nott +0.99(n265)  V-nott -0.43(n36)
-    mfr       N-dagur +1.10(n2079)  A-dagur -0.11(n924)  S-dagur +0.20(n6771)  V-dagur +0.56(n1053)  N-nott +0.19(n185)  A-nott -0.04(n63)  S-nott +0.56(n265)  V-nott -1.14(n36)
-    gfs       N-dagur +0.60(n2079)  A-dagur -1.07(n924)  S-dagur -0.38(n6771)  V-dagur -1.11(n1053)  N-nott -0.36(n185)  A-nott -0.37(n63)  S-nott -0.17(n265)  V-nott -0.75(n36)
-    harmonie  N-dagur +0.98(n2069)  A-dagur -1.96(n932)  S-dagur +0.04(n6714)  V-dagur +0.81(n1039)  N-nott +0.28(n179)  A-nott +0.42(n60)  S-nott +0.68(n259)  V-nott -0.36(n35)
-    metno     N-dagur +0.92(n2123)  A-dagur -0.28(n941)  S-dagur +0.28(n6811)  V-dagur -0.10(n1059)  N-nott +0.57(n185)  A-nott +0.46(n63)  S-nott +0.93(n265)  V-nott -0.82(n36)
+    dmi       N-dagur +1.05(n2079)  A-dagur -2.15(n925)  S-dagur -0.01(n6776)  V-dagur +0.68(n1053)  N-nott +0.50(n185)  A-nott +0.50(n63)  S-nott +0.55(n265)  V-nott -0.63(n36)
+    knmi      N-dagur +1.16(n2079)  A-dagur -2.11(n925)  S-dagur +0.05(n6776)  V-dagur +0.76(n1053)  N-nott +0.50(n185)  A-nott +0.54(n63)  S-nott +0.64(n265)  V-nott -0.56(n36)
+    ecmwf     N-dagur +1.97(n2079)  A-dagur +1.13(n925)  S-dagur +1.37(n6776)  V-dagur +0.87(n1053)  N-nott +0.99(n185)  A-nott +0.77(n63)  S-nott +1.46(n265)  V-nott -0.04(n36)
+    icon      N-dagur +1.35(n2079)  A-dagur -0.89(n925)  S-dagur -0.10(n6776)  V-dagur +0.58(n1053)  N-nott +0.29(n185)  A-nott +0.29(n63)  S-nott +0.55(n265)  V-nott -0.44(n36)
+    ukmo      N-dagur +1.83(n2079)  A-dagur -0.53(n925)  S-dagur +0.70(n6776)  V-dagur +0.27(n1053)  N-nott +1.08(n185)  A-nott +0.67(n63)  S-nott +0.99(n265)  V-nott -0.43(n36)
+    mfr       N-dagur +1.10(n2079)  A-dagur -0.11(n925)  S-dagur +0.20(n6776)  V-dagur +0.56(n1053)  N-nott +0.19(n185)  A-nott -0.04(n63)  S-nott +0.56(n265)  V-nott -1.14(n36)
+    gfs       N-dagur +0.60(n2079)  A-dagur -1.07(n925)  S-dagur -0.38(n6776)  V-dagur -1.11(n1053)  N-nott -0.36(n185)  A-nott -0.37(n63)  S-nott -0.17(n265)  V-nott -0.75(n36)
+    harmonie  N-dagur +0.98(n2069)  A-dagur -1.96(n933)  S-dagur +0.04(n6719)  V-dagur +0.81(n1039)  N-nott +0.28(n179)  A-nott +0.42(n60)  S-nott +0.68(n259)  V-nott -0.36(n35)
+    metno     N-dagur +0.92(n2123)  A-dagur -0.28(n942)  S-dagur +0.28(n6816)  V-dagur -0.10(n1059)  N-nott +0.57(n185)  A-nott +0.46(n63)  S-nott +0.93(n265)  V-nott -0.82(n36)
   SKILYRT VINDBIAS (@48 klst, reitir med >= 3 por):
-    dmi       N-dagur +1.04(n2002)  A-dagur -2.26(n888)  S-dagur -0.00(n6735)  V-dagur +0.68(n1015)  N-nott +0.34(n159)  A-nott +0.50(n63)  S-nott +0.55(n265)  V-nott -0.63(n36)
-    knmi      N-dagur +1.16(n2002)  A-dagur -2.22(n888)  S-dagur +0.05(n6735)  V-dagur +0.77(n1015)  N-nott +0.36(n159)  A-nott +0.54(n63)  S-nott +0.64(n265)  V-nott -0.56(n36)
-    ecmwf     N-dagur +1.96(n2002)  A-dagur +1.15(n888)  S-dagur +1.36(n6735)  V-dagur +0.88(n1015)  N-nott +0.83(n159)  A-nott +0.77(n63)  S-nott +1.46(n265)  V-nott -0.04(n36)
-    icon      N-dagur +1.35(n2002)  A-dagur -0.90(n888)  S-dagur -0.11(n6735)  V-dagur +0.61(n1015)  N-nott +0.23(n159)  A-nott +0.29(n63)  S-nott +0.55(n265)  V-nott -0.44(n36)
-    ukmo      N-dagur +1.86(n2002)  A-dagur -0.51(n888)  S-dagur +0.69(n6735)  V-dagur +0.26(n1015)  N-nott +0.89(n159)  A-nott +0.67(n63)  S-nott +0.99(n265)  V-nott -0.43(n36)
-    mfr       N-dagur +1.08(n2002)  A-dagur -0.12(n888)  S-dagur +0.19(n6735)  V-dagur +0.56(n1015)  N-nott -0.02(n159)  A-nott -0.04(n63)  S-nott +0.56(n265)  V-nott -1.14(n36)
-    gfs       N-dagur +0.57(n2002)  A-dagur -1.03(n888)  S-dagur -0.40(n6735)  V-dagur -1.09(n1015)  N-nott -0.35(n159)  A-nott -0.37(n63)  S-nott -0.17(n265)  V-nott -0.75(n36)
-    harmonie  N-dagur +0.98(n2009)  A-dagur -2.03(n894)  S-dagur +0.04(n6678)  V-dagur +0.85(n998)  N-nott +0.11(n153)  A-nott +0.42(n60)  S-nott +0.68(n259)  V-nott -0.36(n35)
-    metno     N-dagur +0.91(n2052)  A-dagur -0.30(n905)  S-dagur +0.27(n6777)  V-dagur -0.09(n1018)  N-nott +0.43(n159)  A-nott +0.46(n63)  S-nott +0.93(n265)  V-nott -0.82(n36)
+    dmi       N-dagur +1.04(n2002)  A-dagur -2.25(n889)  S-dagur -0.00(n6740)  V-dagur +0.68(n1015)  N-nott +0.34(n159)  A-nott +0.50(n63)  S-nott +0.55(n265)  V-nott -0.63(n36)
+    knmi      N-dagur +1.16(n2002)  A-dagur -2.22(n889)  S-dagur +0.05(n6740)  V-dagur +0.77(n1015)  N-nott +0.36(n159)  A-nott +0.54(n63)  S-nott +0.64(n265)  V-nott -0.56(n36)
+    ecmwf     N-dagur +1.96(n2002)  A-dagur +1.15(n889)  S-dagur +1.36(n6740)  V-dagur +0.88(n1015)  N-nott +0.83(n159)  A-nott +0.77(n63)  S-nott +1.46(n265)  V-nott -0.04(n36)
+    icon      N-dagur +1.35(n2002)  A-dagur -0.90(n889)  S-dagur -0.11(n6740)  V-dagur +0.61(n1015)  N-nott +0.23(n159)  A-nott +0.29(n63)  S-nott +0.55(n265)  V-nott -0.44(n36)
+    ukmo      N-dagur +1.86(n2002)  A-dagur -0.51(n889)  S-dagur +0.69(n6740)  V-dagur +0.26(n1015)  N-nott +0.89(n159)  A-nott +0.67(n63)  S-nott +0.99(n265)  V-nott -0.43(n36)
+    mfr       N-dagur +1.08(n2002)  A-dagur -0.12(n889)  S-dagur +0.19(n6740)  V-dagur +0.56(n1015)  N-nott -0.02(n159)  A-nott -0.04(n63)  S-nott +0.56(n265)  V-nott -1.14(n36)
+    gfs       N-dagur +0.57(n2002)  A-dagur -1.04(n889)  S-dagur -0.41(n6740)  V-dagur -1.09(n1015)  N-nott -0.35(n159)  A-nott -0.37(n63)  S-nott -0.17(n265)  V-nott -0.75(n36)
+    harmonie  N-dagur +0.98(n2009)  A-dagur -2.03(n895)  S-dagur +0.04(n6683)  V-dagur +0.85(n998)  N-nott +0.11(n153)  A-nott +0.42(n60)  S-nott +0.68(n259)  V-nott -0.36(n35)
+    metno     N-dagur +0.91(n2052)  A-dagur -0.29(n906)  S-dagur +0.27(n6782)  V-dagur -0.09(n1018)  N-nott +0.43(n159)  A-nott +0.46(n63)  S-nott +0.93(n265)  V-nott -0.82(n36)
   SKYJAKORT (@1 klst, flokkar med >= 6 por, nafnvirdi fyrir spalengdar-deyfingu):
-    dmi       heidskirt +22.1(n342)  lettskyjad +35.7(n102)  skyjad_hluta +7.2(n73)  halfskyjad -19.3(n83)  mestu_skyjad -46.1(n86)  alskyjad -34.6(n1009)
-    knmi      heidskirt +23.4(n353)  lettskyjad +32.4(n94)  skyjad_hluta +7.5(n60)  halfskyjad -23.2(n88)  mestu_skyjad -42.1(n95)  alskyjad -34.5(n1005)
-    ecmwf     heidskirt +1.2(n67)  lettskyjad +2.7(n141)  skyjad_hluta -3.9(n201)  halfskyjad -20.3(n310)  mestu_skyjad -36.4(n266)  alskyjad -27.6(n710)
-    icon      heidskirt +5.7(n140)  lettskyjad +9.3(n160)  skyjad_hluta -4.3(n190)  halfskyjad -9.3(n300)  mestu_skyjad -16.9(n243)  alskyjad -34.9(n662)
-    ukmo      heidskirt +12.3(n175)  lettskyjad +16.3(n86)  skyjad_hluta +2.3(n139)  halfskyjad -23.1(n217)  mestu_skyjad -32.1(n232)  alskyjad -33.2(n846)
-    mfr       heidskirt +24.0(n208)  lettskyjad +16.1(n169)  skyjad_hluta +3.0(n189)  halfskyjad -13.3(n281)  mestu_skyjad -30.8(n229)  alskyjad -31.6(n619)
-    gfs       heidskirt +20.2(n285)  lettskyjad +22.6(n118)  skyjad_hluta -1.0(n65)  halfskyjad -18.9(n103)  mestu_skyjad -27.1(n58)  alskyjad -36.3(n1066)
-    harmonie  heidskirt +18.2(n273)  skyjad_hluta +4.2(n134)  halfskyjad -24.2(n191)  mestu_skyjad -2.5(n343)  alskyjad -40.7(n679)
-    metno     heidskirt +4.1(n78)  lettskyjad -5.4(n129)  skyjad_hluta -13.4(n184)  halfskyjad -25.1(n288)  mestu_skyjad -39.1(n291)  alskyjad -22.8(n738)
+    dmi       heidskirt +22.1(n343)  lettskyjad +35.7(n102)  skyjad_hluta +7.2(n73)  halfskyjad -19.3(n83)  mestu_skyjad -46.1(n86)  alskyjad -34.6(n1009)
+    knmi      heidskirt +23.4(n354)  lettskyjad +32.4(n94)  skyjad_hluta +7.5(n60)  halfskyjad -23.2(n88)  mestu_skyjad -42.1(n95)  alskyjad -34.5(n1005)
+    ecmwf     heidskirt +1.2(n67)  lettskyjad +2.7(n141)  skyjad_hluta -3.9(n201)  halfskyjad -20.4(n311)  mestu_skyjad -36.4(n266)  alskyjad -27.6(n710)
+    icon      heidskirt +5.7(n140)  lettskyjad +9.3(n160)  skyjad_hluta -4.3(n190)  halfskyjad -9.3(n300)  mestu_skyjad -16.9(n243)  alskyjad -35.0(n663)
+    ukmo      heidskirt +12.3(n175)  lettskyjad +16.3(n86)  skyjad_hluta +2.3(n139)  halfskyjad -23.1(n217)  mestu_skyjad -32.1(n232)  alskyjad -33.3(n847)
+    mfr       heidskirt +24.0(n208)  lettskyjad +16.1(n169)  skyjad_hluta +3.0(n189)  halfskyjad -13.3(n281)  mestu_skyjad -30.8(n229)  alskyjad -31.7(n620)
+    gfs       heidskirt +20.2(n286)  lettskyjad +22.6(n118)  skyjad_hluta -1.0(n65)  halfskyjad -18.9(n103)  mestu_skyjad -27.1(n58)  alskyjad -36.3(n1066)
+    harmonie  heidskirt +18.2(n273)  skyjad_hluta +4.1(n135)  halfskyjad -24.2(n191)  mestu_skyjad -2.5(n343)  alskyjad -40.7(n679)
+    metno     heidskirt +4.1(n78)  lettskyjad -5.4(n129)  skyjad_hluta -13.4(n184)  halfskyjad -25.2(n289)  mestu_skyjad -39.1(n291)  alskyjad -22.8(n738)
   SKYJAKORT (@3 klst, flokkar med >= 6 por, nafnvirdi fyrir spalengdar-deyfingu):
-    dmi       heidskirt +22.5(n359)  lettskyjad +36.1(n79)  skyjad_hluta +5.5(n72)  halfskyjad -13.6(n91)  mestu_skyjad -41.0(n80)  alskyjad -35.2(n1019)
-    knmi      heidskirt +23.8(n359)  lettskyjad +34.0(n81)  skyjad_hluta +5.8(n96)  halfskyjad -22.0(n88)  mestu_skyjad -46.3(n76)  alskyjad -34.0(n1000)
-    ecmwf     heidskirt +2.9(n71)  lettskyjad +1.9(n135)  skyjad_hluta -0.6(n211)  halfskyjad -21.6(n311)  mestu_skyjad -35.6(n268)  alskyjad -28.2(n704)
-    icon      heidskirt +5.0(n149)  lettskyjad +11.0(n136)  skyjad_hluta -4.1(n219)  halfskyjad -7.6(n284)  mestu_skyjad -20.1(n268)  alskyjad -34.6(n644)
-    ukmo      heidskirt +13.0(n181)  lettskyjad +16.7(n95)  skyjad_hluta -2.2(n138)  halfskyjad -21.1(n199)  mestu_skyjad -30.3(n231)  alskyjad -33.5(n856)
-    mfr       heidskirt +23.1(n207)  lettskyjad +17.5(n163)  skyjad_hluta +3.1(n190)  halfskyjad -14.8(n274)  mestu_skyjad -29.5(n254)  alskyjad -32.0(n612)
-    gfs       heidskirt +20.5(n290)  lettskyjad +23.8(n105)  skyjad_hluta +3.7(n69)  halfskyjad -21.2(n90)  mestu_skyjad -36.2(n61)  alskyjad -36.6(n1085)
-    harmonie  heidskirt +16.6(n297)  skyjad_hluta +3.4(n127)  halfskyjad -24.2(n204)  mestu_skyjad -2.4(n360)  alskyjad -40.4(n716)
-    metno     heidskirt +2.1(n79)  lettskyjad -3.4(n139)  skyjad_hluta -15.0(n177)  halfskyjad -23.3(n280)  mestu_skyjad -38.7(n305)  alskyjad -23.6(n733)
+    dmi       heidskirt +22.5(n359)  lettskyjad +36.1(n79)  skyjad_hluta +5.5(n72)  halfskyjad -13.6(n91)  mestu_skyjad -41.0(n80)  alskyjad -35.2(n1020)
+    knmi      heidskirt +23.8(n360)  lettskyjad +34.0(n81)  skyjad_hluta +5.8(n96)  halfskyjad -22.0(n88)  mestu_skyjad -46.3(n76)  alskyjad -34.0(n1000)
+    ecmwf     heidskirt +2.9(n71)  lettskyjad +1.9(n135)  skyjad_hluta -0.6(n211)  halfskyjad -21.7(n312)  mestu_skyjad -35.6(n268)  alskyjad -28.2(n704)
+    icon      heidskirt +5.0(n149)  lettskyjad +11.0(n136)  skyjad_hluta -4.1(n219)  halfskyjad -7.6(n284)  mestu_skyjad -20.1(n268)  alskyjad -34.7(n645)
+    ukmo      heidskirt +13.0(n181)  lettskyjad +16.7(n95)  skyjad_hluta -2.2(n138)  halfskyjad -21.1(n199)  mestu_skyjad -30.3(n231)  alskyjad -33.6(n857)
+    mfr       heidskirt +23.1(n207)  lettskyjad +17.5(n163)  skyjad_hluta +3.1(n190)  halfskyjad -14.8(n274)  mestu_skyjad -29.5(n254)  alskyjad -32.0(n613)
+    gfs       heidskirt +20.5(n290)  lettskyjad +23.6(n106)  skyjad_hluta +3.7(n69)  halfskyjad -21.2(n90)  mestu_skyjad -36.2(n61)  alskyjad -36.6(n1085)
+    harmonie  heidskirt +16.6(n297)  skyjad_hluta +3.3(n128)  halfskyjad -24.2(n204)  mestu_skyjad -2.4(n360)  alskyjad -40.4(n716)
+    metno     heidskirt +2.1(n79)  lettskyjad -3.4(n139)  skyjad_hluta -15.0(n177)  halfskyjad -23.4(n281)  mestu_skyjad -38.7(n305)  alskyjad -23.6(n733)
   SKYJAKORT (@6 klst, flokkar med >= 6 por, nafnvirdi fyrir spalengdar-deyfingu):
-    dmi       heidskirt +25.0(n382)  lettskyjad +26.3(n73)  skyjad_hluta +2.6(n72)  halfskyjad -18.1(n90)  mestu_skyjad -39.9(n102)  alskyjad -34.0(n979)
-    knmi      heidskirt +24.9(n371)  lettskyjad +25.2(n84)  skyjad_hluta -0.1(n63)  halfskyjad -23.4(n88)  mestu_skyjad -37.8(n96)  alskyjad -34.0(n996)
-    ecmwf     heidskirt +4.1(n71)  lettskyjad +3.0(n142)  skyjad_hluta -2.5(n199)  halfskyjad -18.7(n341)  mestu_skyjad -40.3(n217)  alskyjad -28.8(n728)
-    icon      heidskirt +7.1(n150)  lettskyjad +6.1(n149)  skyjad_hluta +0.8(n219)  halfskyjad -7.0(n295)  mestu_skyjad -22.7(n229)  alskyjad -34.8(n656)
-    ukmo      heidskirt +14.2(n190)  lettskyjad +11.4(n78)  skyjad_hluta -3.7(n139)  halfskyjad -21.3(n210)  mestu_skyjad -30.4(n237)  alskyjad -32.8(n844)
-    mfr       heidskirt +23.8(n217)  lettskyjad +20.2(n157)  skyjad_hluta +4.5(n213)  halfskyjad -16.9(n266)  mestu_skyjad -29.1(n223)  alskyjad -32.4(n622)
-    gfs       heidskirt +22.6(n295)  lettskyjad +24.7(n91)  skyjad_hluta -2.4(n68)  halfskyjad -13.5(n93)  mestu_skyjad -38.8(n65)  alskyjad -37.2(n1086)
-    harmonie  heidskirt +17.7(n285)  skyjad_hluta +1.9(n154)  halfskyjad -24.3(n204)  mestu_skyjad -2.4(n364)  alskyjad -40.9(n694)
-    metno     heidskirt +0.7(n81)  lettskyjad -0.3(n141)  skyjad_hluta -13.5(n172)  halfskyjad -24.6(n273)  mestu_skyjad -39.0(n305)  alskyjad -24.4(n739)
+    dmi       heidskirt +25.0(n382)  lettskyjad +26.3(n73)  skyjad_hluta +2.6(n72)  halfskyjad -18.1(n90)  mestu_skyjad -39.9(n102)  alskyjad -34.0(n980)
+    knmi      heidskirt +24.9(n371)  lettskyjad +25.2(n84)  skyjad_hluta -0.6(n64)  halfskyjad -23.4(n88)  mestu_skyjad -37.8(n96)  alskyjad -34.0(n996)
+    ecmwf     heidskirt +4.1(n71)  lettskyjad +3.0(n142)  skyjad_hluta -2.5(n199)  halfskyjad -18.8(n342)  mestu_skyjad -40.3(n217)  alskyjad -28.8(n728)
+    icon      heidskirt +7.1(n150)  lettskyjad +6.1(n149)  skyjad_hluta +0.8(n219)  halfskyjad -7.0(n295)  mestu_skyjad -22.7(n229)  alskyjad -34.9(n657)
+    ukmo      heidskirt +14.2(n190)  lettskyjad +11.4(n78)  skyjad_hluta -3.7(n139)  halfskyjad -21.3(n210)  mestu_skyjad -30.4(n237)  alskyjad -32.9(n845)
+    mfr       heidskirt +23.8(n217)  lettskyjad +20.2(n157)  skyjad_hluta +4.5(n213)  halfskyjad -16.9(n266)  mestu_skyjad -29.1(n223)  alskyjad -32.4(n623)
+    gfs       heidskirt +22.6(n295)  lettskyjad +24.5(n92)  skyjad_hluta -2.4(n68)  halfskyjad -13.5(n93)  mestu_skyjad -38.8(n65)  alskyjad -37.2(n1086)
+    harmonie  heidskirt +17.7(n285)  skyjad_hluta +1.8(n155)  halfskyjad -24.3(n204)  mestu_skyjad -2.4(n364)  alskyjad -40.9(n694)
+    metno     heidskirt +0.7(n81)  lettskyjad -0.3(n141)  skyjad_hluta -13.5(n172)  halfskyjad -24.7(n274)  mestu_skyjad -39.0(n305)  alskyjad -24.4(n739)
   SKYJAKORT (@12 klst, flokkar med >= 6 por, nafnvirdi fyrir spalengdar-deyfingu):
-    dmi       heidskirt +27.6(n378)  lettskyjad +30.5(n94)  skyjad_hluta +1.3(n76)  halfskyjad -23.8(n74)  mestu_skyjad -37.5(n83)  alskyjad -34.2(n998)
-    knmi      heidskirt +28.7(n397)  lettskyjad +25.8(n83)  skyjad_hluta +4.3(n76)  halfskyjad -22.0(n76)  mestu_skyjad -43.0(n77)  alskyjad -34.0(n994)
-    ecmwf     heidskirt +8.7(n60)  lettskyjad +1.3(n163)  skyjad_hluta -3.6(n198)  halfskyjad -20.1(n315)  mestu_skyjad -36.4(n252)  alskyjad -27.1(n715)
-    icon      heidskirt +6.5(n157)  lettskyjad +11.7(n130)  skyjad_hluta +2.1(n225)  halfskyjad -6.4(n296)  mestu_skyjad -20.8(n229)  alskyjad -35.8(n666)
-    ukmo      heidskirt +16.0(n210)  lettskyjad +14.8(n76)  skyjad_hluta -1.8(n132)  halfskyjad -19.3(n221)  mestu_skyjad -30.7(n255)  alskyjad -32.0(n809)
-    mfr       heidskirt +21.8(n227)  lettskyjad +20.9(n159)  skyjad_hluta +7.6(n218)  halfskyjad -12.7(n281)  mestu_skyjad -23.3(n222)  alskyjad -34.0(n596)
-    gfs       heidskirt +20.2(n283)  lettskyjad +23.2(n95)  skyjad_hluta +5.1(n60)  halfskyjad -11.4(n106)  mestu_skyjad -44.7(n68)  alskyjad -36.2(n1091)
-    harmonie  heidskirt +18.2(n304)  skyjad_hluta +9.9(n141)  halfskyjad -26.1(n211)  mestu_skyjad -1.6(n342)  alskyjad -39.2(n707)
-    metno     heidskirt +3.6(n68)  lettskyjad -3.4(n155)  skyjad_hluta -6.5(n168)  halfskyjad -26.1(n260)  mestu_skyjad -38.6(n335)  alskyjad -23.3(n729)
+    dmi       heidskirt +27.6(n378)  lettskyjad +30.5(n94)  skyjad_hluta +1.3(n76)  halfskyjad -23.8(n74)  mestu_skyjad -37.5(n83)  alskyjad -34.3(n999)
+    knmi      heidskirt +28.7(n397)  lettskyjad +25.8(n83)  skyjad_hluta +4.3(n76)  halfskyjad -22.0(n76)  mestu_skyjad -43.0(n77)  alskyjad -34.1(n995)
+    ecmwf     heidskirt +8.7(n60)  lettskyjad +1.3(n163)  skyjad_hluta -3.6(n198)  halfskyjad -20.2(n316)  mestu_skyjad -36.4(n252)  alskyjad -27.1(n715)
+    icon      heidskirt +6.5(n157)  lettskyjad +11.7(n130)  skyjad_hluta +2.1(n225)  halfskyjad -6.4(n296)  mestu_skyjad -20.8(n229)  alskyjad -35.8(n667)
+    ukmo      heidskirt +16.0(n210)  lettskyjad +14.8(n76)  skyjad_hluta -1.8(n132)  halfskyjad -19.3(n221)  mestu_skyjad -30.7(n255)  alskyjad -32.1(n810)
+    mfr       heidskirt +21.8(n227)  lettskyjad +20.9(n159)  skyjad_hluta +7.6(n218)  halfskyjad -12.7(n281)  mestu_skyjad -23.3(n222)  alskyjad -34.0(n597)
+    gfs       heidskirt +20.2(n283)  lettskyjad +23.2(n95)  skyjad_hluta +5.1(n60)  halfskyjad -11.4(n106)  mestu_skyjad -44.7(n68)  alskyjad -36.2(n1092)
+    harmonie  heidskirt +18.2(n304)  skyjad_hluta +9.9(n141)  halfskyjad -26.2(n212)  mestu_skyjad -1.6(n342)  alskyjad -39.2(n707)
+    metno     heidskirt +3.6(n68)  lettskyjad -3.4(n155)  skyjad_hluta -6.5(n168)  halfskyjad -26.2(n261)  mestu_skyjad -38.6(n335)  alskyjad -23.3(n729)
   SKYJAKORT (@24 klst, flokkar med >= 6 por, nafnvirdi fyrir spalengdar-deyfingu):
-    dmi       heidskirt +26.3(n354)  lettskyjad +31.8(n82)  skyjad_hluta +2.8(n73)  halfskyjad -20.8(n91)  mestu_skyjad -44.1(n81)  alskyjad -35.6(n1015)
-    knmi      heidskirt +26.1(n357)  lettskyjad +26.9(n85)  skyjad_hluta +3.5(n72)  halfskyjad -27.6(n78)  mestu_skyjad -44.1(n74)  alskyjad -35.0(n1030)
-    ecmwf     heidskirt +5.1(n81)  lettskyjad -3.2(n126)  skyjad_hluta -3.0(n196)  halfskyjad -15.6(n318)  mestu_skyjad -35.8(n257)  alskyjad -30.8(n718)
-    icon      heidskirt +5.9(n136)  lettskyjad +7.1(n127)  skyjad_hluta +0.6(n180)  halfskyjad -12.8(n316)  mestu_skyjad -23.5(n242)  alskyjad -35.1(n695)
-    ukmo      heidskirt +14.4(n197)  lettskyjad +14.3(n74)  skyjad_hluta +0.3(n137)  halfskyjad -23.8(n209)  mestu_skyjad -31.5(n257)  alskyjad -33.1(n822)
-    mfr       heidskirt +26.2(n197)  lettskyjad +18.8(n174)  skyjad_hluta +0.1(n214)  halfskyjad -15.8(n286)  mestu_skyjad -21.6(n247)  alskyjad -34.5(n578)
-    gfs       heidskirt +21.9(n253)  lettskyjad +19.4(n107)  skyjad_hluta -3.4(n67)  halfskyjad -12.0(n94)  mestu_skyjad -38.9(n76)  alskyjad -37.8(n1099)
-    harmonie  heidskirt +17.5(n251)  skyjad_hluta +6.6(n129)  halfskyjad -30.4(n217)  mestu_skyjad -4.9(n360)  alskyjad -40.2(n742)
-    metno     heidskirt +7.4(n83)  lettskyjad -2.9(n144)  skyjad_hluta -11.5(n168)  halfskyjad -23.6(n251)  mestu_skyjad -38.0(n333)  alskyjad -25.2(n730)
+    dmi       heidskirt +26.3(n354)  lettskyjad +31.8(n82)  skyjad_hluta +2.8(n73)  halfskyjad -20.8(n91)  mestu_skyjad -44.1(n81)  alskyjad -35.6(n1016)
+    knmi      heidskirt +26.1(n357)  lettskyjad +26.9(n85)  skyjad_hluta +3.5(n72)  halfskyjad -27.6(n78)  mestu_skyjad -44.1(n74)  alskyjad -35.0(n1031)
+    ecmwf     heidskirt +5.1(n81)  lettskyjad -3.2(n126)  skyjad_hluta -3.0(n196)  halfskyjad -15.6(n318)  mestu_skyjad -35.9(n258)  alskyjad -30.8(n718)
+    icon      heidskirt +5.9(n136)  lettskyjad +7.1(n127)  skyjad_hluta +0.6(n180)  halfskyjad -12.8(n316)  mestu_skyjad -23.7(n243)  alskyjad -35.1(n695)
+    ukmo      heidskirt +14.4(n197)  lettskyjad +14.3(n74)  skyjad_hluta +0.3(n137)  halfskyjad -23.8(n209)  mestu_skyjad -31.5(n257)  alskyjad -33.2(n823)
+    mfr       heidskirt +26.2(n197)  lettskyjad +18.8(n174)  skyjad_hluta +0.1(n214)  halfskyjad -15.8(n286)  mestu_skyjad -21.6(n247)  alskyjad -34.6(n579)
+    gfs       heidskirt +21.9(n253)  lettskyjad +19.4(n107)  skyjad_hluta -3.4(n67)  halfskyjad -12.4(n95)  mestu_skyjad -38.9(n76)  alskyjad -37.8(n1099)
+    harmonie  heidskirt +17.5(n251)  skyjad_hluta +6.6(n129)  halfskyjad -30.5(n218)  mestu_skyjad -4.9(n360)  alskyjad -40.2(n742)
+    metno     heidskirt +7.4(n83)  lettskyjad -2.9(n144)  skyjad_hluta -11.5(n168)  halfskyjad -23.6(n251)  mestu_skyjad -38.1(n334)  alskyjad -25.2(n730)
   SKYJAKORT (@48 klst, flokkar med >= 6 por, nafnvirdi fyrir spalengdar-deyfingu):
-    dmi       heidskirt +29.4(n366)  lettskyjad +28.3(n91)  skyjad_hluta -1.7(n77)  halfskyjad -25.6(n92)  mestu_skyjad -35.2(n85)  alskyjad -35.0(n981)
-    knmi      heidskirt +30.4(n373)  lettskyjad +17.1(n70)  skyjad_hluta +0.6(n75)  halfskyjad -24.0(n92)  mestu_skyjad -32.8(n88)  alskyjad -35.4(n994)
-    ecmwf     heidskirt +17.3(n79)  lettskyjad +1.1(n160)  skyjad_hluta -4.9(n200)  halfskyjad -18.5(n323)  mestu_skyjad -37.4(n246)  alskyjad -27.1(n684)
-    icon      heidskirt +13.7(n141)  lettskyjad +24.2(n116)  skyjad_hluta -4.8(n222)  halfskyjad -14.0(n311)  mestu_skyjad -26.4(n253)  alskyjad -34.3(n649)
-    ukmo      heidskirt +11.4(n143)  lettskyjad +7.5(n109)  skyjad_hluta +2.4(n176)  halfskyjad -17.3(n295)  mestu_skyjad -29.3(n250)  alskyjad -32.9(n719)
-    mfr       heidskirt +30.2(n228)  lettskyjad +21.6(n181)  skyjad_hluta +4.5(n185)  halfskyjad -15.1(n289)  mestu_skyjad -30.6(n253)  alskyjad -32.4(n556)
-    gfs       heidskirt +22.6(n258)  lettskyjad +28.6(n105)  skyjad_hluta -0.5(n78)  halfskyjad -14.8(n110)  mestu_skyjad -33.7(n65)  alskyjad -38.2(n1076)
-    harmonie  heidskirt +24.8(n305)  skyjad_hluta +6.4(n171)  halfskyjad -27.2(n218)  mestu_skyjad -4.2(n312)  alskyjad -38.7(n689)
-    metno     heidskirt +16.9(n78)  lettskyjad -3.3(n148)  skyjad_hluta -12.6(n183)  halfskyjad -25.1(n255)  mestu_skyjad -34.2(n326)  alskyjad -25.6(n715)
+    dmi       heidskirt +29.4(n366)  lettskyjad +28.3(n91)  skyjad_hluta -1.7(n77)  halfskyjad -25.6(n92)  mestu_skyjad -35.2(n85)  alskyjad -35.1(n982)
+    knmi      heidskirt +30.4(n373)  lettskyjad +17.1(n70)  skyjad_hluta +0.6(n75)  halfskyjad -24.3(n93)  mestu_skyjad -32.8(n88)  alskyjad -35.4(n994)
+    ecmwf     heidskirt +17.3(n79)  lettskyjad +1.1(n160)  skyjad_hluta -4.9(n200)  halfskyjad -18.6(n324)  mestu_skyjad -37.4(n246)  alskyjad -27.1(n684)
+    icon      heidskirt +13.7(n142)  lettskyjad +24.2(n116)  skyjad_hluta -4.8(n222)  halfskyjad -14.0(n311)  mestu_skyjad -26.4(n253)  alskyjad -34.3(n649)
+    ukmo      heidskirt +11.4(n143)  lettskyjad +7.5(n109)  skyjad_hluta +2.4(n176)  halfskyjad -17.3(n295)  mestu_skyjad -29.3(n250)  alskyjad -32.9(n720)
+    mfr       heidskirt +30.2(n228)  lettskyjad +21.6(n181)  skyjad_hluta +4.5(n185)  halfskyjad -15.1(n290)  mestu_skyjad -30.6(n253)  alskyjad -32.4(n556)
+    gfs       heidskirt +22.6(n258)  lettskyjad +28.6(n105)  skyjad_hluta -0.5(n78)  halfskyjad -14.8(n110)  mestu_skyjad -34.2(n66)  alskyjad -38.2(n1076)
+    harmonie  heidskirt +24.8(n305)  skyjad_hluta +6.4(n171)  halfskyjad -27.2(n218)  mestu_skyjad -4.2(n312)  alskyjad -38.8(n690)
+    metno     heidskirt +16.9(n78)  lettskyjad -3.3(n148)  skyjad_hluta -12.6(n183)  halfskyjad -25.1(n255)  mestu_skyjad -34.2(n326)  alskyjad -25.7(n716)
   ('--gogn' = gjafinn skilar ekki breytunni | 'bid' = of fair samanburdir enn)
   SKILYRTAR THYNGDIR @1klst (hver er bestur i hvada adstaedum):
     hiti    A-dagur    harmonie 18% | dmi 12% | knmi 12%
     hiti    N-dagur    metno 16% | ecmwf 15% | knmi 12%
-    hiti    S-dagur    knmi 18% | dmi 16% | harmonie 15%
-    hiti    S-nott     harmonie 16% | knmi 14% | dmi 13%
+    hiti    S-dagur    knmi 17% | dmi 16% | harmonie 16%
+    hiti    S-nott     harmonie 16% | dmi 14% | knmi 13%
     hiti    V-dagur    harmonie 15% | dmi 13% | knmi 12%
     vindur  A-dagur    mfr 18% | metno 16% | ukmo 15%
     vindur  N-dagur    metno 15% | knmi 13% | dmi 12%
-    vindur  S-dagur    ukmo 14% | icon 13% | metno 12%
-    vindur  S-nott     mfr 13% | ukmo 13% | ecmwf 12%
+    vindur  S-dagur    ukmo 14% | icon 13% | metno 13%
+    vindur  S-nott     ukmo 13% | icon 12% | mfr 12%
     vindur  V-dagur    ecmwf 16% | mfr 13% | dmi 12%
     att     A-dagur    icon 12% | mfr 12% | harmonie 12%
     att     N-dagur    ukmo 18% | mfr 14% | icon 12%
     att     S-dagur    ecmwf 13% | mfr 13% | metno 12%
     att     S-nott     ecmwf 14% | mfr 13% | metno 13%
     att     V-dagur    metno 14% | ecmwf 14% | ukmo 12%
-    urkoma  A-fall     ukmo 19% | ecmwf 18% | dmi 14%
+    urkoma  A-fall     ukmo 19% | ecmwf 18% | dmi 13%
     urkoma  A-jafn     mfr 19% | knmi 16% | gfs 14%
     urkoma  N-fall     dmi 18% | mfr 16% | knmi 13%
     urkoma  N-jafn     mfr 24% | knmi 21% | dmi 17%
@@ -345,59 +371,59 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
     urkoma  V-ris      ukmo 21% | dmi 16% | knmi 14%
     sky     A-dagur    knmi 12% | ecmwf 12% | dmi 12%
     sky     N-dagur    metno 22% | ecmwf 20% | ukmo 16%
-    sky     S-dagur    ecmwf 14% | metno 14% | dmi 11%
+    sky     S-dagur    ecmwf 14% | metno 13% | dmi 12%
     sky     S-nott     ecmwf 23% | gfs 23% | metno 22%
     sky     V-dagur    ukmo 14% | icon 14% | ecmwf 13%
   SKILYRTAR THYNGDIR @3klst (hver er bestur i hvada adstaedum):
     hiti    A-dagur    harmonie 15% | dmi 13% | icon 12%
     hiti    N-dagur    metno 14% | ecmwf 14% | harmonie 13%
-    hiti    S-dagur    knmi 18% | dmi 18% | harmonie 14%
+    hiti    S-dagur    dmi 18% | knmi 16% | harmonie 15%
     hiti    S-nott     harmonie 18% | dmi 14% | knmi 13%
     hiti    V-dagur    harmonie 14% | dmi 14% | knmi 13%
     vindur  A-dagur    mfr 19% | metno 16% | ukmo 16%
     vindur  N-dagur    metno 15% | dmi 13% | knmi 13%
-    vindur  S-dagur    knmi 14% | ukmo 12% | icon 12%
-    vindur  S-nott     knmi 14% | ecmwf 13% | mfr 12%
+    vindur  S-dagur    knmi 14% | ukmo 13% | metno 12%
+    vindur  S-nott     knmi 14% | ecmwf 12% | ukmo 12%
     vindur  V-dagur    ecmwf 16% | dmi 14% | mfr 13%
     att     A-dagur    harmonie 14% | mfr 13% | icon 12%
     att     N-dagur    ukmo 17% | mfr 14% | icon 11%
     att     S-dagur    ecmwf 14% | mfr 13% | ukmo 13%
     att     S-nott     metno 14% | ecmwf 14% | mfr 13%
     att     V-dagur    ukmo 15% | ecmwf 14% | mfr 13%
-    urkoma  A-fall     ukmo 18% | ecmwf 17% | knmi 14%
+    urkoma  A-fall     ukmo 18% | ecmwf 17% | knmi 15%
     urkoma  A-jafn     mfr 20% | gfs 18% | knmi 12%
-    urkoma  N-fall     dmi 18% | knmi 16% | mfr 13%
+    urkoma  N-fall     dmi 18% | knmi 16% | mfr 14%
     urkoma  N-jafn     mfr 25% | knmi 20% | dmi 14%
-    urkoma  N-ris      ukmo 15% | dmi 15% | knmi 15%
+    urkoma  N-ris      dmi 15% | knmi 15% | ukmo 15%
     urkoma  S-fall     ecmwf 18% | knmi 16% | dmi 15%
     urkoma  S-jafn     gfs 17% | mfr 17% | icon 15%
     urkoma  S-ris      ukmo 17% | gfs 14% | metno 13%
-    urkoma  V-jafn     mfr 26% | knmi 14% | gfs 13%
-    urkoma  V-ris      ukmo 21% | knmi 13% | dmi 13%
+    urkoma  V-jafn     mfr 25% | knmi 14% | gfs 13%
+    urkoma  V-ris      ukmo 21% | knmi 14% | dmi 14%
     sky     A-dagur    ecmwf 13% | ukmo 12% | metno 12%
     sky     N-dagur    metno 20% | ecmwf 20% | ukmo 16%
-    sky     S-dagur    dmi 13% | metno 13% | knmi 12%
-    sky     S-nott     harmonie 17% | mfr 12% | ukmo 12%
+    sky     S-dagur    knmi 13% | metno 13% | dmi 12%
+    sky     S-nott     mfr 14% | ukmo 14% | icon 13%
     sky     V-dagur    ukmo 14% | metno 13% | icon 13%
   SKILYRTAR THYNGDIR @6klst (hver er bestur i hvada adstaedum):
     hiti    A-dagur    harmonie 15% | dmi 15% | knmi 12%
     hiti    N-dagur    ukmo 13% | harmonie 13% | dmi 12%
-    hiti    S-dagur    dmi 17% | harmonie 17% | knmi 15%
-    hiti    S-nott     harmonie 16% | dmi 14% | knmi 13%
+    hiti    S-dagur    dmi 17% | harmonie 15% | knmi 15%
+    hiti    S-nott     harmonie 16% | dmi 13% | knmi 13%
     hiti    V-dagur    harmonie 14% | dmi 14% | knmi 13%
-    vindur  A-dagur    ukmo 16% | mfr 16% | metno 15%
+    vindur  A-dagur    ukmo 16% | mfr 15% | metno 15%
     vindur  N-dagur    metno 15% | dmi 13% | knmi 13%
-    vindur  S-dagur    dmi 15% | ukmo 14% | knmi 13%
-    vindur  S-nott     ukmo 14% | dmi 13% | knmi 11%
+    vindur  S-dagur    dmi 15% | knmi 13% | ukmo 13%
+    vindur  S-nott     dmi 13% | ukmo 13% | metno 12%
     vindur  V-dagur    ecmwf 14% | mfr 13% | ukmo 12%
     att     A-dagur    mfr 14% | icon 13% | harmonie 12%
     att     N-dagur    mfr 17% | ukmo 14% | metno 11%
     att     S-dagur    metno 13% | mfr 13% | ukmo 13%
     att     S-nott     metno 15% | mfr 13% | ukmo 12%
     att     V-dagur    metno 14% | ecmwf 14% | ukmo 12%
-    urkoma  A-fall     ecmwf 19% | ukmo 17% | metno 14%
+    urkoma  A-fall     ecmwf 19% | ukmo 17% | metno 13%
     urkoma  A-jafn     mfr 22% | ukmo 13% | ecmwf 13%
-    urkoma  N-fall     ecmwf 15% | mfr 15% | dmi 14%
+    urkoma  N-fall     mfr 15% | ecmwf 15% | dmi 14%
     urkoma  N-jafn     mfr 21% | knmi 18% | gfs 13%
     urkoma  N-ris      ecmwf 16% | ukmo 14% | metno 14%
     urkoma  S-fall     ecmwf 17% | knmi 16% | dmi 15%
@@ -405,22 +431,22 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
     urkoma  S-ris      ukmo 15% | mfr 14% | icon 13%
     urkoma  V-jafn     mfr 25% | knmi 14% | gfs 12%
     urkoma  V-ris      ukmo 17% | knmi 14% | dmi 14%
-    sky     A-dagur    harmonie 13% | metno 12% | icon 12%
-    sky     N-dagur    ecmwf 19% | metno 19% | harmonie 13%
-    sky     S-dagur    harmonie 13% | ecmwf 12% | metno 12%
-    sky     S-nott     harmonie 18% | icon 11% | ukmo 11%
-    sky     V-dagur    ecmwf 16% | ukmo 16% | metno 16%
+    sky     A-dagur    harmonie 12% | metno 12% | icon 12%
+    sky     N-dagur    ecmwf 19% | metno 19% | harmonie 12%
+    sky     S-dagur    harmonie 13% | ecmwf 12% | knmi 12%
+    sky     S-nott     harmonie 14% | icon 13% | ukmo 12%
+    sky     V-dagur    ukmo 16% | ecmwf 16% | metno 16%
   SKILYRTAR THYNGDIR @12klst (hver er bestur i hvada adstaedum):
-    hiti    A-dagur    harmonie 17% | dmi 15% | knmi 14%
-    hiti    N-dagur    dmi 14% | harmonie 13% | knmi 12%
-    hiti    S-dagur    harmonie 18% | dmi 15% | knmi 12%
-    hiti    S-nott     harmonie 15% | dmi 14% | knmi 12%
-    hiti    V-dagur    dmi 14% | harmonie 14% | knmi 12%
+    hiti    A-dagur    harmonie 16% | dmi 15% | knmi 14%
+    hiti    N-dagur    dmi 14% | knmi 12% | harmonie 12%
+    hiti    S-dagur    harmonie 16% | dmi 15% | knmi 13%
+    hiti    S-nott     harmonie 14% | dmi 13% | knmi 12%
+    hiti    V-dagur    dmi 14% | harmonie 13% | knmi 12%
     vindur  A-dagur    metno 15% | mfr 14% | ukmo 14%
-    vindur  N-dagur    metno 14% | dmi 14% | knmi 13%
-    vindur  S-dagur    dmi 14% | ukmo 13% | mfr 12%
-    vindur  S-nott     dmi 12% | mfr 12% | knmi 12%
-    vindur  V-dagur    mfr 13% | dmi 12% | ukmo 12%
+    vindur  N-dagur    dmi 14% | metno 14% | knmi 12%
+    vindur  S-dagur    dmi 15% | ukmo 13% | metno 12%
+    vindur  S-nott     dmi 13% | metno 12% | mfr 11%
+    vindur  V-dagur    dmi 13% | mfr 12% | ukmo 12%
     att     A-dagur    icon 14% | metno 13% | gfs 13%
     att     N-dagur    ukmo 15% | mfr 14% | gfs 13%
     att     S-dagur    mfr 14% | icon 13% | ukmo 13%
@@ -430,28 +456,28 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
     urkoma  A-jafn     knmi 18% | dmi 16% | ecmwf 15%
     urkoma  N-fall     knmi 18% | ecmwf 15% | ukmo 15%
     urkoma  N-jafn     knmi 16% | mfr 16% | ukmo 15%
-    urkoma  N-ris      ecmwf 17% | ukmo 17% | knmi 16%
+    urkoma  N-ris      ecmwf 17% | ukmo 16% | knmi 16%
     urkoma  S-fall     ecmwf 17% | knmi 17% | ukmo 15%
     urkoma  S-jafn     ukmo 18% | metno 17% | ecmwf 13%
     urkoma  S-ris      ecmwf 16% | metno 15% | ukmo 14%
-    urkoma  V-jafn     mfr 21% | metno 14% | ecmwf 14%
-    urkoma  V-ris      ukmo 17% | ecmwf 16% | knmi 16%
-    sky     A-dagur    ecmwf 13% | metno 13% | ukmo 12%
-    sky     N-dagur    metno 16% | ecmwf 16% | ukmo 13%
-    sky     S-dagur    ecmwf 13% | harmonie 12% | metno 11%
-    sky     S-nott     ecmwf 14% | icon 12% | harmonie 12%
-    sky     V-dagur    ecmwf 17% | metno 16% | ukmo 14%
+    urkoma  V-jafn     mfr 21% | metno 14% | ecmwf 13%
+    urkoma  V-ris      ukmo 16% | ecmwf 16% | knmi 16%
+    sky     A-dagur    ukmo 13% | icon 13% | metno 13%
+    sky     N-dagur    metno 15% | ecmwf 15% | ukmo 13%
+    sky     S-dagur    harmonie 12% | ecmwf 12% | dmi 11%
+    sky     S-nott     icon 13% | mfr 12% | ecmwf 12%
+    sky     V-dagur    ecmwf 16% | metno 15% | ukmo 14%
   SKILYRTAR THYNGDIR @24klst (hver er bestur i hvada adstaedum):
-    hiti    A-dagur    harmonie 18% | dmi 17% | knmi 14%
-    hiti    N-dagur    harmonie 16% | dmi 15% | knmi 13%
-    hiti    S-dagur    knmi 15% | harmonie 15% | dmi 15%
-    hiti    S-nott     harmonie 17% | dmi 15% | knmi 14%
-    hiti    V-dagur    harmonie 17% | dmi 14% | knmi 14%
-    vindur  A-dagur    metno 15% | ecmwf 14% | ukmo 12%
+    hiti    A-dagur    dmi 16% | harmonie 16% | knmi 14%
+    hiti    N-dagur    harmonie 14% | knmi 14% | dmi 14%
+    hiti    S-dagur    knmi 16% | harmonie 14% | dmi 14%
+    hiti    S-nott     knmi 16% | harmonie 14% | dmi 14%
+    hiti    V-dagur    harmonie 15% | knmi 14% | dmi 13%
+    vindur  A-dagur    metno 16% | ecmwf 14% | ukmo 12%
     vindur  N-dagur    metno 14% | ecmwf 12% | ukmo 12%
-    vindur  S-dagur    metno 14% | ukmo 13% | knmi 12%
-    vindur  S-nott     ukmo 12% | ecmwf 12% | metno 12%
-    vindur  V-dagur    ecmwf 13% | knmi 13% | dmi 12%
+    vindur  S-dagur    metno 14% | ukmo 13% | mfr 12%
+    vindur  S-nott     metno 13% | ecmwf 12% | ukmo 12%
+    vindur  V-dagur    ecmwf 13% | knmi 12% | metno 12%
     att     A-dagur    mfr 13% | ukmo 12% | ecmwf 12%
     att     N-dagur    mfr 16% | ukmo 15% | ecmwf 12%
     att     S-dagur    mfr 17% | ecmwf 12% | icon 11%
@@ -459,73 +485,73 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
     att     V-dagur    ecmwf 13% | metno 12% | mfr 12%
     urkoma  A-fall     knmi 16% | ukmo 15% | ecmwf 15%
     urkoma  A-jafn     mfr 19% | knmi 16% | ukmo 13%
-    urkoma  N-fall     mfr 17% | knmi 17% | metno 14%
+    urkoma  N-fall     knmi 17% | mfr 17% | metno 14%
     urkoma  N-jafn     mfr 18% | knmi 16% | gfs 13%
-    urkoma  N-ris      knmi 17% | mfr 17% | metno 15%
+    urkoma  N-ris      knmi 17% | mfr 16% | metno 15%
     urkoma  S-fall     knmi 17% | dmi 15% | ecmwf 15%
     urkoma  S-jafn     mfr 18% | knmi 15% | metno 15%
     urkoma  S-ris      mfr 15% | metno 15% | ukmo 14%
     urkoma  V-fall     knmi 17% | mfr 16% | metno 16%
     urkoma  V-jafn     mfr 22% | ecmwf 15% | knmi 15%
     urkoma  V-ris      knmi 17% | ukmo 16% | metno 16%
-    sky     A-dagur    ecmwf 15% | metno 14% | ukmo 12%
-    sky     N-dagur    ecmwf 17% | metno 17% | ukmo 14%
+    sky     A-dagur    ecmwf 14% | metno 14% | ukmo 12%
+    sky     N-dagur    metno 17% | ecmwf 17% | ukmo 15%
     sky     S-dagur    metno 15% | ecmwf 14% | harmonie 12%
-    sky     S-nott     ecmwf 16% | metno 16% | harmonie 11%
-    sky     V-dagur    ecmwf 14% | metno 14% | harmonie 12%
+    sky     S-nott     metno 17% | ecmwf 15% | ukmo 11%
+    sky     V-dagur    metno 14% | ecmwf 14% | ukmo 12%
   SKILYRTAR THYNGDIR @48klst (hver er bestur i hvada adstaedum):
-    hiti    A-dagur    ukmo 13% | dmi 13% | mfr 13%
-    hiti    N-dagur    icon 14% | mfr 13% | harmonie 13%
-    hiti    S-dagur    mfr 14% | ukmo 13% | icon 13%
-    hiti    S-nott     mfr 15% | ukmo 14% | icon 13%
-    hiti    V-dagur    harmonie 14% | mfr 13% | dmi 12%
+    hiti    A-dagur    ukmo 13% | dmi 13% | harmonie 12%
+    hiti    N-dagur    icon 14% | harmonie 13% | mfr 12%
+    hiti    S-dagur    ukmo 14% | mfr 13% | icon 12%
+    hiti    S-nott     ukmo 15% | mfr 14% | harmonie 12%
+    hiti    V-dagur    harmonie 14% | dmi 13% | mfr 12%
     vindur  A-dagur    metno 15% | ukmo 14% | ecmwf 14%
-    vindur  N-dagur    metno 13% | ukmo 12% | knmi 12%
-    vindur  S-dagur    metno 14% | ukmo 14% | ecmwf 14%
-    vindur  S-nott     ukmo 15% | metno 13% | ecmwf 13%
-    vindur  V-dagur    ecmwf 14% | metno 14% | ukmo 13%
+    vindur  N-dagur    metno 13% | knmi 12% | ukmo 12%
+    vindur  S-dagur    metno 14% | ukmo 13% | ecmwf 13%
+    vindur  S-nott     ukmo 14% | metno 13% | ecmwf 12%
+    vindur  V-dagur    metno 14% | ecmwf 14% | ukmo 12%
     att     A-dagur    ukmo 13% | metno 13% | mfr 12%
     att     N-dagur    icon 15% | mfr 12% | dmi 12%
     att     S-dagur    mfr 14% | ukmo 13% | ecmwf 13%
     att     S-nott     metno 14% | ukmo 14% | ecmwf 13%
     att     V-dagur    mfr 14% | ecmwf 13% | metno 13%
-    urkoma  A-fall     mfr 17% | ukmo 17% | dmi 16%
-    urkoma  A-jafn     dmi 20% | mfr 16% | ukmo 16%
-    urkoma  N-fall     mfr 18% | dmi 17% | ukmo 16%
-    urkoma  N-jafn     mfr 19% | dmi 14% | ukmo 13%
-    urkoma  N-ris      dmi 17% | mfr 16% | ukmo 15%
-    urkoma  S-fall     mfr 17% | dmi 15% | ukmo 13%
+    urkoma  A-fall     mfr 17% | dmi 17% | ukmo 16%
+    urkoma  A-jafn     dmi 20% | mfr 16% | ukmo 15%
+    urkoma  N-fall     mfr 18% | dmi 17% | ukmo 15%
+    urkoma  N-jafn     mfr 19% | dmi 15% | ecmwf 13%
+    urkoma  N-ris      dmi 17% | mfr 16% | ukmo 14%
+    urkoma  S-fall     mfr 17% | dmi 15% | knmi 13%
     urkoma  S-jafn     mfr 20% | dmi 16% | ukmo 15%
-    urkoma  S-ris      dmi 16% | mfr 14% | knmi 14%
-    urkoma  V-jafn     dmi 16% | mfr 16% | ukmo 15%
-    urkoma  V-ris      dmi 17% | mfr 17% | ukmo 16%
-    sky     A-dagur    metno 14% | mfr 13% | ecmwf 13%
-    sky     N-dagur    metno 16% | ecmwf 14% | ukmo 13%
-    sky     S-dagur    metno 14% | ecmwf 14% | mfr 13%
-    sky     S-nott     mfr 17% | metno 14% | ecmwf 14%
-    sky     V-dagur    metno 14% | ecmwf 14% | mfr 13%
+    urkoma  S-ris      dmi 16% | knmi 15% | mfr 14%
+    urkoma  V-jafn     dmi 17% | mfr 17% | ukmo 14%
+    urkoma  V-ris      dmi 17% | mfr 17% | ukmo 15%
+    sky     A-dagur    ecmwf 14% | metno 14% | mfr 12%
+    sky     N-dagur    metno 16% | ecmwf 15% | ukmo 13%
+    sky     S-dagur    metno 14% | ecmwf 14% | mfr 12%
+    sky     S-nott     mfr 15% | metno 15% | ecmwf 14%
+    sky     V-dagur    ecmwf 14% | metno 14% | ukmo 13%
 SANNLEIKSMAELIR (hraar tolur, sidustu 24 klst, @1klst)
   gjafi             hiti   vindur      att      sky   (leidrett eins og spain gerir)
-  dmi              0.92     1.22    31.19    51.73   (0.92 1.22 31.19 36.45)
-  knmi             0.85     1.74    31.81    53.36   (0.85 1.74 31.81 42.00)
-  ecmwf            1.50     1.78    21.69    42.41   (1.50 1.78 21.69 28.18)
-  icon             1.16     1.02    23.19    62.91   (1.16 1.02 23.19 40.91)
-  ukmo             0.87     1.04    23.25    49.91   (0.87 1.04 23.25 34.18)
-  mfr              0.87     1.22    18.75    58.14   (0.87 1.22 18.75 43.05)
-  gfs              1.70     1.76    26.25    62.00   (1.70 1.76 26.25 42.05)
-  harmonie         0.89     1.72    41.53    50.71   (0.89 1.72 41.53 35.10)
-  metno            1.39     1.18    23.56    42.03   (1.39 1.18 23.56 30.36)
+  dmi              0.91     1.18    33.00    51.68   (0.91 1.18 33.00 37.18)
+  knmi             0.83     1.70    33.13    53.45   (0.83 1.70 33.13 42.55)
+  ecmwf            1.43     1.57    22.73    44.36   (1.43 1.57 22.73 28.23)
+  icon             1.14     1.00    23.87    65.50   (1.14 1.00 23.87 42.23)
+  ukmo             0.85     0.93    23.67    52.95   (0.85 0.93 23.67 36.14)
+  mfr              0.86     1.18    19.73    60.68   (0.86 1.18 19.73 44.82)
+  gfs              1.61     1.82    27.73    61.50   (1.61 1.82 27.73 42.68)
+  harmonie         0.84     1.69    43.82    50.52   (0.84 1.69 43.82 35.62)
+  metno            1.35     1.03    24.59    44.04   (1.35 1.03 24.59 30.55)
   ----------------------------------------------
-  JOLLY            0.74     1.12    16.58    15.09   (0.74 1.12 16.58 15.09)
+  JOLLY            0.72     0.98    17.68    15.04   (0.72 0.98 17.68 15.04)
   n = 24 por
-    hiti    Jolly   0.74 | hrair   1.13 (+34%) | leidrettir   1.13 (+34%) | besti   0.85 (+13%)
-    vindur  Jolly   1.12 | hrair   1.41 (+21%) | leidrettir   1.41 (+21%) | besti   1.02 (-9%)
-    att     Jolly  16.58 | hrair  26.80 (+38%) | leidrettir  26.80 (+38%) | besti  18.75 (+12%)
-    sky     Jolly  15.09 | hrair  52.58 (+71%) | leidrettir  36.92 (+59%) | besti  28.18 (+46%)
+    hiti    Jolly   0.72 | hrair   1.09 (+34%) | leidrettir   1.09 (+34%) | besti   0.83 (+13%)
+    vindur  Jolly   0.98 | hrair   1.34 (+27%) | leidrettir   1.34 (+27%) | besti   0.93 (-5%)
+    att     Jolly  17.68 | hrair  28.03 (+37%) | leidrettir  28.03 (+37%) | besti  19.73 (+10%)
+    sky     Jolly  15.04 | hrair  53.86 (+72%) | leidrettir  37.78 (+60%) | besti  28.23 (+47%)
   EFTIR REIT (leidrett MAE, vindatt x dagur/nott):
     reitur           hiti   vindur      att      sky     n
     A-dagur          0.44     0.34        -    10.75     5
-    S-dagur          0.82     1.32    16.58    16.00    19
+    S-dagur          0.80     1.15    17.68    15.95    19
   FALLIN LIKON @1klst (0 vaegi, enn maeld, geta komid aftur):
     att: knmi
     urkoma: gfs, icon, metno, mfr
@@ -549,8 +575,8 @@ SANNLEIKSMAELIR (hraar tolur, sidustu 24 klst, @1klst)
     urkoma: ecmwf, gfs, icon, knmi, metno
     sky: dmi, gfs, knmi
 VISTAD
-  HRAGAGNASAFN: 2026-11/29T19.json.gz 19.3 KB (3 gjafar nyir, 7 obreyttir)
-  SAMANTEKT: hiti naestu klst Jolly 1.12 | vedur.is 1.85 | yr.no 2.0 | hnattlikon 1.86
+  HRAGAGNASAFN: 2026-11/29T20.json.gz 12.2 KB (2 gjafar nyir, 8 obreyttir)
+  SAMANTEKT: hiti naestu klst Jolly 1.12 | vedur.is 1.85 | yr.no 1.99 | hnattlikon 1.84
   METDAGAR: hot 21.0 (2026-08-23) | cold -14.0 (2026-11-16) | wind 27.1 (2026-10-01) | wet 46.2 (2026-11-26) | 4 manudir med gogn
 
 ════════════════════════════════════════════════════════════
@@ -559,45 +585,45 @@ VISTAD
   --- @24klst ---  member_bias(hiti)=ovirk  CELLW_LEAD_TRUST=0.55
     hiti    (C   ): 11-23:1.31 -> 11-24:0.91 -> 11-25:0.93 -> 11-26:1.19 -> 11-27:1.49 -> 11-28:1.14 -> 11-29:0.64
       ✓ batnar 3 daga i rod (1.49 -> 1.14 -> 0.64)
-    vindur  (m/s ): 11-23:3.24 -> 11-24:3.04 -> 11-25:1.64 -> 11-26:2.59 -> 11-27:1.45 -> 11-28:1.73 -> 11-29:0.64
+    vindur  (m/s ): 11-23:3.24 -> 11-24:3.04 -> 11-25:1.64 -> 11-26:2.59 -> 11-27:1.45 -> 11-28:1.73 -> 11-29:0.58
     att     (gr  ): 11-23:22.59 -> 11-24:17.82 -> 11-25:32.97 -> 11-26:9.73 -> 11-27:27.45 -> 11-28:14.79 -> 11-29:22.74
-    urkoma  (mm  ): 11-23:0.03 -> 11-24:0.48 -> 11-25:0.19 -> 11-26:1.28 -> 11-27:0.19 -> 11-28:0.14 -> 11-29:0.11
-      ✓ batnar 3 daga i rod (0.19 -> 0.14 -> 0.11)
-    sky     (%   ): 11-23:19.76 -> 11-24:17.32 -> 11-25:20.58 -> 11-26:16.21 -> 11-27:16.49 -> 11-28:17.09 -> 11-29:38.83
+    urkoma  (mm  ): 11-23:0.03 -> 11-24:0.48 -> 11-25:0.19 -> 11-26:1.28 -> 11-27:0.19 -> 11-28:0.14 -> 11-29:0.10
+      ✓ batnar 3 daga i rod (0.19 -> 0.14 -> 0.10)
+    sky     (%   ): 11-23:19.76 -> 11-24:17.32 -> 11-25:20.58 -> 11-26:16.21 -> 11-27:16.49 -> 11-28:17.09 -> 11-29:40.89
   --- @48klst ---  member_bias(hiti)=ovirk  CELLW_LEAD_TRUST=0.45
-    hiti    (C   ): 11-23:3.20 -> 11-24:1.43 -> 11-25:3.55 -> 11-26:1.75 -> 11-27:0.63 -> 11-28:0.97 -> 11-29:0.97
-    vindur  (m/s ): 11-23:3.55 -> 11-24:3.69 -> 11-25:1.60 -> 11-26:2.79 -> 11-27:1.65 -> 11-28:1.98 -> 11-29:1.17
+    hiti    (C   ): 11-23:3.20 -> 11-24:1.43 -> 11-25:3.55 -> 11-26:1.75 -> 11-27:0.63 -> 11-28:0.97 -> 11-29:0.93
+    vindur  (m/s ): 11-23:3.55 -> 11-24:3.69 -> 11-25:1.60 -> 11-26:2.79 -> 11-27:1.65 -> 11-28:1.98 -> 11-29:1.03
     att     (gr  ): 11-23:25.08 -> 11-24:21.63 -> 11-25:38.04 -> 11-26:12.41 -> 11-27:28.48 -> 11-28:17.71 -> 11-29:24.48
     urkoma  (mm  ): 11-23:0.06 -> 11-24:0.66 -> 11-25:0.30 -> 11-26:1.33 -> 11-27:0.20 -> 11-28:0.23 -> 11-29:0.04
-    sky     (%   ): 11-23:20.03 -> 11-24:31.73 -> 11-25:32.89 -> 11-26:23.55 -> 11-27:14.99 -> 11-28:20.11 -> 11-29:43.86
+    sky     (%   ): 11-23:20.03 -> 11-24:31.73 -> 11-25:32.89 -> 11-26:23.55 -> 11-27:14.99 -> 11-28:20.11 -> 11-29:45.80
 ════════════════════════════════════════════════════════════
 ================================================================
   SIDUSTU 7 DAGAR - raunverulegt MAE ur langtimasafni
   (att adeins vid vind >= 2 m/s)
   breyta                 1kl     3kl     6kl    12kl    24kl    48kl
-  hiti    Jolly         0.58    0.83    0.91    1.06    1.04    1.75
-          medaltal      1.44    1.45    1.46    1.48    1.47    2.05
-          yr.no         1.60    1.60    1.67    1.73    1.71    2.43
-          vedur.is      1.38    1.42    1.40    1.48    1.68    2.43
-          besta         0.96    0.95    0.94    0.97    0.96    1.46
+  hiti    Jolly         0.57    0.83    0.91    1.06    1.04    1.74
+          medaltal      1.43    1.43    1.45    1.47    1.46    2.04
+          yr.no         1.59    1.59    1.66    1.72    1.70    2.42
+          vedur.is      1.37    1.40    1.39    1.47    1.67    2.44
+          besta         0.96    0.94    0.93    0.96    0.95    1.46
           n              169     169     169     169     169     169
-  vindur  Jolly         1.83    2.03    2.08    2.01    1.89    2.16
-          medaltal      2.11    2.08    2.06    2.06    1.93    2.09
-          yr.no         2.32    2.28    2.31    2.27    2.27    2.29
-          vedur.is      3.09    3.02    3.06    3.05    3.10    2.95
-          besta         2.12    2.10    2.10    2.01    2.16    2.14
+  vindur  Jolly         1.82    2.03    2.07    1.99    1.87    2.15
+          medaltal      2.10    2.07    2.04    2.04    1.91    2.07
+          yr.no         2.30    2.26    2.29    2.25    2.26    2.27
+          vedur.is      3.07    3.01    3.04    3.03    3.07    2.91
+          besta         2.11    2.09    2.09    2.00    2.15    2.12
           n              169     169     169     169     169     169
-  att     Jolly        21.56   20.81   21.09   21.51   22.36   24.51
-          medaltal     22.05   21.07   21.59   21.66   22.02   23.56
-          yr.no        26.58   25.37   26.64   29.26   26.91   27.23
-          vedur.is     31.25   29.43   30.08   31.47   30.35   32.73
-          besta        22.92   21.83   22.07   22.10   24.66   26.61
-          n              148     148     148     148     148     148
-  sky     Jolly        13.05   19.02   24.16   25.27   22.19   28.30
-          medaltal     25.39   25.16   24.77   23.67   24.44   24.64
-          yr.no        25.22   24.74   25.66   25.17   23.67   22.73
-          vedur.is     28.44   27.61   25.99   25.90   24.86   30.57
-          besta        23.84   24.59   24.73   23.86   23.06   22.73
+  att     Jolly        21.23   20.45   20.77   21.23   22.12   24.28
+          medaltal     21.71   20.70   21.26   21.40   21.79   23.36
+          yr.no        26.38   25.17   26.46   29.11   26.75   27.10
+          vedur.is     30.72   28.91   29.72   31.27   30.15   32.54
+          besta        22.70   21.61   21.87   21.87   24.44   26.42
+          n              147     147     147     147     147     147
+  sky     Jolly        13.01   18.87   23.88   25.38   22.25   28.17
+          medaltal     25.13   24.96   24.59   23.63   24.40   24.51
+          yr.no        25.10   24.62   25.51   25.05   23.68   22.73
+          vedur.is     28.03   27.20   25.58   25.74   24.70   30.57
+          besta        23.71   24.47   24.57   23.72   23.02   22.73
           n              164     160     160     160     160     160
   urkoma  Jolly         0.23    0.24    0.27    0.26    0.29    0.33
           medaltal      0.45    0.46    0.48    0.46    0.50    0.45
@@ -606,21 +632,20 @@ VISTAD
           besta         0.38    0.41    0.48    0.46    0.44    0.36
           n              155     151     151     151     151     151
 ================================================================
-Thyngdir hiti    @6klst: harmonie 18% | dmi 14% | knmi 13% | icon 11%
-Thyngdir vindur  @6klst: ukmo 14% | dmi 13% | metno 11% | ecmwf 11%
+Thyngdir hiti    @6klst: harmonie 18% | dmi 14% | knmi 13% | icon 12%
+Thyngdir vindur  @6klst: ukmo 13% | dmi 13% | metno 12% | ecmwf 12%
 Thyngdir att     @6klst: metno 16% | mfr 13% | icon 13% | gfs 13%
 Thyngdir urkoma  @6klst: ecmwf 19% | ukmo 16% | metno 15% | icon 13%
-Thyngdir sky     @6klst: harmonie 20% | icon 11% | ukmo 11% | ecmwf 11%
+Thyngdir sky     @6klst: harmonie 14% | icon 13% | ukmo 13% | mfr 12%
 
-STADA  3 ATRIDI (3 ALVARLEG):
-  !! sky @24klst VERSNAR 3 daga i rod (16.49 -> 17.09 -> 38.83)
-  !! hiti @48klst VERSNAR 3 daga i rod (0.63 -> 0.97 -> 0.97)
-  !! sky @48klst VERSNAR 3 daga i rod (14.99 -> 20.11 -> 43.86)
+STADA  2 ATRIDI (2 ALVARLEG):
+  !! sky @24klst VERSNAR 3 daga i rod (16.49 -> 17.09 -> 40.89)
+  !! sky @48klst VERSNAR 3 daga i rod (14.99 -> 20.11 -> 45.80)
 
-Keyrslur 2708 | stadfest por 535044
-Jolly hiti    a moti besta likani: 1kl -11% | 3kl -42% | 6kl -50% | 12kl -33% | 24kl -38% | 48kl -100%
-Jolly vindur  a moti besta likani: 1kl -34% | 3kl -26% | 6kl -28% | 12kl -7% | 24kl +4% | 48kl -89%
+Keyrslur 2709 | stadfest por 535278
+Jolly hiti    a moti besta likani: 1kl -5% | 3kl -46% | 6kl -39% | 12kl -11% | 24kl -35% | 48kl -100%
+Jolly vindur  a moti besta likani: 1kl -38% | 3kl -25% | 6kl -15% | 12kl +2% | 24kl +7% | 48kl -59%
 Jolly att     a moti besta likani: 1kl -44% | 3kl -50% | 6kl -66% | 12kl -53% | 24kl -94% | 48kl -54%
 Jolly urkoma  a moti besta likani: 1kl +0% | 3kl +0% | 6kl +0% | 12kl +0% | 24kl +0% | 48kl +0%
-Jolly sky     a moti besta likani: 1kl -21% | 3kl -100% | 6kl -100% | 12kl -100% | 24kl -100% | 48kl -100%
+Jolly sky     a moti besta likani: 1kl -2% | 3kl -81% | 6kl -100% | 12kl -100% | 24kl -100% | 48kl -100%
 ================================================================
