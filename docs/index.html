@@ -265,6 +265,13 @@
   .fcorner{position:absolute;right:2px;top:-1px;width:16px;height:16px;border-radius:50%;background:rgba(170,198,234,.18);
     display:flex;align-items:center;justify-content:center}
 
+  /* ── [v9.7] Öfgamerki: ≥2 af 9 spám sýna öfgaveður ── */
+  .xbar{display:flex;align-items:center;gap:6px;margin:6px 4px 2px;padding:6px 10px;border-radius:10px;
+    background:rgba(243,194,107,.10);color:#f3d49a;font-size:11.5px}
+  .xbar b{font-weight:600}
+  .xchip{margin-top:6px;width:18px;height:18px;border-radius:50%;background:rgba(243,194,107,.16);
+    display:flex;align-items:center;justify-content:center}
+
   /* ── [v8.7] Næstu dagar: tímaröð og mældar klst ── */
   .tline{position:relative;height:12px;margin:-2px 24px 2px 54px;font-size:8.5px;color:var(--faint)}
   .tline span{position:absolute;transform:translateX(-50%);top:0}
@@ -1032,6 +1039,11 @@ function renderDays(FC){
     const fmin=ngt.length?Math.min(...ngt.map(r=>r.T)):99;
     const frost=fmin<0, fdeg=(Math.round(fmin)<0?'−'+Math.abs(Math.round(fmin)):'0')+'°';
     const nxName=VDG[new Date(nx+'T12:00').getDay()];
+    // [v9.7] öfgamerki dagsins (≥2 af 9 spám)
+    const XT=(FC.extremes||[]).filter(x=>x.date===d.day);
+    const XI='<svg width="10" height="10" viewBox="0 0 24 24"><path d="M12 3L2 21h20L12 3z" fill="none" stroke="#f3c26b" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="#f3c26b" stroke-width="2.4" stroke-linecap="round"/></svg>';
+    const xval=x=>x.kind==='kuldi'?'niður í '+(Math.round(x.max)<0?'−'+Math.abs(Math.round(x.max)):Math.round(x.max))+'°'
+      :'allt að '+Math.round(x.max)+' '+x.unit;
     // klukkustundalína: mæld (heil) og spáð (ljósari)
     const P=d.rs.map(r=>({x:X(r.hr),y:Y(r.T),c:tcol(r.T),m:r.meas}));
     const seg=arr=>arr.map((p,i)=>(i?'L':'M')+p.x.toFixed(1)+','+p.y.toFixed(1)).join(' ');
@@ -1066,13 +1078,13 @@ function renderDays(FC){
     const ws=d.per.filter(p=>p).map(p=>p.W), wlo=fmtHalf(Math.min(...ws)), whi=fmtHalf(Math.max(...ws));
     html+=`<div class="dcard${di===0?' open':''}">
       <div class="dtop" onclick="this.parentElement.classList.toggle('open')">
-        <div class="dn"><div class="dname">${name}</div><div class="ddate">${date}</div></div>
+        <div class="dn"><div class="dname">${name}</div><div class="ddate">${date}</div>${XT.length?`<div class="xchip" title="${XT.map(x=>x.label).join(', ')}">${XI}</div>`:''}</div>
         <div class="pcols">${cols}</div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </div>
       <div class="dcurve">${curve}</div>
       ${tline(d.day===today,NOWH)}
-      <div class="dopen">${frost?`<div class="fbar"><svg width="10" height="10" viewBox="0 0 24 24"><g stroke="#cfe0fb" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></g></svg><span><b>Næturfrost</b> aðfaranótt ${nxName}, niður í ${fdeg}</span></div>`:''}
+      <div class="dopen">${XT.map(x=>`<div class="xbar">${XI}<span><b>${x.label}</b> — ${x.n} af ${x.of} spám sýna ${xval(x)}</span></div>`).join('')}${frost?`<div class="fbar"><svg width="10" height="10" viewBox="0 0 24 24"><g stroke="#cfe0fb" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></g></svg><span><b>Næturfrost</b> aðfaranótt ${nxName}, niður í ${fdeg}</span></div>`:''}
         <div class="pxrow">${ext}</div>
         <div class="dsum">
           <div class="sr"><span>Lágmark / Hámark</span><b><i style="color:${tcol(d.tmin)}">${Math.round(d.tmin)}°</i> / <i style="color:${tcol(d.tmax)}">${Math.round(d.tmax)}°</i></b></div>
