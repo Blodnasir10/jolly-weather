@@ -314,6 +314,27 @@ SAGA I STUTTU MALI:
         (EMA-thjalfun milli utgafu og stadfestingar faerir blonduna um allt
         ad ~6 stig), og thrihyrningsvorn sleppir vindatt (hringmedaltal
         hlytur ekki thrihyrningsojofnunni thegar likon dreifast).
+  v9.7  DAGUR 3, 4 OG 5 (sja einnig nedar): spalengdir 72, 96 og 120 klst
+        baetast vid (LEAD_BUCKETS). Spar a theim lengdum eru nu geymdar,
+        stadfestar og laerdar eins og 1-48 klst: vaegi likana, leidretting
+        hvers likans, restleidretting og adstaedaleidretting. Hragagnasafn
+        15.-30.nov syndi ad likonin verda aeth kaldari med spalengd (dagur 3
+        -1.2°, dagur 5 -1.8°) og Jolly erfdi thad thvi allt umfram 48 klst
+        notadi 48-klst laerdominn. NYTT HOLF ER EKKI NOTAD fyrr en thad hefur
+        LONG_LEAD_MIN_N stadfest por (~2 vikur); thangad til notar spain
+        48-klst laerdominn eins og adur.
+        BAKPROF a hragagnasafni 15.-30.nov: leidretting hita a dag 3-5 BAETTI
+        EKKI (skekkjan fylgir vedrinu, ekki fostu mynstri) -> LONG_BUCKETS_USE
+        = False: hiti/vaegi safna adeins gognum, endurmetid um aramot.
+        VINDUR var hins vegar alltaf of haegur (blondun 9 likana sletter ut)
+        -> VINDLEIDRETTING DAGS 3-5 med minnkandi upplausn: dagur 3 hver klst
+        (+-1 klst), dagur 4 3-klst bil, dagur 5 4 timabil. Laerd i opinni
+        lykkju ur hragagnasafni (vindur FYRIR leidrettingu, 14 dagar),
+        adeins hlidrun (engin thjoppun), hamark 3 m/s. Bakprof: dagur 3
+        1.72->1.68, dagur 4 2.08->1.91, dagur 5 2.47->2.32 m/s.
+        OFGAMERKI: ef >= 2 af 9 spam syna hvassvidri/hvidur/mikla urkomu/
+        mikinn kulda a einhverjum degi -> fcast["extremes"], tho blandan syni
+        minna. Spain naer nu ut dag 5 (til midnaettis).
 """
 
 
@@ -350,7 +371,7 @@ SAGA I STUTTU MALI:
 #  JOLLY UTGAFA - eina talan sem skiptir mali. Skraarnafnid (jolly_v19)
 #  er bara vinnuheiti; ÞETTA er raunveruleg utgafa kodans.
 # ═══════════════════════════════════════════════════════════════════════
-JOLLY_VERSION = "9.6"
+JOLLY_VERSION = "9.7"
 
 import json, math, re, sys
 import urllib.request, urllib.error
@@ -409,8 +430,23 @@ def season_of(month):
     """[v8.4] Vedurfraedilegar arstidir."""
     return {12: "vetur", 1: "vetur", 2: "vetur", 3: "vor", 4: "vor", 5: "vor",
             6: "sumar", 7: "sumar", 8: "sumar"}.get(int(month), "haust")
-ARCHIVE_HORIZON   = 48      # hversu langt fram vid geymum spa til stadfestingar
-LEAD_BUCKETS      = [1, 3, 6, 12, 24, 48]
+ARCHIVE_HORIZON   = 120     # [v9.7] var 48 - geyma spar ut dag 5 til stadfestingar
+LEAD_BUCKETS      = [1, 3, 6, 12, 24, 48, 72, 96, 120]   # [v9.7] +dagur 3/4/5
+LONG_BUCKETS      = (72, 96, 120)  # [v9.7] notud fyrst thegar nog er laert
+LONG_LEAD_MIN_N   = 300            # [v9.7] stadfest por (midgildi gjafa) adur en holf er notad
+LONG_BUCKETS_USE  = False          # [v9.7] bakprof: hiti-leidretting dag 3-5 hjalpadi ekki enn
+DAYC_WIND_ON  = True               # [v9.7] vindleidretting dags 3-5 (opin lykkja)
+DAYC_DAYS     = 14                 # gluggi (dagar) ur hragagnasafni
+DAYC_K        = 30                 # minnkun: c = summa / (n + K)
+DAYC_MIN      = 30                 # lagmarksfjoldi para i bili
+DAYC_CAP      = 3.0                # m/s hamark leidrettingar
+# [v9.7] OFGAMERKI - eigin vidmid (Vedurstofan gefur ekki fost tolugildi,
+# vidvaranir hennar eru ahrifamiðadar). Merki ef >= EXT_MIN_SRC spar syna:
+EXT_MIN_SRC   = 2
+EXT_WIND      = 15.0               # m/s medalvindur (hvassvidri)
+EXT_GUST      = 25.0               # m/s hvidur
+EXT_PRECIP    = 15.0               # mm a solarhring
+EXT_COLD      = -15.0              # °C
 LR                = 0.12    # grunn-laerdomshraedi
 LR_MAX            = 0.45    # thak thegar skekkjan er kerfisbundin
 LR_RUN_GAIN       = 0.50    # hversu hratt LR vex per samfellt formerki
@@ -1075,23 +1111,25 @@ def beaufort(ms):
         if ms < l: return i
     return 12
 
-def lead_interp(h):
+def lead_interp(h, buckets=None):
     """
     Skilar (nedra_holf, efra_holf, hlutfall) fyrir linulega bruun.
     Bias vex jafnt med spalengd, svo ad nota naesta holf gefur stall:
     spa vid 9 klst notar 6-klst bias en aetti ad vera naer 12-klst.
     Bruun faer ~93% af thvi sem finni holf gefa, an thess ad deila gognum.
+    [v9.7] buckets = holf sem ma nota (active_buckets); annars oll.
     """
-    if h <= LEAD_BUCKETS[0]:
-        return str(LEAD_BUCKETS[0]), str(LEAD_BUCKETS[0]), 0.0
-    if h >= LEAD_BUCKETS[-1]:
-        return str(LEAD_BUCKETS[-1]), str(LEAD_BUCKETS[-1]), 0.0
-    for i in range(len(LEAD_BUCKETS) - 1):
-        lo, hi = LEAD_BUCKETS[i], LEAD_BUCKETS[i + 1]
+    BK = list(buckets) if buckets else LEAD_BUCKETS
+    if h <= BK[0]:
+        return str(BK[0]), str(BK[0]), 0.0
+    if h >= BK[-1]:
+        return str(BK[-1]), str(BK[-1]), 0.0
+    for i in range(len(BK) - 1):
+        lo, hi = BK[i], BK[i + 1]
         if lo <= h <= hi:
             f = (h - lo) / (hi - lo)
             return str(lo), str(hi), f
-    return str(LEAD_BUCKETS[-1]), str(LEAD_BUCKETS[-1]), 0.0
+    return str(BK[-1]), str(BK[-1]), 0.0
 
 
 def blend2(lo_val, hi_val, f, angle=False):
@@ -1104,14 +1142,147 @@ def blend2(lo_val, hi_val, f, angle=False):
     return wrap360(lo_val + d * f)
 
 
-def lead_bucket(h):
-    """Naesta spalengdarhólf fyrir spalengd h (klst)."""
-    if h <= 2:  return 1
-    if h <= 4:  return 3
-    if h <= 9:  return 6
-    if h <= 18: return 12
-    if h <= 36: return 24
-    return 48
+def lead_bucket(h, buckets=None):
+    """Naesta spalengdarhólf fyrir spalengd h (klst).
+    [v9.7] buckets = holf sem ma nota (sja active_buckets); annars oll."""
+    if h <= 2:    b = 1
+    elif h <= 4:  b = 3
+    elif h <= 9:  b = 6
+    elif h <= 18: b = 12
+    elif h <= 36: b = 24
+    elif h <= 60: b = 48
+    elif h <= 84: b = 72
+    elif h <= 108: b = 96
+    else:         b = 120
+    if buckets and b not in buckets:
+        b = max([x for x in buckets if x <= b] or [buckets[0]])
+    return b
+
+def active_buckets(model):
+    """[v9.7] Holf sem spain ma nota: 1-48 alltaf; 72/96/120 hvert um sig
+    thegar midgildi stadfestra para gjafa i lead_mae nær LONG_LEAD_MIN_N
+    (og ollum styttri langholfum lika - engin gotun)."""
+    out = [b for b in LEAD_BUCKETS if b not in LONG_BUCKETS]
+    if not LONG_BUCKETS_USE:
+        return out
+    lm = (model or {}).get("lead_mae", {}) or {}
+    for b in LONG_BUCKETS:
+        ns = sorted(v.get("n", 0) for k, v in (lm.get(str(b)) or {}).items()
+                    if isinstance(v, dict) and k != JOLLY_KEY)
+        if ns and ns[len(ns) // 2] >= LONG_LEAD_MIN_N:
+            out.append(b)
+        else:
+            break
+    return out
+
+def day_slot(lead, hour):
+    """[v9.7] Bil fyrir vindleidrettingu: dagur 3 = hver klst,
+    dagur 4 = 3-klst bil, dagur 5 (og lengra) = 6-klst timabil."""
+    if lead <= 72:
+        return (3, hour)
+    if lead <= 96:
+        return (4, hour // 3)
+    return (5, hour // 6)
+
+def fit_day_wind(obs):
+    """[v9.7] Laerir hve mikid of haegur/hvass vindur Jolly er a dag 3-5,
+    eftir bili dags. OPIN LYKKJA: notar vind FYRIR thessa leidrettingu
+    (lokavindur - 'dw' ur lagaskranni), svo leidrettingin eltir ekki sjalfa
+    sig. Gogn: hragagnasafn (sidustu DAYC_DAYS dagar) + maelingar."""
+    import gzip
+    ob = {o["time"]: o.get("windspeed") for o in (obs or []) if o.get("time")}
+    now = datetime.now(timezone.utc)
+    lo = now - timedelta(days=DAYC_DAYS)
+    S = {}
+    for p in sorted(ARCHIVE_RAW_DIR.glob("*/*.json.gz")):
+        try:
+            if datetime.strptime(p.parent.name + "-" + p.name[:5], "%Y-%m-%dT%H") \
+                    .replace(tzinfo=timezone.utc) < lo - timedelta(days=1):
+                continue
+            with gzip.open(p) as f:
+                r = json.loads(f.read().decode("utf-8"))
+        except Exception:
+            continue
+        try:
+            run = datetime.strptime(r["run"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except Exception:
+            continue
+        if run < lo:
+            continue
+        J = r.get("jolly") or {}
+        dw = {l.get("t"): (l.get("dw") or 0.0) for l in (r.get("layers") or [])}
+        for i, t in enumerate(J.get("time") or []):
+            w = (J.get("windspeed") or [None] * (i + 1))[i]
+            o = ob.get(t)
+            if w is None or o is None:
+                continue
+            L = (parse_t(t) - run).total_seconds() / 3600
+            if L <= 48:
+                continue
+            h = int(t[11:13])
+            e = (w - dw.get(t, 0.0)) - o
+            if L <= 72:                          # dagur 3: klst +-1
+                for dh in (-1, 0, 1):
+                    S.setdefault((3, (h + dh) % 24), []).append(e)
+            else:
+                S.setdefault(day_slot(L, h), []).append(e)
+    out = {}
+    for k, es in S.items():
+        if len(es) >= DAYC_MIN:
+            c = sum(es) / (len(es) + DAYC_K)
+            out[k] = max(-DAYC_CAP, min(DAYC_CAP, c))
+    return out
+
+def find_extremes(fc, extras, dates):
+    """[v9.7] Ofgamerki: fyrir hvern dag, hve margar spar (af 9) syna
+    hvassvidri, hvidur, mikla urkomu eda mikinn kulda. Hraar spar likananna,
+    ekki blandan - svo storm sem fair spa sest tho medaltalid jafni hann ut."""
+    src = {}
+    if fc and fc.get("hourly"):
+        hh = fc["hourly"]
+        for k, api in MODELS.items():
+            src[k] = (hh.get("time", []),
+                      {"w": hh.get(f"windspeed_10m_{api}", []),
+                       "g": hh.get(f"windgusts_10m_{api}", []),
+                       "p": hh.get(f"precipitation_{api}", []),
+                       "t": hh.get(f"temperature_2m_{api}", [])})
+    for k, v in (extras or {}).items():
+        if v and v.get("hourly"):
+            hh = v["hourly"]
+            src[k] = (hh.get("time", []),
+                      {"w": hh.get("windspeed", []), "g": [],
+                       "p": hh.get("precipitation", []), "t": hh.get("temperature", [])})
+    now_s = fmt_t(datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0))
+    kinds = (("stormur", "w", max, EXT_WIND, "Möguleiki á hvassviðri", "m/s"),
+             ("hvidur", "g", max, EXT_GUST, "Möguleiki á snörpum hviðum", "m/s"),
+             ("urkoma", "p", sum, EXT_PRECIP, "Möguleiki á mikilli úrkomu", "mm"),
+             ("kuldi", "t", min, EXT_COLD, "Möguleiki á miklu frosti", "°C"))
+    out = []
+    for d in dates:
+        for kind, key, agg, thr, label, unit in kinds:
+            vals = []
+            for k, (times, series) in src.items():
+                a = series.get(key) or []
+                xs = [a[i] for i, t in enumerate(times)
+                      if t[:10] == d and t >= now_s and i < len(a) and a[i] is not None]
+                if len(xs) < 3:
+                    continue
+                vals.append(round(agg(xs), 1))
+            if not vals:
+                continue
+            hit = [x for x in vals if (x <= thr if kind == "kuldi" else x >= thr)]
+            if len(hit) >= EXT_MIN_SRC:
+                out.append({"date": d, "kind": kind, "label": label, "n": len(hit),
+                            "of": len(vals), "unit": unit,
+                            "max": (min(hit) if kind == "kuldi" else max(hit))})
+    return out
+
+def _lm_n(model, b):
+    """[v9.7] Midgildi stadfestra para gjafa i holfi b."""
+    lm = ((model or {}).get("lead_mae", {}) or {}).get(str(b)) or {}
+    ns = sorted(v.get("n", 0) for k, v in lm.items()
+                if isinstance(v, dict) and k != JOLLY_KEY)
+    return ns[len(ns) // 2] if ns else 0
 
 # --- TAKNAVAL --------------------------------------------------------------
 # ═══════════════════════════════════════════════════════════════════════
@@ -3632,7 +3803,10 @@ def fit_temp_regime():
         data = sorted((vt, g) for (vt, l), g in grp.items()
                       if l == L and g["ob"] is not None and len(g["t"]) >= 5
                       and g["w"] and g["c"])[-TEMP_REGIME_N:]
-        if len(data) < TEMP_REGIME_MIN: continue
+        if L in LONG_BUCKETS and not LONG_BUCKETS_USE:
+            continue                       # [v9.7] langholf: safnar adeins
+        if len(data) < (LONG_LEAD_MIN_N if L in LONG_BUCKETS else TEMP_REGIME_MIN):
+            continue                       # [v9.7] langholf tharf meiri gogn
         X = [temp_regime_feats(sum(g["w"]) / len(g["w"]), sum(g["c"]) / len(g["c"]),
                                int(vt[11:13]), g["dp"], _circ_mean_deg(g["d"]), vt)
              for vt, g in data]
@@ -4152,10 +4326,28 @@ def make_forecast(fc, extras, model, obs=None):
     except Exception as _e:
         print(f"  (urkomugerd sleppt: {_e})")
 
-    for t in fut[:120]:
+    _act = active_buckets(model)            # [v9.7]
+    print("  SPALENGDARHOLF I NOTKUN: " + ", ".join(f"{b}kl" for b in _act)
+          + "".join(f" | {b}kl: {_lm_n(model, b)} por (safnar, notar 48kl)"
+                    for b in LONG_BUCKETS if b not in _act))
+    _dcw = {}
+    if DAYC_WIND_ON:
+        try:
+            _dcw = fit_day_wind(obs)
+            if _dcw:
+                print("  VINDLEIDRETTING DAGS 3-5: " + ", ".join(
+                    f"dagur {d} {min(v for k, v in _dcw.items() if k[0] == d):+.1f}.."
+                    f"{max(v for k, v in _dcw.items() if k[0] == d):+.1f} m/s"
+                    for d in (3, 4, 5) if any(k[0] == d for k in _dcw)))
+            else:
+                print("  VINDLEIDRETTING DAGS 3-5: of litil gogn enn")
+        except Exception as _e:
+            print(f"  (vindleidretting dags 3-5 sleppt: {_e})")
+    _end5 = fmt_t(now.replace(hour=0) + timedelta(days=6))   # [v9.7] ut dag 5
+    for t in [x for x in fut if x < _end5]:
         lead = max(0, int((parse_t(t) - now).total_seconds() // 3600))
-        bs   = str(lead_bucket(lead))          # fyrir thyngdir og talningar
-        b_lo, b_hi, b_f = lead_interp(lead)    # fyrir bias - mjuk bruun
+        bs   = str(lead_bucket(lead, _act))    # fyrir thyngdir og talningar
+        b_lo, b_hi, b_f = lead_interp(lead, _act)    # fyrir bias - mjuk bruun
         i    = ft.index(t) if t in ft else None
         J["hourly"]["time"].append(t)
         J["hourly"]["lead_hours"].append(lead)
@@ -4427,6 +4619,14 @@ def make_forecast(fc, extras, model, obs=None):
             _agw2 = (parse_t(t) - _ncw_tobs).total_seconds() / 3600
             if _agw2 >= 0:
                 wind = round(max(0.0, wind + _ncw_anom * math.exp(-_agw2 / WIND_NOWCAST_TAU)), 2)
+        # [v9.7] vindleidretting dags 3-5 (hlidrun, minnkandi upplausn)
+        _lg["dw"] = 0.0
+        if _dcw and wind is not None and lead > 48:
+            _c = _dcw.get(day_slot(lead, int(t[11:13])))
+            if _c:
+                _w0 = wind
+                wind = round(max(0.0, wind - _c), 2)
+                _lg["dw"] = round(wind - _w0, 2)
         _c_pre = cloud
         if _ncs_anom is not None and cloud is not None and lead < SKY_NOWCAST_MAX_LEAD:
             _agc = (parse_t(t) - _ncs_tobs).total_seconds() / 3600
@@ -4593,6 +4793,14 @@ def make_forecast(fc, extras, model, obs=None):
             Counter(v["conds"]).most_common(1)[0][0] if v["conds"] else "")
         J["daily_slots"].append({sl: slot_data(d, sl) for sl in DAY_SLOTS})
 
+    try:
+        J["extremes"] = find_extremes(fc, extras, J["daily"]["date"])   # [v9.7]
+        for _x in J["extremes"]:
+            print(f"  OFGAMERKI {_x['date']}: {_x['label']} "
+                  f"({_x['n']} af {_x['of']} spam, mest {_x['max']})")
+    except Exception as _e:
+        J["extremes"] = []
+        print(f"  (ofgamerki sleppt: {_e})")
     filled = sum(1 for sd in J["daily_slots"]
                  for sl in DAY_SLOTS if sd.get(sl))
     print(f"  OK {len(H['time'])} klst | {len(J['daily']['date'])} dagar | "
