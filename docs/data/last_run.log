@@ -1,17 +1,14 @@
-STADA  2 ATRIDI (1 ALVARLEG):
-   * METAR 5.1 klst gamall (aetti <1) - skyjalaerdomur i haettu
+STADA  1 ATRIDI (1 ALVARLEG):
   !! urkoma @24klst VERSNAR 3 daga i rod (0.00 -> 0.01 -> 0.06)
 ================================================================
-JOLLY v9.7  2026-12-12 16:04 UTC
+JOLLY v9.7  2026-12-12 16:06 UTC
 Eiginleg spastadfesting eftir spalengd | 9 gjafar | stod 571 + BIEG
 ================================================================
 METAR BIEG:
-  OK 24 faerslur | nyjust 2026-12-12T11:00 sky=100% botn=100ft | aldur 5.1 klst
-  VARUD: nyjasti METAR er 5.1 klst gamall - skyjagogn gaetu verid urelt
+  VILLA: HTTP Error 502: Bad Gateway
 MAELING stod 4271 (Egilsstadaflugvollur):
   OK 2026-12-12T16:00 | hiti=0.8 vindur=3.1 att=206.0
-  URKOMA stod 571: 2026-12-12T15:00 | 0.1 mm/klst
-  METAR skyjagogn a 24 timapunkta
+  URKOMA stod 571: 2026-12-12T16:00 | 0.3 mm/klst
   720 maelingar geymdar (706 med skyjahulu)
 OPEN-METEO:
   OK 168 timapunktar
@@ -25,81 +22,16 @@ OPEN-METEO:
 HARMONIE (Vedurstofa):
   OK 108 timapunktar (108 med skyjahulu ur vedurtexta - grof)
 MET NORWAY (api.met.no):
-  OK 90 timapunktar (90 med skyjahulu)
+  304 obreytt - skyndiminni (90 timapunktar)
 LIKAN:
-  Hladid v2.x - 3024 keyrslur, 634577 stadfest por
+  Hladid v2.x - 3025 keyrslur, 634899 stadfest por
 HNJUKATHEYSVISAR: 120 klst | nuna 850hPa 0.8 m/s fra 18 gr, thrystimunur Klaustur-Egs -0.3 hPa
 SPASAFN:
   Geymdi 9 spalengdir fyrir utgafu 2026-12-12T16:00
-  Safnid: 193 gildistimar (hreinsadi 1)
+  Safnid: 193 gildistimar (hreinsadi 0)
 STADFESTING:
-  322 NY stadfest por a 1 gildistimum
-  [GREINING @6klst hiti] Jolly 1.25 vs besti dmi 0.10 vs medaltal-medlima 0.50  (n=1)
-           Jolly-spa bil: -0.5 - -0.5, medaltal -0.5 | maeling medaltal 0.8
-           Jolly bias: -1.25  (0 = engin kerfisbundin skekkja)
-           dmi hra-bias: +0.10
-           knmi hra-bias: +0.10
-  [GREINING @24klst hiti] Jolly 0.88 vs besti knmi 0.10 vs medaltal-medlima 0.53  (n=1)
-           Jolly-spa bil: -0.1 - -0.1, medaltal -0.1 | maeling medaltal 0.8
-           Jolly bias: -0.88  (0 = engin kerfisbundin skekkja)
-           dmi hra-bias: +0.40
-           knmi hra-bias: +0.10
-  Langtimasafn: +82 radir | 136690 samtals | 5 man (2026-08 - 2026-12)
-    icon slakt i att @1klst (MAE 41.1 = 3.2x besta 13.0) - vaegi haldid
-    icon slakt i att @3klst (MAE 41.2 = 3.0x besta 13.6) - vaegi haldid
-    dmi slakt i hiti @120klst (MAE 1.6 = 3.6x besta 0.4) - vaegi haldid
-    knmi slakt i hiti @120klst (MAE 1.6 = 3.6x besta 0.4) - vaegi haldid
-  [hiti]
-     1 klst  Jolly   0.46C  besti ukmo       0.28  -> -63.7% lakari  (n=2026)
-     3 klst  Jolly   0.65C  besti ecmwf      0.29  -> -100.0% lakari  (n=2027)
-     6 klst  Jolly   0.68C  besti ukmo       0.30  -> -100.0% lakari  (n=2028)
-    12 klst  Jolly   0.74C  besti ukmo       0.30  -> -100.0% lakari  (n=2025)
-    24 klst  Jolly   0.80C  besti ukmo       0.32  -> -100.0% lakari  (n=2024)
-    48 klst  Jolly   1.49C  besti icon       0.33  -> -100.0% lakari  (n=2021)
-    72 klst  Jolly   1.36C  besti dmi        0.47  -> -100.0% lakari  (n=213)
-    96 klst  Jolly   1.95C  besti ukmo       0.40  -> -100.0% lakari  (n=189)
-    120 klst  Jolly   1.76C  besti icon       0.44  -> -100.0% lakari  (n=165)
-  [vindur]
-     1 klst  Jolly   0.88m/s  besti knmi       0.68  -> -28.4% lakari  (n=2026)
-     3 klst  Jolly   1.01m/s  besti dmi        0.55  -> -85.0% lakari  (n=2027)
-     6 klst  Jolly   0.93m/s  besti dmi        0.38  -> -100.0% lakari  (n=2028)
-    12 klst  Jolly   1.05m/s  besti dmi        0.53  -> -96.6% lakari  (n=2025)
-    24 klst  Jolly   1.11m/s  besti dmi        0.65  -> -70.6% lakari  (n=2024)
-    48 klst  Jolly   1.31m/s  besti ukmo       0.94  -> -39.9% lakari  (n=2021)
-    72 klst  Jolly   1.66m/s  besti ukmo       0.86  -> -92.8% lakari  (n=213)
-    96 klst  Jolly   1.54m/s  besti ukmo       0.87  -> -77.2% lakari  (n=189)
-    120 klst  Jolly   1.21m/s  besti dmi        0.75  -> -62.3% lakari  (n=165)
-  [att]
-     1 klst  Jolly  20.52gr  besti mfr       12.99  -> -58.0% lakari  (n=1435)
-     3 klst  Jolly  21.44gr  besti mfr       13.61  -> -57.6% lakari  (n=1440)
-     6 klst  Jolly  21.41gr  besti mfr       13.46  -> -59.0% lakari  (n=1440)
-    12 klst  Jolly  22.06gr  besti mfr       15.02  -> -46.9% lakari  (n=1440)
-    24 klst  Jolly  26.52gr  besti mfr       15.16  -> -75.0% lakari  (n=1449)
-    48 klst  Jolly  46.07gr  besti mfr       20.48  -> -100.0% lakari  (n=1455)
-    72 klst  Jolly 103.30gr  besti harmonie  38.69  -> -100.0% lakari  (n=119)
-    96 klst  Jolly 111.64gr  besti dmi       43.89  -> -100.0% lakari  (n=99)
-    120 klst  Jolly 119.64gr  besti ukmo      47.48  -> -100.0% lakari  (n=76)
-  [urkoma]
-     1 klst  Jolly   0.05mm  besti dmi        0.04  ->      - (MAE undir maelinakvaemni)  (n=1591)
-     3 klst  Jolly   0.05mm  besti dmi        0.04  ->      - (MAE undir maelinakvaemni)  (n=1568)
-     6 klst  Jolly   0.06mm  besti dmi        0.05  -> -18.0% lakari  (n=1563)
-    12 klst  Jolly   0.06mm  besti knmi       0.05  ->      - (MAE undir maelinakvaemni)  (n=1565)
-    24 klst  Jolly   0.06mm  besti dmi        0.05  ->      - (MAE undir maelinakvaemni)  (n=1551)
-    48 klst  Jolly   0.10mm  besti ecmwf      0.05  -> -100.0% lakari  (n=1527)
-    72 klst  Jolly   0.16mm  besti metno      0.03  ->      - (MAE undir maelinakvaemni)  (n=201)
-    96 klst  Jolly   0.06mm  besti mfr        0.01  ->      - (MAE undir maelinakvaemni)  (n=178)
-    120 klst  Jolly   0.06mm  besti metno      0.01  ->      - (MAE undir maelinakvaemni)  (n=154)
-  [sky]
-     1 klst  Jolly  11.55%  besti mfr        9.50  -> -21.6% lakari  (n=1889)
-     3 klst  Jolly  13.19%  besti mfr       10.20  -> -29.4% lakari  (n=1864)
-     6 klst  Jolly  13.98%  besti mfr        8.90  -> -57.0% lakari  (n=1861)
-    12 klst  Jolly  15.61%  besti mfr       10.15  -> -53.8% lakari  (n=1865)
-    24 klst  Jolly  13.88%  besti metno     10.65  -> -30.3% lakari  (n=1860)
-    48 klst  Jolly  11.71%  besti mfr        9.70  -> -20.8% lakari  (n=1853)
-    72 klst  Jolly  14.01%  besti ecmwf     11.40  -> -23.0% lakari  (n=189)
-    96 klst  Jolly  15.70%  besti icon      10.37  -> -51.3% lakari  (n=167)
-    120 klst  Jolly  25.04%  besti ecmwf     13.54  -> -84.9% lakari  (n=147)
-  Haest thyngd @6klst -> hiti: ukmo 14% | vindur: dmi 22% | att: mfr 16% | urkoma: dmi 16% | sky: mfr 13%
+  Ekkert nytt til stadfestingar
+  (safnid: 193 gildistimar, 657 thegar stadfest, maelingar: 720)
 SPA:
   HITALEIDRETTING: laerd fyrir 6 spalengdir (1, 3, 6, 12, 24, 48 klst)
   VINDVAEGI (RMSE 30 d) @6klst: metno 0.22 ukmo 0.22 icon 0.16 mfr 0.14 knmi 0.07 harmonie 0.05 dmi 0.05 gfs 0.05 ecmwf 0.05
@@ -661,29 +593,6 @@ YFIRLIT HITA VID ALLAR SPALENGDIR (MAE í °C, þyngd í svigum):
     urkoma  S-jafn     icon 22% | ecmwf 17% | ukmo 16%
     sky     S-dagur    ecmwf 16% | dmi 16% | knmi 15%
     sky     V-dagur    ecmwf 16% | dmi 16% | knmi 15%
-SANNLEIKSMAELIR (hraar tolur, sidustu 24 klst, @1klst)
-  gjafi             hiti   vindur      att      sky   (leidrett eins og spain gerir)
-  dmi              1.81     0.65    29.10    12.50   (1.81 0.65 29.10 12.80)
-  knmi             1.88     0.57    29.00    12.50   (1.88 0.57 29.00 12.70)
-  ecmwf            2.55     1.11    23.90    12.45   (2.55 1.11 23.90 14.20)
-  icon             1.65     1.09    46.20    11.20   (1.65 1.09 46.20 11.45)
-  ukmo             2.14     1.15     9.30    12.15   (2.14 1.15 9.30 12.30)
-  mfr              0.67     0.84    15.20    13.20   (0.67 0.84 15.20 11.75)
-  gfs              3.14     1.60    54.10    12.50   (3.14 1.60 54.10 12.75)
-  harmonie         1.23     0.93    25.80    12.11   (1.23 0.93 25.80 12.58)
-  metno            2.73     0.81    17.73    12.50   (2.73 0.81 17.73 13.75)
-  ----------------------------------------------
-  JOLLY            0.45     0.69    18.74    10.50   (0.45 0.69 18.74 10.50)
-  n = 24 por
-    hiti    Jolly   0.45 | hrair   1.98 (+77%) | leidrettir   1.98 (+77%) | besti   0.67 (+32%)
-    vindur  Jolly   0.69 | hrair   0.97 (+29%) | leidrettir   0.97 (+29%) | besti   0.57 (-21%)
-    att     Jolly  18.74 | hrair  27.81 (+33%) | leidrettir  27.81 (+33%) | besti   9.30 (-102%)
-    sky     Jolly  10.50 | hrair  12.34 (+15%) | leidrettir  12.70 (+17%) | besti  11.45 (+8%)
-  EFTIR REIT (leidrett MAE, vindatt x dagur/nott):
-    reitur           hiti   vindur      att      sky     n
-    N-dagur          0.33     0.88    19.83    13.92    13
-    S-dagur          0.57     0.43     8.90     5.29    10
-    V-dagur          0.87     0.70        -     6.00     1
   FALLIN LIKON @1klst (0 vaegi, enn maeld, geta komid aftur):
     att: icon, ukmo
   FALLIN LIKON @3klst (0 vaegi, enn maeld, geta komid aftur):
@@ -713,7 +622,7 @@ SANNLEIKSMAELIR (hraar tolur, sidustu 24 klst, @1klst)
     urkoma: dmi, ecmwf, gfs, icon, knmi, ukmo
     sky: harmonie, metno
 VISTAD
-  HRAGAGNASAFN: 2026-12/12T16.json.gz 20.1 KB (3 gjafar nyir, 7 obreyttir)
+  HRAGAGNASAFN: 2026-12/12T16.json.gz 20.0 KB (3 gjafar nyir, 7 obreyttir)
   SAMANTEKT: hiti naestu klst Jolly 1.1 | vedur.is 1.48 | yr.no 1.82 | hnattlikon 1.91
   METDAGAR: hot 21.0 (2026-08-23) | cold -14.0 (2026-11-16) | wind 27.1 (2026-10-01) | wet 46.2 (2026-11-26) | 5 manudir med gogn
 
@@ -778,11 +687,10 @@ Thyngdir att     @6klst: mfr 16% | metno 14% | ukmo 12% | harmonie 11%
 Thyngdir urkoma  @6klst: dmi 16% | knmi 13% | metno 12% | ukmo 12%
 Thyngdir sky     @6klst: mfr 13% | dmi 12% | metno 11% | knmi 11%
 
-STADA  2 ATRIDI (1 ALVARLEG):
-   * METAR 5.1 klst gamall (aetti <1) - skyjalaerdomur i haettu
+STADA  1 ATRIDI (1 ALVARLEG):
   !! urkoma @24klst VERSNAR 3 daga i rod (0.00 -> 0.01 -> 0.06)
 
-Keyrslur 3025 | stadfest por 634899
+Keyrslur 3026 | stadfest por 634899
 Jolly hiti    a moti besta likani: 1kl -64% | 3kl -100% | 6kl -100% | 12kl -100% | 24kl -100% | 48kl -100% | 72kl -100% | 96kl -100% | 120kl -100%
 Jolly vindur  a moti besta likani: 1kl -28% | 3kl -85% | 6kl -100% | 12kl -97% | 24kl -71% | 48kl -40% | 72kl -93% | 96kl -77% | 120kl -62%
 Jolly att     a moti besta likani: 1kl -58% | 3kl -58% | 6kl -59% | 12kl -47% | 24kl -75% | 48kl -100% | 72kl -100% | 96kl -100% | 120kl -100%
