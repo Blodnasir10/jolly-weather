@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "created": "2026-06-24T00:32:50.944399+00:00",
-  "runs": 3380,
-  "verified_pairs": 762647,
+  "runs": 3381,
+  "verified_pairs": 762652,
   "lead_buckets": [
     1,
     3,
@@ -1241,18 +1241,18 @@
         "urkoma": 0.004
       },
       "jolly": {
-        "hiti": 1.621,
-        "vindur": 0.943,
-        "att": 21.198,
-        "urkoma": 0.005,
-        "sky": 14.952,
-        "n": 2367,
+        "hiti": 1.536,
+        "vindur": 1.024,
+        "att": 20.226,
+        "urkoma": 0.004,
+        "sky": 13.158,
+        "n": 2368,
         "n_var": {
-          "hiti": 2367,
-          "vindur": 2367,
-          "att": 1661,
-          "sky": 2194,
-          "urkoma": 1932
+          "hiti": 2368,
+          "vindur": 2368,
+          "att": 1662,
+          "sky": 2195,
+          "urkoma": 1933
         }
       }
     },
@@ -2449,78 +2449,6 @@
     }
   },
   "verify_history": [
-    {
-      "time": "2026-11-27 11:00",
-      "n_pairs": 294,
-      "lead_mae": {
-        "1": {
-          "dmi": 0.459,
-          "knmi": 0.396,
-          "ecmwf": 0.414,
-          "icon": 0.383,
-          "ukmo": 0.393,
-          "mfr": 0.452,
-          "gfs": 0.389,
-          "harmonie": 0.528,
-          "metno": 0.428
-        },
-        "3": {
-          "dmi": 0.401,
-          "knmi": 0.439,
-          "ecmwf": 0.376,
-          "icon": 0.38,
-          "ukmo": 0.38,
-          "mfr": 0.473,
-          "gfs": 0.417,
-          "harmonie": 0.504,
-          "metno": 0.481
-        },
-        "6": {
-          "dmi": 0.458,
-          "knmi": 0.414,
-          "ecmwf": 0.422,
-          "icon": 0.377,
-          "ukmo": 0.385,
-          "mfr": 0.522,
-          "gfs": 0.412,
-          "harmonie": 0.47,
-          "metno": 0.459
-        },
-        "12": {
-          "dmi": 0.436,
-          "knmi": 0.414,
-          "ecmwf": 0.493,
-          "icon": 0.428,
-          "ukmo": 0.389,
-          "mfr": 0.443,
-          "gfs": 0.482,
-          "harmonie": 0.558,
-          "metno": 0.443
-        },
-        "24": {
-          "dmi": 0.516,
-          "knmi": 0.502,
-          "ecmwf": 0.45,
-          "icon": 0.451,
-          "ukmo": 0.382,
-          "mfr": 0.539,
-          "gfs": 0.607,
-          "harmonie": 0.666,
-          "metno": 0.437
-        },
-        "48": {
-          "dmi": 0.542,
-          "knmi": 0.498,
-          "ecmwf": 0.446,
-          "icon": 0.469,
-          "ukmo": 0.492,
-          "mfr": 0.597,
-          "gfs": 0.746,
-          "harmonie": 0.59,
-          "metno": 0.464
-        }
-      }
-    },
     {
       "time": "2026-11-27 12:00",
       "n_pairs": 294,
@@ -67973,20 +67901,35 @@
           "gfs": 1.417
         }
       }
+    },
+    {
+      "time": "2026-12-26 22:00",
+      "n_pairs": 5,
+      "lead_mae": {
+        "1": {},
+        "3": {},
+        "6": {},
+        "12": {},
+        "24": {},
+        "48": {},
+        "72": {},
+        "96": {},
+        "120": {}
+      }
     }
   ],
-  "last_updated": "2026-12-26T21:19:34.873666+00:00",
+  "last_updated": "2026-12-26T22:06:17.107378+00:00",
   "migrated_from": "1.0",
   "skill": {
     "hiti": {
       "1": {
-        "jolly_mae": 1.621,
+        "jolly_mae": 1.536,
         "best_model": "mfr",
         "best_mae": 1.074,
-        "skill": -0.5093,
+        "skill": -0.4302,
         "meaningful": true,
         "mean_member": 1.387,
-        "n": 2367
+        "n": 2368
       },
       "3": {
         "jolly_mae": 2.125,
@@ -68063,13 +68006,13 @@
     },
     "vindur": {
       "1": {
-        "jolly_mae": 0.943,
+        "jolly_mae": 1.024,
         "best_model": "icon",
         "best_mae": 0.802,
-        "skill": -0.1758,
+        "skill": -0.2768,
         "meaningful": true,
         "mean_member": 1.009,
-        "n": 2367
+        "n": 2368
       },
       "3": {
         "jolly_mae": 1.143,
@@ -68146,13 +68089,13 @@
     },
     "att": {
       "1": {
-        "jolly_mae": 21.198,
+        "jolly_mae": 20.226,
         "best_model": "ukmo",
         "best_mae": 18.667,
-        "skill": -0.1356,
+        "skill": -0.0835,
         "meaningful": true,
         "mean_member": 26.332,
-        "n": 1661
+        "n": 1662
       },
       "3": {
         "jolly_mae": 20.824,
@@ -68247,13 +68190,13 @@
         "n": 1905
       },
       "1": {
-        "jolly_mae": 0.005,
+        "jolly_mae": 0.004,
         "best_model": "dmi",
         "best_mae": 0.004,
         "skill": 0.0,
         "meaningful": false,
         "mean_member": 0.006,
-        "n": 1932
+        "n": 1933
       },
       "24": {
         "jolly_mae": 0.006,
@@ -68312,13 +68255,13 @@
     },
     "sky": {
       "1": {
-        "jolly_mae": 14.952,
+        "jolly_mae": 13.158,
         "best_model": "harmonie",
         "best_mae": 15.824,
-        "skill": 0.0551,
+        "skill": 0.1685,
         "meaningful": true,
         "mean_member": 25.008,
-        "n": 2194
+        "n": 2195
       },
       "3": {
         "jolly_mae": 22.214,
@@ -71322,10 +71265,10 @@
   },
   "jolly_bias": {
     "1": {
-      "hiti": 0.14957029951040837,
-      "vindur": 0.10510125506843032,
-      "att": -3.406795157353665,
-      "sky": 0.017575369822840352,
+      "hiti": 0.022421863569159345,
+      "vindur": -0.08751089553978131,
+      "att": -4.437979738471225,
+      "sky": 0.012302758875988246,
       "urkoma_scale": 0.6
     },
     "3": {
@@ -82496,19 +82439,19 @@
     },
     "jolly|1|hiti": {
       "run": 0,
-      "last": -3.318670114192718
+      "last": 1.0595702995104086
     },
     "jolly|1|vindur": {
-      "run": 2,
-      "last": -1.7998987449315693
+      "run": 0,
+      "last": 1.7251012550684304
     },
     "jolly|1|att": {
-      "run": 1,
-      "last": -19.00679515735368
+      "run": 0,
+      "last": 9.69320484264633
     },
     "jolly|1|sky": {
-      "run": 2,
-      "last": 0.023125486609000462
+      "run": 3,
+      "last": 0.017575369822840352
     },
     "dmi|3|hiti": {
       "run": 1,
@@ -85438,7 +85381,7 @@
         },
         "ecmwf": {
           "out": true,
-          "streak": 1
+          "streak": 2
         },
         "icon": {
           "out": false,
@@ -85493,8 +85436,8 @@
       },
       "6": {
         "metno": {
-          "out": true,
-          "streak": 2
+          "out": false,
+          "streak": 0
         },
         "dmi": {
           "out": false,
