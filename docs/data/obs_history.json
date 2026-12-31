@@ -1,35 +1,5 @@
 [
   {
-    "time": "2026-12-01T17:00",
-    "temperature": 0.6,
-    "windspeed": 1.7,
-    "windgust": 6.0,
-    "winddirection": 221.0,
-    "precipitation": 0.0,
-    "humidity": 73.0,
-    "pressure": 984.0,
-    "temp_max": 1.0,
-    "temp_min": 0.5,
-    "dewpoint": -3.7,
-    "source": "vedur.is-4271",
-    "precip_source": "vedur.is-571",
-    "cloud_cover": 100,
-    "cloud_base_ft": 3500,
-    "cloud_layers": [
-      {
-        "type": "OVC",
-        "base_ft": 3500,
-        "cb": null
-      }
-    ],
-    "visibility": 10000,
-    "metar_auto": false,
-    "metar_ncd": false,
-    "ptype_ob": null,
-    "wx": "",
-    "has_metar": true
-  },
-  {
     "time": "2026-12-01T18:00",
     "temperature": 0.8,
     "windspeed": 3.7,
@@ -20765,12 +20735,18 @@
     "precip_source": "vedur.is-571",
     "cloud_cover": 100,
     "cloud_base_ft": 700,
-    "cloud_layers": [],
-    "visibility": 1500,
+    "cloud_layers": [
+      {
+        "type": "OVC",
+        "base_ft": 700,
+        "cb": null
+      }
+    ],
+    "visibility": 700,
     "metar_auto": false,
     "metar_ncd": false,
-    "ptype_ob": "rain",
-    "wx": "-FZDZ",
+    "ptype_ob": "snow",
+    "wx": "SN",
     "has_metar": true
   },
   {
@@ -21482,6 +21458,36 @@
       {
         "type": "OVC",
         "base_ft": 3500,
+        "cb": null
+      }
+    ],
+    "visibility": 10000,
+    "metar_auto": false,
+    "metar_ncd": false,
+    "ptype_ob": "snow",
+    "wx": "-SN",
+    "has_metar": true
+  },
+  {
+    "time": "2026-12-31T17:00",
+    "temperature": -1.8,
+    "windspeed": 7.5,
+    "windgust": 13.0,
+    "winddirection": 14.0,
+    "precipitation": 0.0,
+    "humidity": 77.0,
+    "pressure": 1006.9,
+    "temp_max": -1.5,
+    "temp_min": -2.1,
+    "dewpoint": -5.3,
+    "source": "vedur.is-4271",
+    "precip_source": "vedur.is-571",
+    "cloud_cover": 100,
+    "cloud_base_ft": 3200,
+    "cloud_layers": [
+      {
+        "type": "OVC",
+        "base_ft": 3200,
         "cb": null
       }
     ],
